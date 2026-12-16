@@ -42,6 +42,7 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
@@ -57,7 +58,6 @@ import java.time.DayOfWeek
 import java.time.LocalDate
 import java.time.LocalTime
 import java.time.format.TextStyle
-import java.util.Locale
 import kotlin.math.abs
 import kotlinx.coroutines.delay
 import org.prauga.calendar.data.Agenda
@@ -184,7 +184,7 @@ private fun DayHeader(
     onOpenDay: (LocalDate) -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
-    val locale = Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     Row(Modifier.fillMaxWidth().padding(top = 10.dp, bottom = 8.dp)) {
         Spacer(Modifier.width(Gutter))
         days.forEach { date ->

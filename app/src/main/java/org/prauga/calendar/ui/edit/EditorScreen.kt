@@ -46,6 +46,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -75,7 +76,6 @@ import java.time.LocalDateTime
 import java.time.LocalTime
 import java.time.ZoneOffset
 import java.time.format.DateTimeFormatter
-import java.util.Locale
 import org.prauga.calendar.R
 import org.prauga.calendar.event.EventViewUtils
 import org.prauga.calendar.settings.GeneralPreferences
@@ -128,14 +128,17 @@ fun EditorScreen(
     var picker by remember { mutableStateOf(Picker.None) }
     var guestDialog by remember { mutableStateOf(false) }
     var scopeDialog by remember { mutableStateOf(false) }
-    val locale = Locale.getDefault()
-    val dateFormat = remember { DateTimeFormatter.ofPattern("EEE, d MMM yyyy", locale) }
-    val timeFormat = remember {
-        DateTimeFormatter.ofPattern(
-            if (DateFormat.is24HourFormat(context)) "HH:mm" else "hh:mm a",
-            locale,
-        )
-    }
+    val locale = LocalConfiguration.current.locales[0]
+    val titleHint = stringResource(R.string.ui_title_hint)
+    val colorLabel = stringResource(R.string.ui_color)
+    val dateFormat = remember(locale) { DateTimeFormatter.ofPattern("EEE, d MMM yyyy", locale) }
+    val timeFormat =
+        remember(locale) {
+            DateTimeFormatter.ofPattern(
+                if (DateFormat.is24HourFormat(context)) "HH:mm" else "hh:mm a",
+                locale,
+            )
+        }
     val color =
         (draft.color ?: state.calendar?.color)?.let { Color(it) }
             ?: MaterialTheme.colorScheme.primary
@@ -189,7 +192,7 @@ fun EditorScreen(
                         onValueChange = { title -> viewModel.edit { it.copy(title = title) } },
                         modifier =
                             Modifier.fillMaxWidth().semantics {
-                                contentDescription = context.getString(R.string.ui_title_hint)
+                                contentDescription = titleHint
                             },
                         textStyle =
                             MaterialTheme.typography.headlineMedium.copy(
@@ -205,7 +208,7 @@ fun EditorScreen(
                     Modifier.padding(start = 12.dp)
                         .size(28.dp)
                         .background(color, CircleShape)
-                        .semantics { contentDescription = context.getString(R.string.ui_color) }
+                        .semantics { contentDescription = colorLabel }
                         .clickable { sheet = Sheet.Color }
                 )
             }
@@ -491,7 +494,6 @@ private fun WhenRow(
 
 @Composable
 private fun Guests(guests: List<String>, onAdd: () -> Unit, onRemove: (String) -> Unit) {
-    val context = LocalContext.current
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Icon(
@@ -515,10 +517,11 @@ private fun Guests(guests: List<String>, onAdd: () -> Unit, onRemove: (String) -
             verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             guests.forEach { email ->
+                val removeLabel = stringResource(R.string.ui_remove_guest, email)
                 Row(
                     Modifier.background(MaterialTheme.colorScheme.surfaceContainerHigh, CircleShape)
                         .semantics {
-                            contentDescription = context.getString(R.string.ui_remove_guest, email)
+                            contentDescription = removeLabel
                         }
                         .clickable { onRemove(email) }
                         .padding(4.dp)

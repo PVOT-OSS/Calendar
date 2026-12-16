@@ -69,6 +69,9 @@ fun CalendarScreen(
     val context = LocalContext.current
     val formats = remember { Formats(context) }
     val workingHours = remember { WorkingHours.get(context) }
+    val moveFailed = stringResource(R.string.move_failed)
+    val moveDone = stringResource(R.string.move_done)
+    val moveUndo = stringResource(R.string.move_undo)
     val scope = rememberCoroutineScope()
     val snackbar = remember { SnackbarHostState() }
     var pending by remember { mutableStateOf<Pair<Agenda, Int>?>(null) }
@@ -78,7 +81,7 @@ fun CalendarScreen(
             val mover = EventMover(context.contentResolver)
             val info = withContext(Dispatchers.IO) { mover.info(agenda.eventId) }
             if (info == null || !info.canModify) {
-                snackbar.showSnackbar(context.getString(R.string.move_failed))
+                snackbar.showSnackbar(moveFailed)
                 return@launch
             }
             if (info.recurring && which == null) {
@@ -98,13 +101,13 @@ fun CalendarScreen(
                     )
                 }
             if (undo == null) {
-                snackbar.showSnackbar(context.getString(R.string.move_failed))
+                snackbar.showSnackbar(moveFailed)
                 return@launch
             }
             val result =
                 snackbar.showSnackbar(
-                    context.getString(R.string.move_done),
-                    context.getString(R.string.move_undo),
+                    moveDone,
+                    moveUndo,
                     duration = SnackbarDuration.Long,
                 )
             if (result == SnackbarResult.ActionPerformed) withContext(Dispatchers.IO) { undo() }
