@@ -132,6 +132,7 @@ androidx.work:work-runtime:2.12.0
 com.google.android.material:material:1.14.0
 com.google.errorprone:error_prone_annotations:2.15.0
 com.google.guava:listenablefuture:1.0
+com.prauga.pvot:design-system:1.2.0
 org.dmfs:jems2:2.23.1
 org.dmfs:lib-recur:0.17.1
 org.dmfs:rfc5545-datetime:0.3

@@ -24,17 +24,16 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        maven("https://pvot-oss.github.io/PvotLib/maven") {
+            content { includeGroup("com.prauga.pvot") }
+        }
     }
 }
 
 rootProject.name = "Pvot Calendar"
 
-includeBuild("PvotLib") {
-    dependencySubstitution {
-        substitute(module("com.prauga.pvot:design-system")).using(project(":design-system"))
-    }
-}
-
 include(":app")
 
 include(":quality:konsist")
+
+if (file("PvotLib/settings.gradle.kts").exists()) includeBuild("PvotLib")

@@ -30,8 +30,8 @@ Calendar uses Android's calendar storage. To sync with a CalDAV server, use an a
 
 ## Build
 
-PvotLib is a submodule, so clone with `--recurse-submodules`. The build needs JDK 21 and the Android
-SDK.
+The build needs JDK 21 and the Android SDK. [PvotLib](https://github.com/PVOT-OSS/PvotLib) comes from
+its Maven repository; to try changes to it, clone it into `PvotLib/` and it is built from source.
 
 ```sh
 ./gradlew assembleDebug

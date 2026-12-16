@@ -17,6 +17,12 @@ plugins {
 
 dependencyGuard { configuration("releaseRuntimeClasspath") { tree = true } }
 
+val pvotLibFromSource = rootProject.file("PvotLib/settings.gradle.kts").exists()
+
+tasks
+    .matching { it.name.startsWith("dependencyGuard") || it.name.startsWith("dependencyTreeDiff") }
+    .configureEach { enabled = !pvotLibFromSource }
+
 editorconfig { excludes = listOf("metadata/**", "PvotLib/**", "**/*.xml", "**/*.webp") }
 
 val versionMajor = rootProject.extra["versionMajor"] as Int

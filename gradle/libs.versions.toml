@@ -25,6 +25,7 @@ robolectric = "4.17"
 activityCompose = "1.12.2"
 composeBom = "2026.02.01"
 kotlin = "2.4.21"
+pvot = "1.2.0"
 ktfmt = "0.64"
 spotless = "8.11.0"
 detekt = "2.0.0-alpha.6"
@@ -53,7 +54,7 @@ androidx-compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
 androidx-compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
 androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
 androidx-lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
-pvot-design-system = { module = "com.prauga.pvot:design-system" }
+pvot-design-system = { module = "com.prauga.pvot:design-system", version.ref = "pvot" }
 konsist = { module = "com.lemonappdev:konsist", version.ref = "konsist" }
 android-gradlePlugin = { module = "com.android.tools.build:gradle", version.ref = "agp" }
 compose-gradlePlugin = { module = "org.jetbrains.kotlin:compose-compiler-gradle-plugin", version.ref = "kotlin" }
