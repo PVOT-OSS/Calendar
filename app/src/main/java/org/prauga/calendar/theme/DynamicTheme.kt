@@ -133,7 +133,7 @@ fun getWidgetBackgroundStyle(context: Context): Int {
         Theme.LIGHT -> return R.color.background_color
         Theme.DARK -> return R.color.bg_dark
         Theme.BLACK -> return R.color.bg_black
-        else -> throw java.lang.UnsupportedOperationException("Unknown theme: " + theme)
+        else -> throw UnsupportedOperationException("Unknown theme: " + theme)
     }
 }
 
@@ -149,7 +149,7 @@ fun getColorId(name: String): Int {
     return when (name) {
         TEAL -> R.color.colorPrimary
         MONET -> android.R.color.system_accent1_500
-        else -> throw java.lang.UnsupportedOperationException("Unknown color name : " + name)
+        else -> throw UnsupportedOperationException("Unknown color name : " + name)
     }
 }
 

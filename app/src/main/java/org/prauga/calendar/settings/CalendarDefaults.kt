@@ -11,6 +11,7 @@ import android.text.format.DateFormat
 import androidx.preference.PreferenceDataStore
 import java.util.Calendar
 import java.util.TimeZone
+import org.prauga.calendar.R
 
 object CalendarDefaults {
     const val INHERIT = -2
@@ -81,17 +82,17 @@ fun allDayReminderLabel(context: Context, minutes: Int): String {
     val format = DateFormat.getTimeFormat(context).apply { timeZone = TimeZone.getTimeZone("UTC") }
     val at = format.format(time.time)
     return when {
-        days == 0 -> context.getString(org.prauga.calendar.R.string.allday_reminder_on_day, at)
+        days == 0 -> context.getString(R.string.allday_reminder_on_day, at)
         days % 7 == 0 ->
             context.resources.getQuantityString(
-                org.prauga.calendar.R.plurals.allday_reminder_weeks_before,
+                R.plurals.allday_reminder_weeks_before,
                 days / 7,
                 days / 7,
                 at,
             )
         else ->
             context.resources.getQuantityString(
-                org.prauga.calendar.R.plurals.allday_reminder_days_before,
+                R.plurals.allday_reminder_days_before,
                 days,
                 days,
                 at,

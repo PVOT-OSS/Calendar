@@ -12,6 +12,7 @@ import android.icu.util.TimeZone
 import android.icu.util.ULocale
 import java.util.GregorianCalendar
 import java.util.Locale
+import java.util.TimeZone as JavaTimeZone
 import org.prauga.calendar.settings.GeneralPreferences
 
 object AlternateCalendar {
@@ -61,7 +62,7 @@ object AlternateCalendar {
                 ULocale("${ULocale.getDefault()}@calendar=$type"),
             )
         val gregorian =
-            GregorianCalendar(java.util.TimeZone.getTimeZone("GMT")).apply {
+            GregorianCalendar(JavaTimeZone.getTimeZone("GMT")).apply {
                 clear()
                 set(year, month, day, 12, 0)
             }

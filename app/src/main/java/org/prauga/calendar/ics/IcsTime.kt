@@ -5,6 +5,7 @@
 
 package org.prauga.calendar.ics
 
+import android.icu.util.TimeZone as IcuTimeZone
 import java.time.LocalDate
 import java.time.LocalDateTime
 import java.time.ZoneId
@@ -76,7 +77,7 @@ object IcsTime {
 
     private fun windowsZone(id: String): String? =
         try {
-            android.icu.util.TimeZone.getIDForWindowsID(id, "001")?.takeIf { it.isNotEmpty() }
+            IcuTimeZone.getIDForWindowsID(id, "001")?.takeIf { it.isNotEmpty() }
         } catch (e: Throwable) {
             null
         }

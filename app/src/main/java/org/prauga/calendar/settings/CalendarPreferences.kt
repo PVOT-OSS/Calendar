@@ -21,6 +21,7 @@ package org.prauga.calendar.settings
 import android.accounts.Account
 import android.accounts.AccountManager
 import android.accounts.AuthenticatorDescription
+import android.app.Activity
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.graphics.drawable.Drawable
@@ -63,7 +64,7 @@ class CalendarPreferences : PreferenceFragmentCompat() {
     private var mLastCalendarToExport: VCalendar? = null
     private val mExportLauncher: ActivityResultLauncher<Intent> =
         registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
-            if (result.resultCode == android.app.Activity.RESULT_OK && result.data != null) {
+            if (result.resultCode == Activity.RESULT_OK && result.data != null) {
                 val uri = result.data?.data
                 if (uri != null) {
                     CoroutineScope(Dispatchers.IO).launch {
