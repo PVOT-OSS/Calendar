@@ -21,7 +21,6 @@ package org.prauga.calendar.alerts;
 import android.app.Notification;
 import android.app.PendingIntent;
 import android.app.TaskStackBuilder;
-import android.content.ActivityNotFoundException;
 import android.content.BroadcastReceiver;
 import android.content.ContentUris;
 import android.content.Context;
@@ -47,7 +46,6 @@ import android.text.style.RelativeSizeSpan;
 import android.text.style.TextAppearanceSpan;
 import android.text.style.URLSpan;
 import android.util.Log;
-import android.widget.Toast;
 import androidx.annotation.Nullable;
 import androidx.core.content.ContextCompat;
 
@@ -83,10 +81,6 @@ public class AlertReceiver extends BroadcastReceiver {
     public static final String ACTION_DISMISS_OLD_REMINDERS = "removeOldReminders";
     static final Object mStartingServiceSync = new Object();
     private static final String TAG = "AlertReceiver";
-    private static final String MAP_ACTION = "com.android.calendar.MAP";
-    private static final String CALL_ACTION = "com.android.calendar.CALL";
-    private static final String MAIL_ACTION = "com.android.calendar.MAIL";
-    private static final String EXTRA_EVENT_ID = "eventid";
     private static final Pattern mBlankLinePattern = Pattern.compile("^\\s*$[\n\r]",
             Pattern.MULTILINE);
     private static final int NOTIFICATION_DIGEST_MAX_LENGTH = 3;
@@ -250,18 +244,13 @@ public class AlertReceiver extends BroadcastReceiver {
         if (addActionButtons) {
             joinIntent = createJoinIntent(context, eventId, notificationId);
 
-            // Send map, call, and email intent back to ourself first for a couple reasons:
-            // 1) Workaround issue where clicking action button in notification does
-            //    not automatically close the notification shade.
-            // 2) Event information will always be up to date.
-
             // Create map and/or call intents.
             URLSpan[] urlSpans = getURLSpans(context, eventId);
-            mapIntent = createMapBroadcastIntent(context, urlSpans, eventId);
-            callIntent = createCallBroadcastIntent(context, urlSpans, eventId);
+            mapIntent = createMapPendingIntent(context, urlSpans, eventId);
+            callIntent = createCallPendingIntent(context, urlSpans, eventId);
 
             // Create email intent for emailing attendees.
-            emailIntent = createBroadcastMailIntent(context, eventId, title);
+            emailIntent = createMailPendingIntent(context, eventId, title);
 
             // Create snooze intent.  TODO: change snooze to 10 minutes.
             snoozeIntent = createSnoozeIntent(context, eventId, startMillis, endMillis,
@@ -527,11 +516,7 @@ public class AlertReceiver extends BroadcastReceiver {
                 new String[] { Events.EVENT_LOCATION }, null, null, null);
     }
 
-    /**
-     * Creates a broadcast pending intent that fires to AlertReceiver when the email button
-     * is clicked.
-     */
-    private static PendingIntent createBroadcastMailIntent(Context context, long eventId,
+    private static PendingIntent createMailPendingIntent(Context context, long eventId,
             String eventTitle) {
         // Query for viewer account.
         String syncAccount = null;
@@ -553,12 +538,10 @@ public class AlertReceiver extends BroadcastReceiver {
                 do {
                     String email = attendeesCursor.getString(ATTENDEES_INDEX_EMAIL);
                     if (Utils.isEmailableFrom(email, syncAccount)) {
-                        Intent broadcastIntent = new Intent(MAIL_ACTION);
-                        broadcastIntent.setClass(context, AlertReceiver.class);
-                        broadcastIntent.putExtra(EXTRA_EVENT_ID, eventId);
-                        return PendingIntent.getBroadcast(context,
-                                Long.valueOf(eventId).hashCode(), broadcastIntent,
-                                PendingIntent.FLAG_CANCEL_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+                        Intent mailIntent = new Intent(context, QuickResponseActivity.class);
+                        mailIntent.putExtra(QuickResponseActivity.EXTRA_EVENT_ID, eventId);
+                        mailIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                        return createActionPendingIntent(context, eventId, mailIntent);
                     }
                 } while (attendeesCursor.moveToNext());
             }
@@ -675,12 +658,7 @@ public class AlertReceiver extends BroadcastReceiver {
         return urlSpans;
     }
 
-    /**
-     * Create a pending intent to send ourself a broadcast to start maps, using the first map
-     * link available.
-     * If no links or resolved applications are found, return null.
-     */
-    private static PendingIntent createMapBroadcastIntent(Context context, URLSpan[] urlSpans,
+    private static PendingIntent createMapPendingIntent(Context context, URLSpan[] urlSpans,
             long eventId) {
         for (URLSpan urlSpan : urlSpans) {
             String urlString = urlSpan.getURL();
@@ -689,21 +667,7 @@ public class AlertReceiver extends BroadcastReceiver {
                 geoIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
                 // If this intent cannot be handled, do not create the map action
                 if (isResolveIntent(context, geoIntent)) {
-                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-                        TaskStackBuilder taskStackBuilder = TaskStackBuilder.create(context);
-                        geoIntent = createMapActivityIntent(context, urlSpans);
-                        if (geoIntent != null) {
-                            taskStackBuilder.addNextIntentWithParentStack(geoIntent);
-                            return taskStackBuilder.getPendingIntent(0,
-                                    PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
-                        }
-                    }
-                    Intent broadcastIntent = new Intent(MAP_ACTION);
-                    broadcastIntent.setClass(context, AlertReceiver.class);
-                    broadcastIntent.putExtra(EXTRA_EVENT_ID, eventId);
-                    return PendingIntent.getBroadcast(context,
-                            Long.valueOf(eventId).hashCode(), broadcastIntent,
-                            PendingIntent.FLAG_CANCEL_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+                    return createActionPendingIntent(context, eventId, geoIntent);
                 }
             }
         }
@@ -712,52 +676,16 @@ public class AlertReceiver extends BroadcastReceiver {
         return null;
     }
 
-    /**
-     * Create an intent to take the user to maps, using the first map link available.
-     * If no links are found, return null.
-     */
-    private static Intent createMapActivityIntent(Context context, URLSpan[] urlSpans) {
-        for (URLSpan urlSpan : urlSpans) {
-            String urlString = urlSpan.getURL();
-            if (urlString.startsWith(GEO_PREFIX)) {
-                Intent geoIntent = new Intent(Intent.ACTION_VIEW, Uri.parse(urlString));
-                geoIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-                return geoIntent;
-            }
-        }
-
-        // No geo link was found, so return null;
-        return null;
+    private static PendingIntent createCallPendingIntent(Context context, URLSpan[] urlSpans,
+            long eventId) {
+        Intent callIntent = createCallActivityIntent(context, urlSpans);
+        return callIntent == null ? null : createActionPendingIntent(context, eventId, callIntent);
     }
 
-    /**
-     * Create a pending intent to send ourself a broadcast to take the user to dialer, or any other
-     * app capable of making phone calls. Use the first phone number available. If no phone number
-     * is found, or if the device is not capable of making phone calls (i.e. a tablet), return null.
-     */
-    private static PendingIntent createCallBroadcastIntent(Context context, URLSpan[] urlSpans,
-            long eventId) {
-        // Return null if the device is unable to make phone calls.
-        TelephonyManager tm =
-                (TelephonyManager) context.getSystemService(Context.TELEPHONY_SERVICE);
-        if (tm.getPhoneType() == TelephonyManager.PHONE_TYPE_NONE) {
-            return null;
-        }
-
-        for (URLSpan urlSpan : urlSpans) {
-            String urlString = urlSpan.getURL();
-            if (urlString.startsWith(TEL_PREFIX)) {
-                Intent broadcastIntent = new Intent(CALL_ACTION);
-                broadcastIntent.setClass(context, AlertReceiver.class);
-                broadcastIntent.putExtra(EXTRA_EVENT_ID, eventId);
-                return PendingIntent.getBroadcast(context,
-                        Long.valueOf(eventId).hashCode(), broadcastIntent,
-                        PendingIntent.FLAG_CANCEL_CURRENT | PendingIntent.FLAG_IMMUTABLE);
-            }
-        }
-
-        // No tel link was found, so return null;
-        return null;
+    private static PendingIntent createActionPendingIntent(Context context, long eventId,
+            Intent intent) {
+        return PendingIntent.getActivity(context, Long.valueOf(eventId).hashCode(), intent,
+                PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
     }
 
     /**
@@ -796,71 +724,6 @@ public class AlertReceiver extends BroadcastReceiver {
         if (AlertService.DEBUG) {
             Log.d(TAG, "onReceive: a=" + intent.getAction() + " " + intent);
         }
-        if (MAP_ACTION.equals(intent.getAction())) {
-            // Try starting the map action.
-            // If no map location is found (something changed since the notification was originally
-            // fired), update the notifications to express this change.
-            final long eventId = intent.getLongExtra(EXTRA_EVENT_ID, -1);
-            if (eventId != -1) {
-                URLSpan[] urlSpans = getURLSpans(context, eventId);
-                Intent geoIntent = createMapActivityIntent(context, urlSpans);
-                if (geoIntent != null) {
-                    // Location was successfully found, so dismiss the shade and start maps.
-                    try {
-                        context.startActivity(geoIntent);
-                    } catch (ActivityNotFoundException exception) {
-                        Toast.makeText(context,
-                                context.getString(R.string.no_map),
-                                Toast.LENGTH_SHORT).show();
-                    }
-                    closeNotificationShade(context);
-                } else {
-                    // No location was found, so update all notifications.
-                    // Our alert service does not currently allow us to specify only one
-                    // specific notification to refresh.
-                    AlertService.updateAlertNotification(context);
-                }
-            }
-        } else if (CALL_ACTION.equals(intent.getAction())) {
-            // Try starting the call action.
-            // If no call location is found (something changed since the notification was originally
-            // fired), update the notifications to express this change.
-            final long eventId = intent.getLongExtra(EXTRA_EVENT_ID, -1);
-            if (eventId != -1) {
-                URLSpan[] urlSpans = getURLSpans(context, eventId);
-                Intent callIntent = createCallActivityIntent(context, urlSpans);
-                if (callIntent != null) {
-                    // Call location was successfully found, so dismiss the shade and start dialer.
-                    context.startActivity(callIntent);
-                    closeNotificationShade(context);
-                } else {
-                    // No call location was found, so update all notifications.
-                    // Our alert service does not currently allow us to specify only one
-                    // specific notification to refresh.
-                    AlertService.updateAlertNotification(context);
-                }
-            }
-        } else if (MAIL_ACTION.equals(intent.getAction())) {
-            closeNotificationShade(context);
-
-            // Now start the email intent.
-            final long eventId = intent.getLongExtra(EXTRA_EVENT_ID, -1);
-            if (eventId != -1) {
-                Intent i = new Intent(context, QuickResponseActivity.class);
-                i.putExtra(QuickResponseActivity.EXTRA_EVENT_ID, eventId);
-                i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-                context.startActivity(i);
-            }
-        } else {
-            AlertUtils.scheduleAlertWorker(context, action);
-        }
-    }
-
-    private void closeNotificationShade(Context context) {
-        // https://developer.android.com/about/versions/12/behavior-changes-all#close-system-dialogs
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) {
-            Intent closeNotificationShadeIntent = new Intent(Intent.ACTION_CLOSE_SYSTEM_DIALOGS);
-            context.sendBroadcast(closeNotificationShadeIntent);
-        }
+        AlertUtils.scheduleAlertWorker(context, action);
     }
 }
