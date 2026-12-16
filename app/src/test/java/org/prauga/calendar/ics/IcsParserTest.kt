@@ -47,22 +47,22 @@ class IcsParserTest {
         val roots =
             IcsParser.parse(
                 """
-            BEGIN:VCALENDAR
-            METHOD:PUBLISH
-            BEGIN:VTIMEZONE
-            TZID:Europe/Berlin
-            END:VTIMEZONE
-            BEGIN:VEVENT
-            UID:1
-            BEGIN:VALARM
-            TRIGGER:-PT15M
-            END:VALARM
-            END:VEVENT
-            BEGIN:VEVENT
-            UID:2
-            END:VEVENT
-            END:VCALENDAR
-            """
+                BEGIN:VCALENDAR
+                METHOD:PUBLISH
+                BEGIN:VTIMEZONE
+                TZID:Europe/Berlin
+                END:VTIMEZONE
+                BEGIN:VEVENT
+                UID:1
+                BEGIN:VALARM
+                TRIGGER:-PT15M
+                END:VALARM
+                END:VEVENT
+                BEGIN:VEVENT
+                UID:2
+                END:VEVENT
+                END:VCALENDAR
+                """
                     .trimIndent()
             )
         assertEquals(1, roots.size)

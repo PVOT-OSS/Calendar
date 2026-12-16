@@ -20,9 +20,10 @@ import org.prauga.calendar.data.Agenda
 
 class Formats(private val context: Context) {
 
-    val zone: ZoneId =
-        runCatching { ZoneId.of(Utils.getTimeZone(context, null)) }
-            .getOrDefault(ZoneId.systemDefault())
+    val zone: ZoneId = runCatching {
+        ZoneId.of(Utils.getTimeZone(context, null))
+    }
+        .getOrDefault(ZoneId.systemDefault())
 
     private val locale = Locale.getDefault()
     private val is24 = DateFormat.is24HourFormat(context)

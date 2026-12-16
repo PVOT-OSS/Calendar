@@ -68,20 +68,19 @@ fun createPerCalendarChannels(context: Context, nm: NotificationManager) {
     // We want to delete these channels because they don't correspond to any calendars (anymore)
     toDelete.forEach { nm.deleteNotificationChannel(it.id) }
 
-    val channels =
-        calendars.map {
-            NotificationChannel(
-                    channelId(it.id),
-                    if (it.displayName.isNullOrBlank())
-                        context.getString(R.string.preferences_calendar_no_display_name)
-                    else it.displayName,
-                    NotificationManager.IMPORTANCE_HIGH,
-                )
-                .apply {
-                    enableLights(true)
-                    group = ALERT_CHANNEL_GROUP_ID
-                }
-        }
+    val channels = calendars.map {
+        NotificationChannel(
+                channelId(it.id),
+                if (it.displayName.isNullOrBlank())
+                    context.getString(R.string.preferences_calendar_no_display_name)
+                else it.displayName,
+                NotificationManager.IMPORTANCE_HIGH,
+            )
+            .apply {
+                enableLights(true)
+                group = ALERT_CHANNEL_GROUP_ID
+            }
+    }
 
     channels.forEach { nm.createNotificationChannel(it) }
 }

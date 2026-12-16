@@ -61,8 +61,9 @@ object TasksRepository {
     fun isEnabled(context: Context) =
         GeneralPreferences.getSharedPreferences(context).getBoolean(PREF_ENABLED, false)
 
-    fun installedProviders(context: Context): List<Provider> =
-        PROVIDERS.filter { context.packageManager.resolveContentProvider(it.authority, 0) != null }
+    fun installedProviders(context: Context): List<Provider> = PROVIDERS.filter {
+        context.packageManager.resolveContentProvider(it.authority, 0) != null
+    }
 
     private fun canRead(context: Context, provider: Provider) =
         ContextCompat.checkSelfPermission(context, provider.readPermission) ==

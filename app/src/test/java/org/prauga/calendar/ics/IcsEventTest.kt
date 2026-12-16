@@ -27,32 +27,32 @@ class IcsEventTest {
         val cal =
             parse(
                 """
-            METHOD:REQUEST
-            BEGIN:VEVENT
-            UID:abc@example.com
-            SEQUENCE:2
-            SUMMARY:Team sync\, weekly
-            LOCATION:Room 1
-            DESCRIPTION:Line 1\nLine 2
-            URL:https://example.com/meet
-            DTSTART;TZID=Europe/Berlin:20260701T100000
-            DTEND;TZID=Europe/Berlin:20260701T110000
-            ORGANIZER;CN=Boss:mailto:boss@example.com
-            ATTENDEE;CN=Jane;ROLE=OPT-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:jane@example.com
-            ATTENDEE;CUTYPE=ROOM:mailto:room@example.com
-            CLASS:PRIVATE
-            TRANSP:TRANSPARENT
-            STATUS:TENTATIVE
-            BEGIN:VALARM
-            ACTION:DISPLAY
-            TRIGGER:-PT15M
-            END:VALARM
-            BEGIN:VALARM
-            ACTION:EMAIL
-            TRIGGER;RELATED=START:-P1D
-            END:VALARM
-            END:VEVENT
-            """
+                METHOD:REQUEST
+                BEGIN:VEVENT
+                UID:abc@example.com
+                SEQUENCE:2
+                SUMMARY:Team sync\, weekly
+                LOCATION:Room 1
+                DESCRIPTION:Line 1\nLine 2
+                URL:https://example.com/meet
+                DTSTART;TZID=Europe/Berlin:20260701T100000
+                DTEND;TZID=Europe/Berlin:20260701T110000
+                ORGANIZER;CN=Boss:mailto:boss@example.com
+                ATTENDEE;CN=Jane;ROLE=OPT-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:jane@example.com
+                ATTENDEE;CUTYPE=ROOM:mailto:room@example.com
+                CLASS:PRIVATE
+                TRANSP:TRANSPARENT
+                STATUS:TENTATIVE
+                BEGIN:VALARM
+                ACTION:DISPLAY
+                TRIGGER:-PT15M
+                END:VALARM
+                BEGIN:VALARM
+                ACTION:EMAIL
+                TRIGGER;RELATED=START:-P1D
+                END:VALARM
+                END:VEVENT
+                """
                     .trimIndent()
             )
         assertEquals("REQUEST", cal.method)
@@ -127,14 +127,14 @@ class IcsEventTest {
         val e =
             parse(
                     """
-            BEGIN:VEVENT
-            UID:r
-            DTSTART:20260105T090000Z
-            DURATION:PT30M
-            RRULE:FREQ=WEEKLY;BYDAY=MO
-            EXDATE:20260112T090000Z,20260119T090000Z
-            END:VEVENT
-            """
+                    BEGIN:VEVENT
+                    UID:r
+                    DTSTART:20260105T090000Z
+                    DURATION:PT30M
+                    RRULE:FREQ=WEEKLY;BYDAY=MO
+                    EXDATE:20260112T090000Z,20260119T090000Z
+                    END:VEVENT
+                    """
                         .trimIndent()
                 )
                 .events
@@ -152,14 +152,14 @@ class IcsEventTest {
         val events =
             parse(
                 """
-            METHOD:CANCEL
-            BEGIN:VEVENT
-            UID:r
-            RECURRENCE-ID:20260112T090000Z
-            DTSTART:20260112T100000Z
-            STATUS:CANCELLED
-            END:VEVENT
-            """
+                METHOD:CANCEL
+                BEGIN:VEVENT
+                UID:r
+                RECURRENCE-ID:20260112T090000Z
+                DTSTART:20260112T100000Z
+                STATUS:CANCELLED
+                END:VEVENT
+                """
                     .trimIndent()
             )
         assertEquals("CANCEL", events.method)

@@ -183,22 +183,21 @@ data class IcsEvent(
             props: List<IcsProperty>,
             start: IcsDateTime,
             onWarning: (String) -> Unit,
-        ): List<IcsDateTime> =
-            props.flatMap { prop ->
-                val isDate = prop.param("VALUE") == "DATE"
-                prop.value.split(',').mapNotNull { value ->
-                    val v = value.trim()
-                    if (v.isEmpty() || prop.param("VALUE") == "PERIOD" || v.contains('/')) null
-                    else
-                        IcsTime.parseValue(
-                            v,
-                            isDate || (v.length == 8 && start.allDay),
-                            prop.param("TZID"),
-                            start.timeZone,
-                            onWarning,
-                        )
-                }
+        ): List<IcsDateTime> = props.flatMap { prop ->
+            val isDate = prop.param("VALUE") == "DATE"
+            prop.value.split(',').mapNotNull { value ->
+                val v = value.trim()
+                if (v.isEmpty() || prop.param("VALUE") == "PERIOD" || v.contains('/')) null
+                else
+                    IcsTime.parseValue(
+                        v,
+                        isDate || (v.length == 8 && start.allDay),
+                        prop.param("TZID"),
+                        start.timeZone,
+                        onWarning,
+                    )
             }
+        }
 
         private fun emailOf(value: String): String? {
             val v = value.trim()

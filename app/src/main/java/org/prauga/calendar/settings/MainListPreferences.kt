@@ -234,7 +234,9 @@ class MainListPreferences : PreferenceFragmentCompat() {
                 val downloadIntent =
                     Intent(
                         Intent.ACTION_VIEW,
-                        Uri.parse("https://f-droid.org/repository/browse/?fdid=at.bitfire.davdroid"),
+                        Uri.parse(
+                            "https://f-droid.org/repository/browse/?fdid=at.bitfire.davdroid"
+                        ),
                     )
                 if (downloadIntent.resolveActivity(requireActivity().packageManager) != null) {
                     startActivity(downloadIntent)
