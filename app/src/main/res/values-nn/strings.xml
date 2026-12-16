@@ -11,7 +11,6 @@
         <item quantity="other"><xliff:g id="count">%d</xliff:g> timar</item>
     </plurals>
     <string name="tomorrow">I morgon</string>
-    <string name="no_reminder_label">Ingen</string>
     <string name="menu_preferences">Innstillingar</string>
     <string name="calendar_color_picker_dialog_title">Kalenderlet</string>
     <string name="response_maybe">Kan henda</string>

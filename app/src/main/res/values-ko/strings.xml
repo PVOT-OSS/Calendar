@@ -144,7 +144,6 @@
     <string name="cal_import_error_msg">달력을 가져오는데 실패하였습니다</string>
     <string name="foreground_notification_channel_name">동기화 경고</string>
     <string name="foreground_notification_channel_description">내부 동기화를 위해 필요한 알림입니다. 비활성화해도 괜찮습니다.</string>
-    <string name="no_reminder_label">없음</string>
     <string name="preferences_system_theme">시스템 기본값</string>
     <string name="source_code">소스 코드</string>
     <string name="preferences_calendar_color">색상</string>

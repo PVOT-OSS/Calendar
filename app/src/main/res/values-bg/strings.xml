@@ -126,7 +126,6 @@
         <item quantity="one">+ 1 събитие</item>
         <item quantity="other">+ <xliff:g id="count">%d</xliff:g> събития</item>
     </plurals>
-    <string name="no_reminder_label">Няма</string>
     <plurals name="Nweeks">
         <item quantity="one">1 седмица</item>
         <item quantity="other"><xliff:g id="count">%d</xliff:g> седмици</item>

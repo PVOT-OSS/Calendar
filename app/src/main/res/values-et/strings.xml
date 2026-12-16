@@ -128,7 +128,6 @@
         <item quantity="one" msgid="431585781647034528">"+1 sündmus"</item>
         <item quantity="other" msgid="3609243840882275136">"+<xliff:g id="COUNT">%d</xliff:g> sündmust"</item>
     </plurals>
-    <string name="no_reminder_label">Puudub</string>
     <string name="preferences_light_theme">Hele</string>
     <string name="preferences_black_theme">Must</string>
     <string name="foreground_notification_channel_name">Taustaülesanded</string>

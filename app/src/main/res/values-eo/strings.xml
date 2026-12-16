@@ -131,7 +131,6 @@
         <item quantity="one">1 semajno</item>
         <item quantity="other"><xliff:g id="count">%d</xliff:g> semajnoj</item>
     </plurals>
-    <string name="no_reminder_label">Nenio</string>
     <string name="email_picker_label">Retmesaĝi per</string>
     <string name="quick_response_settings_summary">Redakti defaŭltajn respondojn de retmesaĝaj respondadoj al gastoj</string>
     <string name="quick_response_email_failed">Malsukcesis trovi retmesaĝan programon</string>

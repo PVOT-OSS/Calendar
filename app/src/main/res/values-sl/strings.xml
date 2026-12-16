@@ -144,7 +144,6 @@
         <item quantity="few">+<xliff:g id="count">%d</xliff:g> dogodke</item>
         <item quantity="other">+<xliff:g id="count">%d</xliff:g> dogodkov</item>
     </plurals>
-    <string name="no_reminder_label">Brez</string>
     <string name="two_hours">2 uri</string>
     <string name="foreground_notification_title">Načrtovanje novih opomnikov…</string>
     <string name="user_rejected_calendar_write_permission">Etar za pravilno delovanje potrebuje dovoljenja za branje in pisanje koledarja. Prosimo, poskusite znova.</string>

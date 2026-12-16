@@ -201,7 +201,6 @@
     <string name="rsvp_tentative">Atsakė gal.</string>
     <string name="rsvp_declined">Atsakė ne.</string>
     <string name="rsvp_accepted">Atsakė taip.</string>
-    <string name="no_reminder_label">Nėra</string>
     <plurals name="Nweeks">
         <item quantity="one">1 savaitė</item>
         <item quantity="few"><xliff:g id="count">%d</xliff:g> savaitės</item>

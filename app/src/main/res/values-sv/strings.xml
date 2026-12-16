@@ -154,7 +154,6 @@
     <string name="foreground_notification_channel_name">Varningssynkronisering</string>
     <string name="foreground_notification_channel_description">Aviseringar krävs för intern synk. Du kan säkert gömma den här kanalen.</string>
     <string name="preferences_system_theme">Systemets standard</string>
-    <string name="no_reminder_label">Inga</string>
     <string name="offline_account_name">Ej uppkopplad kalender</string>
     <string name="preferences_menu_about">Om Etar</string>
     <string name="preferences_list_add_offline_cancel">Avbryt</string>

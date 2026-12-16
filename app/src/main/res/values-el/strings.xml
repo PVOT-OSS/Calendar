@@ -191,7 +191,6 @@
     <string name="rsvp_declined">Απάντησε όχι.</string>
     <string name="rsvp_tentative">Απάντησε ίσως.</string>
     <string name="rsvp_accepted">Απάντησε ναι.</string>
-    <string name="no_reminder_label">Κανένα</string>
     <string name="foreground_notification_title">Προγραμματίζονται νέες υπενθυμίσεις…</string>
     <string name="no_snooze_label">Κανένα</string>
     <plurals name="Nweeks">

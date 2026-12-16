@@ -183,7 +183,6 @@
     <string name="preferences_pure_black_night_mode">Mode malam hitam pekat</string>
     <string name="foreground_notification_channel_name">Proses latar belakang</string>
     <string name="foreground_notification_channel_description">Notifikasi dibutuhkan untuk penyinkronan internal. Anda dapat menyembunyikan kanal ini.</string>
-    <string name="no_reminder_label">Tak Satu Pun</string>
     <plurals name="Nweeks">
         <item quantity="other"><xliff:g id="count">%d</xliff:g> minggu</item>
     </plurals>

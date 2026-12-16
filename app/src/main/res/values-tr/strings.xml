@@ -192,7 +192,6 @@
     <string name="preferences_list_add_remote_etesync">EteSync takvimi ekle</string>
     <string name="preferences_list_add_remote">CalDAV takvimi ekle</string>
     <string name="preferences_pure_black_night_mode">Saf siyah gece modu</string>
-    <string name="no_reminder_label">Yok</string>
     <plurals name="Nweeks">
         <item quantity="one">1 hafta</item>
         <item quantity="other"><xliff:g id="count">%d</xliff:g> hafta</item>

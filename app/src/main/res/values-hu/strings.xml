@@ -192,7 +192,6 @@
     <string name="preferences_pure_black_night_mode">Teljesen fekete éjszakai mód</string>
     <string name="foreground_notification_channel_description">A belső szinkronizáláshoz kapcsolódó értesítések- Elrejtheti ezt a csatornát.</string>
     <string name="foreground_notification_channel_name">Háttér feladatok</string>
-    <string name="no_reminder_label">Nincs</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Gépelje be az országnevet"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Lekérdezés törlése"</string>
     <string name="no_results_found" msgid="5475293015394772651">"Nincs találat"</string>

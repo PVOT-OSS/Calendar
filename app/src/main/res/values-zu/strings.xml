@@ -133,7 +133,6 @@
         <item quantity="one" msgid="431585781647034528">"+1 umcimbi"</item>
         <item quantity="other" msgid="3609243840882275136">"+<xliff:g id="COUNT">%d</xliff:g> imicimbi"</item>
     </plurals>
-    <string name="no_reminder_label">Lutho</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Thayipha igama lezwe"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Sula inkinga"</string>
     <string name="no_results_found" msgid="5475293015394772651">"Akunamiphumela etholakele"</string>

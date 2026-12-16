@@ -187,7 +187,6 @@
         <item quantity="one">1 semana</item>
         <item quantity="other"><xliff:g id="count">%d</xliff:g> semanas</item>
     </plurals>
-    <string name="no_reminder_label">Ningún</string>
     <string name="foreground_notification_title">Programando novos recordatorios…</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Escribe o nome do país"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Borrar consulta"</string>

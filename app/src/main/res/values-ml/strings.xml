@@ -33,7 +33,6 @@
         <item quantity="one">1 മിനിറ്റ്</item>
         <item quantity="other"><xliff:g id="count">%d</xliff:g> മിനിറ്റുകൾ</item>
     </plurals>
-    <string name="no_reminder_label">ഒന്നുമില്ല</string>
     <string name="no_title_label">(തലക്കെട്ട് ഇല്ല)</string>
     <string name="date_time_fmt"><xliff:g id="date">%1$s</xliff:g>,
 \n <xliff:g id="time_interval">%2$s</xliff:g></string>

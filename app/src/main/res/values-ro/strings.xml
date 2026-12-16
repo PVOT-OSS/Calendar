@@ -135,7 +135,6 @@
         <item quantity="few">+<xliff:g id="count">%d</xliff:g> evenimente</item>
         <item quantity="other">+<xliff:g id="count">%d</xliff:g> de evenimente</item>
     </plurals>
-    <string name="no_reminder_label">Niciunul</string>
     <string name="rsvp_tentative">Răspunse cu poate.</string>
     <string name="preferences_pure_black_night_mode">Mod de noapte cu negru pur</string>
     <string name="foreground_notification_channel_name">Sarcini de fundal</string>

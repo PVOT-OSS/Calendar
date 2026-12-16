@@ -192,7 +192,6 @@
     <string name="cal_import_error_msg">Methwyd â mewnforio i\'r calendr</string>
     <string name="foreground_notification_channel_name">Cydamseriad Hysbysiadau</string>
     <string name="foreground_notification_channel_description">Hysbysiad blaendir angenrheidiol er cydamseru hysbysiadau mewnol. I\'w ddistewi.</string>
-    <string name="no_reminder_label">Dim</string>
     <string name="no_snooze_label">Dim</string>
     <plurals name="Nweeks">
         <item quantity="zero"><xliff:g id="count">%d</xliff:g> wythnosau</item>

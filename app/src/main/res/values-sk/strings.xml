@@ -160,7 +160,6 @@
     <string name="cal_import_menu_title">Importovať udalosť</string>
     <string name="cal_nothing_to_import">Nič na importovanie</string>
     <string name="cal_import_error_msg">Importovanie do kalendára zlyhalo</string>
-    <string name="no_reminder_label">Žiadne</string>
     <string name="preferences_real_event_colors">Použiť skutočné farby udalostí</string>
     <string name="authors">Autori</string>
     <string name="preferences_calendar_configure_account">Nastaviť kalendár v %1$s</string>

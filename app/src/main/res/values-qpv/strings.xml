@@ -10,7 +10,6 @@
     <string name="today_at_time_fmt">Imadag na <xliff:g id="time_interval">%s</xliff:g></string>
     <string name="tomorrow_at_time_fmt">Mirajdag na <xliff:g id="time_interval">%s</xliff:g></string>
     <string name="no_title_label">(Nil namej)</string>
-    <string name="no_reminder_label">Nil</string>
     <string name="no_snooze_label">Nil</string>
     <plurals name="Nminutes">
         <item quantity="one"><xliff:g id="count">%d</xliff:g> fun</item>

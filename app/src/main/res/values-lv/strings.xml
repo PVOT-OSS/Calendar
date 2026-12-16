@@ -137,7 +137,6 @@
         <item quantity="one">+<xliff:g id="count">%d</xliff:g> pasākums</item>
         <item quantity="other">+<xliff:g id="count">%d</xliff:g> pasākumi</item>
     </plurals>
-    <string name="no_reminder_label">Nav</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">Ievadīt valsts nosaukumu</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Notīrīt vaicājumu"</string>
     <string name="no_results_found" msgid="5475293015394772651">Nekas netika atrasts</string>

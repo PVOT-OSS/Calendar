@@ -207,7 +207,6 @@
 \n
 \nW aplikacji DAVx⁵ można wyłączyć \'Zarządzanie kolorami kalendarza\', aby temu zapobiec.</string>
     <string name="preferences_list_add_offline_message">Kalendarze offline NIE SĄ synchronizowane z usługą w chmurze i są dostępne tylko w Twoim telefonie.</string>
-    <string name="no_reminder_label">Brak</string>
     <plurals name="Nweeks">
         <item quantity="one">1 tydzień</item>
         <item quantity="few"><xliff:g id="count">%d</xliff:g> tygodnie</item>

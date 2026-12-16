@@ -43,7 +43,6 @@
     <string name="rsvp_declined">ਨਾ ਵਜੋਂ ਜਵਾਬ ਦਿੱਤਾ।</string>
     <string name="rsvp_tentative">ਸ਼ਾਇਦ ਵਜੋਂ ਜਵਾਬ ਦਿੱਤਾ।</string>
     <string name="rsvp_accepted">ਹਾਂ ਵਜੋਂ ਜਵਾਬ ਦਿੱਤਾ।</string>
-    <string name="no_reminder_label">ਕੁਝ ਨਹੀਂ</string>
     <string name="foreground_notification_title">ਨਵੀਆਂ ਯਾਦ-ਸੂਚਨਾਵਾਂ ਦਾ ਸਮਾਂ ਤੈਅ ਹੋ ਰਿਹਾ…</string>
     <plurals name="Nweeks">
         <item quantity="one">1 ਹਫ਼ਤਾ</item>

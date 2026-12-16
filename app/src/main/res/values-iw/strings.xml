@@ -208,7 +208,6 @@
 \n
 \nב־DAVx⁵ ניתן להשבית ‚ניהול צבעי לוח שנה’ כדי למנוע זאת.</string>
     <string name="preferences_pure_black_night_mode">מצב לילה שחור טהור</string>
-    <string name="no_reminder_label">ללא</string>
     <plurals name="Nweeks">
         <item quantity="one">שבוע</item>
         <item quantity="two">שבועיים</item>

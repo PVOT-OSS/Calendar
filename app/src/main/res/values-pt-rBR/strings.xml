@@ -196,7 +196,6 @@
     <string name="source_code">Código-fonte</string>
     <string name="changelog">Registro de mudanças</string>
     <string name="app_copyright">© 2015-<xliff:g>%1$s</xliff:g> The Etar Project. Portions © 2005-<xliff:g>%1$s</xliff:g> The Android Open Source Project.</string>
-    <string name="no_reminder_label">Nenhum</string>
     <plurals name="Nweeks">
         <item quantity="one"><xliff:g id="count">%d</xliff:g> semana</item>
         <item quantity="many"><xliff:g id="count">%d</xliff:g> de semanas</item>

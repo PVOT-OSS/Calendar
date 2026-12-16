@@ -31,7 +31,6 @@
     </plurals>
     <string name="date_time_fmt">&lt;xliff: g ஐடி = \"தேதி\"&gt;%1$s &lt;/xliff: g&gt;, &lt;xliff: g ஐடி = \"time_interval\"&gt;%2$s &lt;/xliff: g&gt;</string>
     <string name="no_title_label">(தலைப்பு இல்லை)</string>
-    <string name="no_reminder_label">எதுவுமில்லை</string>
     <string name="no_snooze_label">எதுவுமில்லை</string>
     <plurals name="Nminutes">
         <item quantity="one">1 மணித்துளி</item>

@@ -190,5 +190,4 @@
         <item quantity="few"><xliff:g id="count">%d</xliff:g> seachdainean</item>
         <item quantity="other"><xliff:g id="count">%d</xliff:g> seachdain</item>
     </plurals>
-    <string name="no_reminder_label">Chan eil gin</string>
 </resources>

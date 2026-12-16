@@ -188,7 +188,6 @@
     <string name="preferences_list_add_remote">Gehitu CalDAV egutegia</string>
     <string name="preferences_pure_black_night_mode">Gau beltzeko modua</string>
     <string name="preferences_system_theme">Sistemaren lehenetsia</string>
-    <string name="no_reminder_label">Bat ere ez</string>
     <string name="foreground_notification_title">Gogorarazle berriak planifikatzen…</string>
     <plurals name="Nweeks">
         <item quantity="one">Aste 1</item>
