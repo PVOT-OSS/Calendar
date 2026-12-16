@@ -83,7 +83,6 @@
     <string name="dismiss_all_label">அனைத்தையும் நிராகரிக்கவும்</string>
     <string name="snooze_label">உறக்கநிலை</string>
     <string name="does_not_repeat">ஒரு முறை நிகழ்வு</string>
-    <string name="endByDate">; %s வரை</string>
     <plurals name="endByCount">
         <item quantity="one">; ஒரு முறை</item>
         <item quantity="other">; <xliff:g id="number">%d</xliff:g> முறை</item>
