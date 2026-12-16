@@ -29,7 +29,6 @@ import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import java.io.File
 import java.util.Formatter
 import java.util.Locale
 import kotlinx.coroutines.Dispatchers
@@ -59,11 +58,7 @@ class ImportActivity : AppCompatActivity() {
         applyTheme()
         super.onCreate(savedInstanceState)
         val uri = intent?.data
-        if (
-            uri == null ||
-                (uri.scheme != ContentResolver.SCHEME_CONTENT &&
-                    uri.scheme != ContentResolver.SCHEME_FILE)
-        ) {
+        if (uri?.scheme != ContentResolver.SCHEME_CONTENT) {
             Toast.makeText(this, R.string.cal_nothing_to_import, Toast.LENGTH_SHORT).show()
             finish()
             return
@@ -108,13 +103,9 @@ class ImportActivity : AppCompatActivity() {
 
     private fun readText(uri: Uri): String? =
         try {
-            val stream =
-                if (uri.scheme == ContentResolver.SCHEME_FILE) {
-                    File(uri.path ?: return null).inputStream()
-                } else {
-                    contentResolver.openInputStream(uri)
-                }
-            stream?.bufferedReader(Charsets.UTF_8)?.use { it.readText() }
+            contentResolver.openInputStream(uri)?.bufferedReader(Charsets.UTF_8)?.use {
+                it.readText()
+            }
         } catch (e: Exception) {
             null
         }
