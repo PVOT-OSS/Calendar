@@ -34,7 +34,7 @@ class WebcalActivity : AppCompatActivity() {
                 val market = Intent(Intent.ACTION_VIEW, Uri.parse("market://details?id=$ICSX5"))
                 try {
                     startActivity(market)
-                } catch (e: ActivityNotFoundException) {
+                } catch (_: ActivityNotFoundException) {
                     startActivity(
                         Intent(
                             Intent.ACTION_VIEW,

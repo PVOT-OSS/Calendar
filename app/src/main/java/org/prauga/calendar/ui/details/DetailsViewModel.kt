@@ -15,7 +15,10 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import org.prauga.calendar.common.tryOrLog
 import org.prauga.calendar.event.EventCopier
+
+private const val TAG = "DetailsViewModel"
 
 data class DetailsState(
     val loading: Boolean = true,
@@ -72,10 +75,12 @@ class DetailsViewModel(application: Application) : AndroidViewModel(application)
         val details = s.details ?: return
         viewModelScope.launch {
             withContext(Dispatchers.IO) {
-                if (onlyThis && details.rrule != null) {
-                    EventDetailsLoader.respondOnce(resolver, details, s.begin, s.end, status)
-                } else {
-                    EventDetailsLoader.respond(resolver, details, status)
+                tryOrLog(TAG, "answer the invitation", false) {
+                    if (onlyThis && details.rrule != null) {
+                        EventDetailsLoader.respondOnce(resolver, details, s.begin, s.end, status)
+                    } else {
+                        EventDetailsLoader.respond(resolver, details, status)
+                    }
                 }
             }
             load()
@@ -87,8 +92,9 @@ class DetailsViewModel(application: Application) : AndroidViewModel(application)
         viewModelScope.launch {
             val id =
                 withContext(Dispatchers.IO) {
-                    runCatching { EventCopier(resolver).copy(details.id, details.calendar) }
-                        .getOrNull()
+                    tryOrLog(TAG, "duplicate the event", null) {
+                        EventCopier(resolver).copy(details.id, details.calendar)
+                    }
                 }
             onDone(id != null)
         }

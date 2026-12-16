@@ -13,12 +13,12 @@ import android.net.Uri
 import android.provider.CalendarContract
 import android.provider.CalendarContract.Calendars
 import android.provider.CalendarContract.Events
-import android.util.Log
 import java.time.LocalDate
 import java.time.ZoneOffset
 import java.util.Locale
 import org.json.JSONObject
 import org.prauga.calendar.R
+import org.prauga.calendar.common.tryOrLog
 import org.prauga.calendar.settings.GeneralPreferences
 
 object HolidaySync {
@@ -46,16 +46,17 @@ object HolidaySync {
         val array = JSONObject(readAsset(context, "holidays/$code.json")).getJSONArray("holidays")
         return (0 until array.length()).mapNotNull {
             val entry = array.getJSONArray(it)
-            runCatching { Holiday(LocalDate.parse(entry.getString(0)), entry.getString(1)) }
-                .getOrNull()
+            tryOrLog(TAG, "read a holiday", null) {
+                Holiday(LocalDate.parse(entry.getString(0)), entry.getString(1))
+            }
         }
     }
 
     @Synchronized
-    fun sync(context: Context) {
+    fun sync(context: Context): Boolean {
         val resolver = context.contentResolver
         val selected = selectedCountries(context)
-        try {
+        return tryOrLog(TAG, "sync holidays", false) {
             val existing = holidayCalendars(resolver)
             for ((code, id) in existing) {
                 if (code !in selected)
@@ -69,8 +70,7 @@ object HolidaySync {
                 val id = existing[code] ?: createCalendar(context, code) ?: continue
                 apply(resolver, id, code, holidays(context, code))
             }
-        } catch (e: RuntimeException) {
-            Log.w(TAG, "Holiday sync failed", e)
+            true
         }
     }
 
@@ -79,8 +79,7 @@ object HolidaySync {
         val prefs = GeneralPreferences.getSharedPreferences(context)
         val version = readAsset(context, "holidays/index.json").hashCode()
         if (prefs.getInt(PREF_DATA_VERSION, 0) == version) return
-        sync(context)
-        prefs.edit().putInt(PREF_DATA_VERSION, version).apply()
+        if (sync(context)) prefs.edit().putInt(PREF_DATA_VERSION, version).apply()
     }
 
     private const val PREF_DATA_VERSION = "holidays_data_version"

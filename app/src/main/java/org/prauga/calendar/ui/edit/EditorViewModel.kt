@@ -21,6 +21,7 @@ import kotlinx.coroutines.withContext
 import org.prauga.calendar.EventRecurrenceFormatter
 import org.prauga.calendar.calendarcommon2.EventRecurrence
 import org.prauga.calendar.calendarcommon2.Time
+import org.prauga.calendar.common.tryOrLog
 import org.prauga.calendar.event.RepeatPresets
 import org.prauga.calendar.persistence.CalendarTarget
 import org.prauga.calendar.persistence.WritableCalendars
@@ -235,37 +236,36 @@ class EditorViewModel(application: Application) : AndroidViewModel(application) 
                 .apply()
             val ok =
                 withContext(Dispatchers.IO) {
-                    runCatching {
-                            val before = original
-                            if (editingId >= 0 && before != null && s.recurring && scope != null) {
-                                EventWriter.updateSeries(
-                                    context.contentResolver,
-                                    editingId,
-                                    occurrenceBegin,
-                                    occurrenceEnd,
-                                    s.draft,
-                                    before,
-                                    zone,
-                                    scope,
-                                )
-                            } else if (editingId >= 0 && before != null) {
-                                EventWriter.update(
-                                    context.contentResolver,
-                                    editingId,
-                                    s.draft,
-                                    before,
-                                    zone,
-                                )
-                            } else {
-                                EventWriter.insert(
-                                    context.contentResolver,
-                                    s.draft,
-                                    zone,
-                                    s.calendar?.accountName,
-                                ) != null
-                            }
+                    tryOrLog(TAG, "save the event", false) {
+                        val before = original
+                        if (editingId >= 0 && before != null && s.recurring && scope != null) {
+                            EventWriter.updateSeries(
+                                context.contentResolver,
+                                editingId,
+                                occurrenceBegin,
+                                occurrenceEnd,
+                                s.draft,
+                                before,
+                                zone,
+                                scope,
+                            )
+                        } else if (editingId >= 0 && before != null) {
+                            EventWriter.update(
+                                context.contentResolver,
+                                editingId,
+                                s.draft,
+                                before,
+                                zone,
+                            )
+                        } else {
+                            EventWriter.insert(
+                                context.contentResolver,
+                                s.draft,
+                                zone,
+                                s.calendar?.accountName,
+                            ) != null
                         }
-                        .getOrDefault(false)
+                    }
                 }
             _state.update { it.copy(saving = false) }
             onDone(ok)
@@ -273,4 +273,5 @@ class EditorViewModel(application: Application) : AndroidViewModel(application) 
     }
 }
 
+private const val TAG = "EditorViewModel"
 private const val PREF_LAST_CALENDAR = "quick_create_last_calendar"

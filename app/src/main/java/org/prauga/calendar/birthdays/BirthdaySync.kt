@@ -17,11 +17,12 @@ import android.provider.CalendarContract.Calendars
 import android.provider.CalendarContract.Events
 import android.provider.ContactsContract
 import android.provider.ContactsContract.CommonDataKinds
-import android.util.Log
 import androidx.core.content.ContextCompat
+import java.time.DateTimeException
 import java.time.LocalDate
 import java.time.ZoneOffset
 import org.prauga.calendar.R
+import org.prauga.calendar.common.tryOrLog
 
 object BirthdaySync {
     private const val TAG = "BirthdaySync"
@@ -41,13 +42,11 @@ object BirthdaySync {
     fun sync(context: Context): Boolean {
         if (!hasPermission(context)) return false
         val resolver = context.contentResolver
-        return try {
-            val calendarId = calendarId(resolver) ?: createCalendar(context) ?: return false
+        return tryOrLog(TAG, "sync birthdays", false) {
+            val calendarId =
+                calendarId(resolver) ?: createCalendar(context) ?: return@tryOrLog false
             apply(resolver, calendarId, readContacts(context))
             true
-        } catch (e: RuntimeException) {
-            Log.w(TAG, "Birthday sync failed", e)
-            false
         }
     }
 
@@ -158,7 +157,9 @@ object BirthdaySync {
                     )
                 else -> null
             }
-        } catch (e: RuntimeException) {
+        } catch (_: DateTimeException) {
+            null
+        } catch (_: NumberFormatException) {
             null
         }
     }

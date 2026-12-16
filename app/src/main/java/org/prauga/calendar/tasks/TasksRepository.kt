@@ -5,6 +5,7 @@
 
 package org.prauga.calendar.tasks
 
+import android.content.ActivityNotFoundException
 import android.content.ContentUris
 import android.content.ContentValues
 import android.content.Context
@@ -23,10 +24,12 @@ import java.util.concurrent.ConcurrentHashMap
 import org.dmfs.rfc5545.DateTime
 import org.dmfs.rfc5545.iterable.RecurrenceSet
 import org.dmfs.rfc5545.iterable.instanceiterable.RuleInstances
+import org.dmfs.rfc5545.recur.InvalidRecurrenceRuleException
 import org.dmfs.rfc5545.recur.RecurrenceRule
 import org.prauga.calendar.Event
 import org.prauga.calendar.Utils
 import org.prauga.calendar.calendarcommon2.Time
+import org.prauga.calendar.common.tryOrLog
 import org.prauga.calendar.settings.GeneralPreferences
 
 object TasksRepository {
@@ -84,7 +87,7 @@ object TasksRepository {
         val to = time.setJulianDay(endDay + 1)
         for (provider in installedProviders(context)) {
             if (!canRead(context, provider)) continue
-            try {
+            tryOrLog(TAG, "read tasks from ${provider.authority}", Unit) {
                 context.contentResolver
                     .query(
                         Uri.parse("content://${provider.authority}/tasks"),
@@ -115,8 +118,6 @@ object TasksRepository {
                         }
                     }
                 appendRepeating(context, provider, events, startDay, endDay, from, to, tz)
-            } catch (e: RuntimeException) {
-                Log.w(TAG, "Couldn't read tasks from ${provider.authority}", e)
             }
         }
     }
@@ -213,7 +214,9 @@ object TasksRepository {
                 if (t >= until || result.size >= 1000) break
                 result += t
             }
-        } catch (e: Exception) {
+        } catch (e: InvalidRecurrenceRuleException) {
+            Log.w(TAG, "Bad task RRULE $rrule", e)
+        } catch (e: IllegalArgumentException) {
             Log.w(TAG, "Bad task RRULE $rrule", e)
         }
         return result
@@ -354,15 +357,21 @@ object TasksRepository {
         return try {
             context.startActivity(view)
             true
-        } catch (e: RuntimeException) {
-            val pkg =
-                context.packageManager.resolveContentProvider(provider.authority, 0)?.packageName
-                    ?: return false
-            context.packageManager.getLaunchIntentForPackage(pkg)?.let {
-                context.startActivity(it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-                true
-            } ?: false
+        } catch (_: ActivityNotFoundException) {
+            openApp(context, provider)
+        } catch (_: SecurityException) {
+            openApp(context, provider)
         }
+    }
+
+    private fun openApp(context: Context, provider: Provider): Boolean {
+        val packageName =
+            context.packageManager.resolveContentProvider(provider.authority, 0)?.packageName
+        val launch =
+            packageName?.let { context.packageManager.getLaunchIntentForPackage(it) }
+                ?: return false
+        context.startActivity(launch.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        return true
     }
 
     fun toggleDone(context: Context, eventId: Long): Boolean {
@@ -370,11 +379,11 @@ object TasksRepository {
         if (!canToggle(eventId) || !canWrite(context, provider)) return false
         val uri =
             ContentUris.withAppendedId(Uri.parse("content://${provider.authority}/tasks"), taskId)
-        return try {
+        return tryOrLog(TAG, "update the task", false) {
             val done =
                 context.contentResolver.query(uri, arrayOf("status"), null, null, null)?.use {
                     it.moveToFirst() && it.getInt(0) == STATUS_COMPLETED
-                } ?: return false
+                } ?: return@tryOrLog false
             context.contentResolver.update(
                 uri,
                 ContentValues().apply {
@@ -383,9 +392,6 @@ object TasksRepository {
                 null,
                 null,
             ) > 0
-        } catch (e: RuntimeException) {
-            Log.w(TAG, "Couldn't update task", e)
-            false
         }
     }
 

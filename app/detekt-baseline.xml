@@ -19,7 +19,6 @@
     <ID>CyclomaticComplexMethod:TasksRepository.kt:TasksRepository$@JvmStatic fun mergeIntoAgenda: Cursor</ID>
     <ID>CyclomaticComplexMethod:Timeline.kt:@Composable fun Timeline</ID>
     <ID>DestructuringDeclarationWithTooManyEntries:IcsTime.kt:IcsTime$val (sign, weeks, days, hours, minutes, seconds) = match.destructured</ID>
-    <ID>EmptyCatchBlock:AppShortcuts.kt:AppShortcuts${}</ID>
     <ID>EmptyFunctionBlock:AddOfflineCalendarDialogFragment.kt:AddOfflineCalendarDialogFragment.&lt;no name provided&gt;${}</ID>
     <ID>EmptyFunctionBlock:ImportActivity.kt:ImportActivity.&lt;no name provided&gt;${}</ID>
     <ID>ForEachOnRange:MonthGrid.kt:a.startDay..a.endDay</ID>
@@ -168,10 +167,8 @@
     <ID>ModifierMissing:EditorScreen.kt:@Composable fun EditorScreen</ID>
     <ID>ModifierWithoutDefault:WeekGrid.kt:modifier: Modifier</ID>
     <ID>NestedBlockDepth:IcsImporter.kt:IcsImporter$fun import: ImportResult</ID>
-    <ID>NestedBlockDepth:TasksRepository.kt:TasksRepository$@JvmStatic fun appendTasks</ID>
     <ID>ParameterNaming:CalendarApp.kt:onLaunched: () -&gt; Unit = {}</ID>
     <ID>ParameterNaming:MainActivity.kt:onGranted: () -&gt; Unit</ID>
-    <ID>ReturnCount:BirthdaySync.kt:BirthdaySync$@Synchronized fun sync: Boolean</ID>
     <ID>ReturnCount:CalendarColorPickerDialogX.kt:CalendarColorPickerDialogX.QueryService$override fun onQueryComplete</ID>
     <ID>ReturnCount:CalendarDefaults.kt:CalendarDefaults$fun reminderMinutes: Int</ID>
     <ID>ReturnCount:CalendarPreferences.kt:CalendarPreferences$private fun getAuthenticatorInfo: AuthenticatorInfo?</ID>
@@ -200,29 +197,10 @@
     <ID>ReturnCount:SeriesWriter.kt:SeriesWriter$fun ensureSyncId: String?</ID>
     <ID>ReturnCount:SeriesWriter.kt:SeriesWriter$private fun updateExdates</ID>
     <ID>ReturnCount:TasksRepository.kt:TasksRepository$@JvmStatic fun mergeIntoAgenda: Cursor</ID>
-    <ID>ReturnCount:TasksRepository.kt:TasksRepository$fun open: Boolean</ID>
     <ID>ReturnCount:TasksRepository.kt:TasksRepository$fun toggleDone: Boolean</ID>
     <ID>ReturnCount:ThemeUtils.kt:ThemeUtils$fun getSuffix: String</ID>
-    <ID>SwallowedException:AppShortcuts.kt:AppShortcuts$e: RuntimeException</ID>
-    <ID>SwallowedException:BirthdaySync.kt:BirthdaySync$e: RuntimeException</ID>
-    <ID>SwallowedException:IcsTime.kt:IcsTime$e: RuntimeException</ID>
-    <ID>SwallowedException:IcsTime.kt:IcsTime$e: Throwable</ID>
-    <ID>SwallowedException:ImportActivity.kt:ImportActivity$e: ActivityNotFoundException</ID>
-    <ID>SwallowedException:ImportActivity.kt:ImportActivity$e: Exception</ID>
-    <ID>SwallowedException:NextEventTileService.kt:NextEventTileService$e: SecurityException</ID>
-    <ID>SwallowedException:OnboardingActivity.kt:OnboardingActivity$e: ActivityNotFoundException</ID>
-    <ID>SwallowedException:TasksRepository.kt:TasksRepository$e: RuntimeException</ID>
-    <ID>SwallowedException:WebcalActivity.kt:WebcalActivity$e: ActivityNotFoundException</ID>
     <ID>ThrowingExceptionsWithoutMessageOrCause:CalendarDataSource.kt:CalendarDataSource$IllegalArgumentException()</ID>
-    <ID>TooGenericExceptionCaught:AppShortcuts.kt:AppShortcuts$e: RuntimeException</ID>
-    <ID>TooGenericExceptionCaught:BirthdaySync.kt:BirthdaySync$e: RuntimeException</ID>
-    <ID>TooGenericExceptionCaught:HolidaySync.kt:HolidaySync$e: RuntimeException</ID>
     <ID>TooGenericExceptionCaught:IcsImporter.kt:IcsImporter$e: RuntimeException</ID>
-    <ID>TooGenericExceptionCaught:IcsTime.kt:IcsTime$e: RuntimeException</ID>
-    <ID>TooGenericExceptionCaught:IcsTime.kt:IcsTime$e: Throwable</ID>
-    <ID>TooGenericExceptionCaught:ImportActivity.kt:ImportActivity$e: Exception</ID>
-    <ID>TooGenericExceptionCaught:TasksRepository.kt:TasksRepository$e: Exception</ID>
-    <ID>TooGenericExceptionCaught:TasksRepository.kt:TasksRepository$e: RuntimeException</ID>
     <ID>TooManyFunctions:CalendarColorPickerDialogX.kt:CalendarColorPickerDialogX : ColorPickerDialog</ID>
     <ID>TooManyFunctions:DynamicTheme.kt:org.prauga.calendar.theme.DynamicTheme.kt</ID>
     <ID>TooManyFunctions:GeneralPreferences.kt:GeneralPreferences : PreferenceFragmentCompatOnSharedPreferenceChangeListenerOnPreferenceChangeListenerOnTimeZoneSetListener</ID>

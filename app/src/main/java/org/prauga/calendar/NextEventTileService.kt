@@ -84,7 +84,7 @@ class NextEventTileService : TileService() {
                     }
                     allDay
                 }
-        } catch (e: SecurityException) {
+        } catch (_: SecurityException) {
             null
         }
     }

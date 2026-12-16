@@ -117,7 +117,7 @@ class OnboardingActivity : AppCompatActivity() {
         }
         try {
             startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("market://details?id=$DAVX5")))
-        } catch (e: ActivityNotFoundException) {
+        } catch (_: ActivityNotFoundException) {
             startActivity(
                 Intent(Intent.ACTION_VIEW, Uri.parse("https://f-droid.org/packages/$DAVX5/"))
             )

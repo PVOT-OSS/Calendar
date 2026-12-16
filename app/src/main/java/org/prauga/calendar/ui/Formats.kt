@@ -7,6 +7,7 @@ package org.prauga.calendar.ui
 
 import android.content.Context
 import android.text.format.DateFormat
+import java.time.DateTimeException
 import java.time.Instant
 import java.time.LocalDate
 import java.time.LocalTime
@@ -20,10 +21,12 @@ import org.prauga.calendar.data.Agenda
 
 class Formats(private val context: Context) {
 
-    val zone: ZoneId = runCatching {
-        ZoneId.of(Utils.getTimeZone(context, null))
-    }
-        .getOrDefault(ZoneId.systemDefault())
+    val zone: ZoneId =
+        try {
+            ZoneId.of(Utils.getTimeZone(context, null))
+        } catch (_: DateTimeException) {
+            ZoneId.systemDefault()
+        }
 
     private val locale = Locale.getDefault()
     private val is24 = DateFormat.is24HourFormat(context)

@@ -10,11 +10,13 @@ import android.content.Intent
 import androidx.core.content.pm.ShortcutInfoCompat
 import androidx.core.content.pm.ShortcutManagerCompat
 import androidx.core.graphics.drawable.IconCompat
+import org.prauga.calendar.common.tryOrLog
 import org.prauga.calendar.ui.MainActivity
 import org.prauga.calendar.ui.edit.EditorActivity
 import org.prauga.calendar.ui.search.SearchActivity
 
 object AppShortcuts {
+    private const val TAG = "AppShortcuts"
 
     fun publish(context: Context) {
         val shortcuts =
@@ -54,8 +56,8 @@ object AppShortcuts {
                     .setRank(2)
                     .build(),
             )
-        try {
+        tryOrLog(TAG, "publish the shortcuts", false) {
             ShortcutManagerCompat.setDynamicShortcuts(context, shortcuts)
-        } catch (e: RuntimeException) {}
+        }
     }
 }

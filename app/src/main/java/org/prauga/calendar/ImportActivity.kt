@@ -34,6 +34,7 @@ import java.util.Locale
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import org.prauga.calendar.common.tryOrLog
 import org.prauga.calendar.event.ExtendedProperty
 import org.prauga.calendar.ics.IcsCalendar
 import org.prauga.calendar.ics.IcsEvent
@@ -102,12 +103,10 @@ class ImportActivity : AppCompatActivity() {
     }
 
     private fun readText(uri: Uri): String? =
-        try {
+        tryOrLog(TAG, "read the calendar file", null) {
             contentResolver.openInputStream(uri)?.bufferedReader(Charsets.UTF_8)?.use {
                 it.readText()
             }
-        } catch (e: Exception) {
-            null
         }
 
     private fun show(parsed: IcsCalendar, writable: List<CalendarTarget>) {
@@ -270,7 +269,7 @@ class ImportActivity : AppCompatActivity() {
             }
         try {
             startActivity(intent)
-        } catch (e: ActivityNotFoundException) {
+        } catch (_: ActivityNotFoundException) {
             Toast.makeText(this, R.string.cal_import_error_msg, Toast.LENGTH_SHORT).show()
         }
         finish()
@@ -417,6 +416,7 @@ class ImportActivity : AppCompatActivity() {
     }
 
     companion object {
+        private const val TAG = "ImportActivity"
         private const val PREF_LAST_TARGET = "import_last_calendar"
     }
 }

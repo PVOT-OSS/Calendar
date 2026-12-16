@@ -20,9 +20,8 @@ package org.prauga.calendar.icalendar
 import android.content.Context
 import android.net.Uri
 import android.provider.CalendarContract.Events
-import android.util.Log
-import java.io.IOException
 import org.prauga.calendar.Utils
+import org.prauga.calendar.common.tryOrLog
 
 class IcalExporter(private val context: Context) {
 
@@ -60,18 +59,12 @@ class IcalExporter(private val context: Context) {
     }
 
     fun exportTo(calendarId: Long, uri: Uri): Boolean =
-        try {
+        tryOrLog(TAG, "export the calendar", false) {
             val calendar = exportCalendar(calendarId)
             calendar != null &&
                 context.contentResolver.openOutputStream(uri)?.use {
                     IcalendarUtils.writeCalendarToStream(calendar, it)
                 } == true
-        } catch (e: IOException) {
-            Log.e(TAG, "Error exporting calendar", e)
-            false
-        } catch (e: SecurityException) {
-            Log.e(TAG, "Error exporting calendar", e)
-            false
         }
 
     fun exportCalendar(calendarId: Long): VCalendar? {

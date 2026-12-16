@@ -6,6 +6,7 @@
 package org.prauga.calendar.ics
 
 import android.icu.util.TimeZone as IcuTimeZone
+import java.time.DateTimeException
 import java.time.LocalDate
 import java.time.LocalDateTime
 import java.time.ZoneId
@@ -56,7 +57,7 @@ object IcsTime {
                 val time = LocalDateTime.parse(value.take(15), DATE_TIME)
                 IcsDateTime(time.atZone(ZoneId.of(zone)).toInstant().toEpochMilli(), false, zone)
             }
-        } catch (e: RuntimeException) {
+        } catch (_: DateTimeException) {
             null
         }
 
@@ -76,11 +77,7 @@ object IcsTime {
     }
 
     private fun windowsZone(id: String): String? =
-        try {
-            IcuTimeZone.getIDForWindowsID(id, "001")?.takeIf { it.isNotEmpty() }
-        } catch (e: Throwable) {
-            null
-        }
+        IcuTimeZone.getIDForWindowsID(id, "001")?.takeIf { it.isNotEmpty() }
 
     private fun isKnown(id: String): Boolean =
         id == "UTC" || id == "GMT" || TimeZone.getAvailableIDs().contains(id)
