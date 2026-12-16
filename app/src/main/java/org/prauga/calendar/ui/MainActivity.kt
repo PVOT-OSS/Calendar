@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -31,9 +32,15 @@ import androidx.compose.ui.unit.dp
 import com.prauga.pvot.designsystem.components.button.PvotButton
 import com.prauga.pvot.designsystem.platform.PvotBaseActivity
 import com.prauga.pvot.designsystem.theme.PvotAppTheme
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import org.prauga.calendar.AppShortcuts
 import org.prauga.calendar.OnboardingActivity
 import org.prauga.calendar.R
 import org.prauga.calendar.Utils
+import org.prauga.calendar.alerts.AlertService
+import org.prauga.calendar.birthdays.BirthdayWorker
+import org.prauga.calendar.holidays.HolidaySync
 
 class MainActivity : PvotBaseActivity() {
 
@@ -53,6 +60,7 @@ class MainActivity : PvotBaseActivity() {
                     mutableStateOf(Utils.isCalendarPermissionGranted(this, false))
                 }
                 if (granted) {
+                    LaunchedEffect(Unit) { withContext(Dispatchers.IO) { runStartupWork() } }
                     CalendarApp(launch, onLaunched = { launch = null })
                 } else {
                     PermissionScreen(onGranted = { granted = true })
@@ -64,6 +72,14 @@ class MainActivity : PvotBaseActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         launch = LaunchTarget.from(intent, Formats(this).zone)
+    }
+
+    private fun runStartupWork() {
+        val app = applicationContext
+        AppShortcuts.publish(app)
+        AlertService.createChannels(app)
+        BirthdayWorker.schedule(app)
+        HolidaySync.refreshIfNeeded(app)
     }
 }
 
