@@ -145,7 +145,6 @@
     <string name="snooze_delay_dialog_title">Définir le délai de répétition</string>
     <string name="preferences_default_snooze_delay_title">Délai de répétition par défaut</string>
     <string name="preferences_default_snooze_delay_dialog">Délai par défaut</string>
-    <string name="no_map">Aucune application de cartographie n’est installée</string>
     <string name="preferences_default_event_duration_title">Durée d’évènement par défaut</string>
     <string name="preferences_issues">Signaler des problèmes</string>
     <string name="user_rejected_calendar_write_permission">Etar requiert les droits de lecture et d’écriture de l’agenda pour fonctionner correctement. Veuillez réessayer.</string>
@@ -158,9 +157,6 @@
     <string name="cal_import_menu_title">Importer évènement</string>
     <string name="cal_nothing_to_import">Rien à importer</string>
     <string name="cal_import_error_msg">L’importation dans l’agenda a échoué</string>
-    <string name="rsvp_accepted">A accepté.</string>
-    <string name="rsvp_tentative">Répondu peut-être.</string>
-    <string name="rsvp_declined">A refusé.</string>
     <string name="foreground_notification_channel_name">Tâches en arrière-plan</string>
     <string name="foreground_notification_channel_description">La synchronisation interne nécessite les notifications. Vous pouvez masquer ce canal en toute sécurité.</string>
     <string name="preferences_calendar_account">Compte %1$s</string>

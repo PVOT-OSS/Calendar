@@ -185,12 +185,8 @@
     <string name="preferences_dark_theme">Dark</string>
     <string name="preferences_light_theme">Light</string>
     <string name="preferences_theme">Theme</string>
-    <string name="no_map">There is no maps app installed</string>
     <string name="foreground_notification_channel_description">Notifications required for internal sync. You can safely hide this channel.</string>
     <string name="foreground_notification_channel_name">Background tasks</string>
-    <string name="rsvp_declined">Responded no.</string>
-    <string name="rsvp_tentative">Responded maybe.</string>
-    <string name="rsvp_accepted">Responded yes.</string>
     <string name="preferences_system_theme">System default</string>
     <string name="preferences_pure_black_night_mode">Pure black night mode</string>
     <string name="no_reminder_label">None</string>

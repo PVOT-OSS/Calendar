@@ -142,7 +142,6 @@
     <string name="quick_response_settings_summary">Editar respostas predefinidas nos emails para convidados</string>
     <string name="quick_response_settings">Respostas rápidas</string>
     <string name="call_label">Chamar</string>
-    <string name="no_map">Non hai ningunha aplicación de mapas instalada</string>
     <string name="map_label">Mapa</string>
     <string name="email_picker_label">Enviar email con</string>
     <string name="response_no">Non</string>
@@ -154,9 +153,6 @@
     <string name="foreground_notification_channel_description">Requírese notificación en primeiro plano para a alerta de sincronización interna.</string>
     <string name="foreground_notification_channel_name">Alerta de sincronización</string>
     <string name="alert_title">Notificacións do calendario</string>
-    <string name="rsvp_declined">Responder non.</string>
-    <string name="rsvp_tentative">Responder quizais.</string>
-    <string name="rsvp_accepted">Responder si.</string>
     <string name="hint_description">Descrición</string>
     <string name="hint_where">Ubicación</string>
     <string name="menu_preferences">Preferenzas</string>

@@ -132,9 +132,6 @@
     <string name="snooze_delay_dialog_title">Aseta torkkuaika</string>
     <string name="preferences_default_snooze_delay_title">Oletustorkkuaika</string>
     <string name="preferences_default_snooze_delay_dialog">Torkun oletusaika</string>
-    <string name="rsvp_accepted">Vastattu kyllä.</string>
-    <string name="rsvp_tentative">Vastattu ehkä.</string>
-    <string name="rsvp_declined">Vastattu ei.</string>
     <string name="preferences_theme">Teema</string>
     <string name="preferences_light_theme">Vaalea</string>
     <string name="preferences_dark_theme">Tumma</string>
@@ -148,7 +145,6 @@
     <string name="one_hour">1 tunti</string>
     <string name="one_and_a_half_hours">1.5 tuntia</string>
     <string name="two_hours">2 tuntia</string>
-    <string name="no_map">Karttasovellusta ei ole asennettu</string>
     <string name="cal_import_menu_title">Tuo tapahtuma</string>
     <string name="cal_nothing_to_import">Ei mitään tuotavaa</string>
     <string name="cal_import_error_msg">Tuonti kalenteriin epäonnistui</string>

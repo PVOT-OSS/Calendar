@@ -27,9 +27,6 @@
     <string name="response_yes">Jes</string>
     <string name="calendar_color_picker_dialog_title">Kalendara koloro</string>
     <string name="alert_title">Kalendaraj sciigoj</string>
-    <string name="rsvp_declined">Respondis: ne.</string>
-    <string name="rsvp_tentative">Respondis: eble.</string>
-    <string name="rsvp_accepted">Respondis: jes.</string>
     <string name="hint_description">Priskribo</string>
     <string name="hint_where">Loko</string>
     <string name="search">Serĉi</string>
@@ -119,7 +116,6 @@
     <string name="quick_response_dialog_title">Elektu rapidan respondon</string>
     <string name="quick_response_settings_edit_title">Rapida respondo</string>
     <string name="quick_response_settings">Rapidaj respondoj</string>
-    <string name="no_map">Ne estas mapa apo instalita</string>
     <string name="offline_account_name">Senreta kalendaro</string>
     <string name="foreground_notification_channel_name">Fonaj taskoj</string>
     <string name="preferences_calendar_account">Konto de %1$s</string>

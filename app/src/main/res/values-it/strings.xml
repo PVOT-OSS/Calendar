@@ -45,9 +45,6 @@
     <string name="search" msgid="550656004486017426">"Cerca"</string>
     <string name="hint_where" msgid="4972598001033801974">"Luogo"</string>
     <string name="hint_description" msgid="1910143586169033232">"Descrizione"</string>
-    <string name="rsvp_accepted">"Hai accettato."</string>
-    <string name="rsvp_tentative">"Hai risposto forse."</string>
-    <string name="rsvp_declined">"Hai declinato."</string>
     <string name="alert_title" msgid="7869592820853066853">"Notifiche di Etar Calendar"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Tutto il giorno"</string>
     <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"Colore calendario"</string>
@@ -149,7 +146,6 @@
     <string name="snooze_delay_dialog_title">Imposta tempo ritardo</string>
     <string name="preferences_default_snooze_delay_title">Tempo ritardo rinvio</string>
     <string name="preferences_default_snooze_delay_dialog">Tempo ritardo rinvio predefinito</string>
-    <string name="no_map">Nessun\'app di mappe installata</string>
     <string name="preferences_black_theme">Nero</string>
     <string name="preferences_default_event_duration_title">Durata evento predefinita</string>
     <string name="zero_minutes">0 minuti</string>

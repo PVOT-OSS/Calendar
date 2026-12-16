@@ -147,7 +147,6 @@
     <string name="no_reminder_label">Brez</string>
     <string name="two_hours">2 uri</string>
     <string name="foreground_notification_title">Načrtovanje novih opomnikov…</string>
-    <string name="no_map">Nameščene ni nobene aplikacije z zemljevidi</string>
     <string name="user_rejected_calendar_write_permission">Etar za pravilno delovanje potrebuje dovoljenja za branje in pisanje koledarja. Prosimo, poskusite znova.</string>
     <string name="foreground_notification_channel_name">Opravila v ozadju</string>
     <string name="preferences_pure_black_night_mode">Popolnoma črn nočni način</string>
@@ -215,9 +214,6 @@
     <string name="preferences_calendar_delete_message">Ali res želite izbrisati ta koledar\?</string>
     <string name="preferences_list_add_offline_message">Koledarji brez povezave NISO sinhronizirani s storitvijo v oblaku in so na voljo samo v vašem telefonu.</string>
     <string name="preferences_menu_about">O aplikaciji Etar</string>
-    <string name="rsvp_declined">Odgovor je bil ne.</string>
-    <string name="rsvp_tentative">Odgovor je morda.</string>
-    <string name="rsvp_accepted">Odgovor je pritrdilni.</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Vnesite ime države"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Izbris poizvedbe"</string>
     <string name="no_results_found" msgid="5475293015394772651">"Ni rezultatov"</string>

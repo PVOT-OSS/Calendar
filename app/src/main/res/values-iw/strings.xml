@@ -142,9 +142,6 @@
         <item quantity="many">+<xliff:g id="count">%d</xliff:g> אירועים</item>
         <item quantity="other">+<xliff:g id="count">%d</xliff:g> אירועים</item>
     </plurals>
-    <string name="rsvp_accepted">התגובה היא כן.</string>
-    <string name="rsvp_tentative">התגובה היא אולי.</string>
-    <string name="rsvp_declined">התגובה היא לא.</string>
     <string name="preferences_theme">ערכת נושא</string>
     <string name="preferences_light_theme">בהירה</string>
     <string name="preferences_dark_theme">כהה</string>
@@ -158,7 +155,6 @@
     <string name="one_hour">שעה</string>
     <string name="one_and_a_half_hours">שעה וחצי</string>
     <string name="two_hours">שעתיים</string>
-    <string name="no_map">לא מותקן יישומון מפות</string>
     <string name="preferences_alerts_custom_snooze_delay_title">לשאול מה ההפרש בין התזכורות</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_on">לשאול מה ההפרש בין הנודניק של התזכורות בעת בחירה בנודניק</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_off">תמיד להשתמש בהפרש בררת המחדל בין נודניקים</string>

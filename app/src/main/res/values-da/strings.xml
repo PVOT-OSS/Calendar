@@ -132,9 +132,6 @@
     <string name="snooze_delay_dialog_title">Sæt udsættelse</string>
     <string name="preferences_default_snooze_delay_title">Tid for standard-udsættelse</string>
     <string name="preferences_default_snooze_delay_dialog">Standard-udsættelse</string>
-    <string name="rsvp_accepted">Svarede ja.</string>
-    <string name="rsvp_tentative">Svarede måske.</string>
-    <string name="rsvp_declined">Svarede nej.</string>
     <string name="preferences_theme">Tema</string>
     <string name="preferences_light_theme">Lys</string>
     <string name="preferences_dark_theme">Mørk</string>
@@ -148,7 +145,6 @@
     <string name="one_hour">1 time</string>
     <string name="one_and_a_half_hours">1,5 timer</string>
     <string name="two_hours">2 timer</string>
-    <string name="no_map">Intet kort program installeret</string>
     <string name="cal_import_menu_title">Importere begivenhed</string>
     <string name="cal_nothing_to_import">Intet at importere</string>
     <string name="cal_import_error_msg">Importering til kalender mislykkedes</string>

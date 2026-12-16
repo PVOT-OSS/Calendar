@@ -128,14 +128,10 @@
         <item quantity="one" msgid="431585781647034528">"још 1 догађај"</item>
         <item quantity="other" msgid="3609243840882275136">"још <xliff:g id="COUNT">%d</xliff:g> догађаја"</item>
     </plurals>
-    <string name="rsvp_accepted">Одговор је потврдан.</string>
-    <string name="rsvp_tentative">Одговор је можда.</string>
-    <string name="rsvp_declined">Одговор је негативан.</string>
     <string name="preferences_theme">Тема</string>
     <string name="preferences_light_theme">Светла</string>
     <string name="preferences_dark_theme">Тамна</string>
     <string name="preferences_black_theme">Црна</string>
-    <string name="no_map">Ниједна апликација за мапе није инсталирана.</string>
     <string name="no_reminder_label">Ништа</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Унесите име земље"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Обриши упит"</string>

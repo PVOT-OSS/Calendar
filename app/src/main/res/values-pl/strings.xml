@@ -147,9 +147,6 @@
     <string name="snooze_delay_dialog_title">Ustaw długość drzemki</string>
     <string name="preferences_default_snooze_delay_title">Domyślny czas trwania drzemki</string>
     <string name="preferences_default_snooze_delay_dialog">Domyślna długość drzemki</string>
-    <string name="rsvp_accepted">Odpowiedziano \"tak\".</string>
-    <string name="rsvp_tentative">Odpowiedziano \"może\".</string>
-    <string name="rsvp_declined">Odpowiedziano \"nie\".</string>
     <string name="preferences_theme">Motyw</string>
     <string name="preferences_light_theme">Jasny</string>
     <string name="preferences_dark_theme">Ciemny</string>
@@ -166,7 +163,6 @@
     <string name="cal_import_menu_title">Importuj wydarzenie</string>
     <string name="cal_nothing_to_import">Nic do zaimportowania</string>
     <string name="cal_import_error_msg">Importowanie do kalendarza nie powiodło się</string>
-    <string name="no_map">Nie masz zainstalowanej aplikacji do obsługi map</string>
     <string name="foreground_notification_channel_name">Zadania w tle</string>
     <string name="foreground_notification_channel_description">Powiadomienia wymagane do wewnętrznej synchronizacji. Możesz bezpiecznie ukryć ten kanał.</string>
     <string name="preferences_calendar_delete">Usuń kalendarz</string>

@@ -117,9 +117,6 @@
     <plurals name="N_remaining_events">
         <item quantity="other">+<xliff:g id="count">%d</xliff:g> acara</item>
     </plurals>
-    <string name="rsvp_accepted">Merespons dengan \"ya\".</string>
-    <string name="rsvp_tentative">Merespons dengan \"mungkin\".</string>
-    <string name="rsvp_declined">Merespons dengan \"tidak\".</string>
     <string name="preferences_theme">Tema</string>
     <string name="preferences_light_theme">Terang</string>
     <string name="preferences_dark_theme">Gelap</string>
@@ -133,7 +130,6 @@
     <string name="one_hour">1 jam</string>
     <string name="one_and_a_half_hours">1,5 jam</string>
     <string name="two_hours">2 jam</string>
-    <string name="no_map">Tidak ada aplikasi peta yang terpasang</string>
     <string name="preferences_alerts_custom_snooze_delay_title">Tanyakan waktu tunda pengingat</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_on">Tanyakan waktu tunda setiap menunda pengingat</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_off">Selalu gunakan waktu tunda baku</string>

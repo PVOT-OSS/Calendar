@@ -41,9 +41,6 @@
     <string name="search" msgid="550656004486017426">"Søk"</string>
     <string name="hint_where" msgid="4972598001033801974">"Sted"</string>
     <string name="hint_description" msgid="1910143586169033232">"Beskrivelse"</string>
-    <string name="rsvp_accepted">"Svarte «Ja»."</string>
-    <string name="rsvp_tentative">"Svarte «Kanskje»."</string>
-    <string name="rsvp_declined">"Svarte «Nei»."</string>
     <string name="alert_title" msgid="7869592820853066853">"Kalendervarslinger"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Hele dagen"</string>
     <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"Kalenderfarge"</string>
@@ -142,7 +139,6 @@
     <string name="one_hour">Én time</string>
     <string name="one_and_a_half_hours">Én og en halv time</string>
     <string name="two_hours">To timer</string>
-    <string name="no_map">Ingen kartapper er installert</string>
     <string name="preferences_alerts_custom_snooze_delay_title">Be om påminnelsesslumring</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_on">Spør om slumrelengde når enn det er slumrepåminnelser</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_off">Alltid bruk standardslumrelengden</string>

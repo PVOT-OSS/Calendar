@@ -126,9 +126,6 @@
         <item quantity="one">+1 etkinlik</item>
         <item quantity="other">+<xliff:g id="count">%d</xliff:g> etkinlik</item>
     </plurals>
-    <string name="rsvp_accepted">Cevap evet.</string>
-    <string name="rsvp_tentative">Cevap belki.</string>
-    <string name="rsvp_declined">Cevap hayır.</string>
     <string name="preferences_theme">Tema</string>
     <string name="preferences_light_theme">Açık</string>
     <string name="preferences_dark_theme">Koyu</string>
@@ -142,7 +139,6 @@
     <string name="one_hour">1 saat</string>
     <string name="one_and_a_half_hours">1.5 saat</string>
     <string name="two_hours">2 saat</string>
-    <string name="no_map">Kurulu harita uygulaması yok</string>
     <string name="preferences_alerts_custom_snooze_delay_title">Hatırlatıcı için erteleme süresini sor</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_on">Hatırlatıcı her ertelendiğinde erteleme süresini sor</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_off">Her zaman öntanımlı erteleme süresini kullan</string>

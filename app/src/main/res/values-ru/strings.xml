@@ -148,9 +148,6 @@
     <string name="snooze_delay_dialog_title">Отложить на\u2026</string>
     <string name="preferences_default_snooze_delay_title">Время повтора по умолчанию</string>
     <string name="preferences_default_snooze_delay_dialog">Повтор по умолчанию</string>
-    <string name="rsvp_accepted">Получен ответ \"да\".</string>
-    <string name="rsvp_tentative">Получен ответ \"возможно\".</string>
-    <string name="rsvp_declined">Получен ответ \"нет\".</string>
     <string name="preferences_theme">Тема</string>
     <string name="preferences_light_theme">Светлая</string>
     <string name="preferences_dark_theme">Тёмная</string>
@@ -164,7 +161,6 @@
     <string name="one_hour">1 час</string>
     <string name="one_and_a_half_hours">1.5 часа</string>
     <string name="two_hours">2 часа</string>
-    <string name="no_map">Нет установленного приложения карт</string>
     <string name="cal_import_menu_title">Импортировать событие</string>
     <string name="cal_nothing_to_import">Нечего импортировать</string>
     <string name="cal_import_error_msg">Ошибка при импортировании в календарь</string>

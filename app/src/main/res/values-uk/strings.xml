@@ -141,9 +141,6 @@
         <item quantity="few">+<xliff:g id="count">%d</xliff:g> події</item>
         <item quantity="many">+<xliff:g id="count">%d</xliff:g> подій</item>
     </plurals>
-    <string name="rsvp_accepted">Надано відповідь: так.</string>
-    <string name="rsvp_tentative">Надано відповідь: можливо.</string>
-    <string name="rsvp_declined">Надано відповідь: ні.</string>
     <string name="preferences_theme">Тема</string>
     <string name="preferences_light_theme">Світла</string>
     <string name="preferences_dark_theme">Темна</string>
@@ -157,7 +154,6 @@
     <string name="one_hour">1 година</string>
     <string name="one_and_a_half_hours">1,5 години</string>
     <string name="two_hours">2 години</string>
-    <string name="no_map">Застосунки з карами не встановлені</string>
     <string name="preferences_alerts_custom_snooze_delay_title">Запитувати про інтервал повторного нагадування</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_on">Запитувати про інтервал повторного нагадування при кожному відкладанні</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_off">Завжди використовувати типовий інтервал повторного нагадування</string>

@@ -133,14 +133,10 @@
     <string name="preferences_theme">"Darstellung"</string>
     <string name="preferences_dark_theme">"Dunkel"</string>
     <string name="preferences_light_theme">"Hell"</string>
-    <string name="no_map">Keine Karten gefunden</string>
     <string name="user_rejected_calendar_write_permission">Etar benötigt Lese- und Schreibrechte für den Kalender, um richtig zu funktionieren. Bitte versuchen Sie es erneut.</string>
     <string name="cal_nothing_to_import">Nichts zu importieren</string>
     <string name="cal_import_menu_title">Importiere Termin</string>
     <string name="cal_import_error_msg">Import zum Kalender ist fehlgeschlagen</string>
-    <string name="rsvp_accepted">Zugesagt.</string>
-    <string name="rsvp_declined">Abgelehnt.</string>
-    <string name="rsvp_tentative">Vielleicht.</string>
     <string name="preferences_issues">Fehler melden</string>
     <string name="preferences_black_theme">Schwarz</string>
     <string name="preferences_default_event_duration_title">Standard-Termindauer</string>

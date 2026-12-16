@@ -128,15 +128,11 @@
     <string name="preferences_light_theme">ライト</string>
     <string name="preferences_system_theme">システムのデフォルト</string>
     <string name="preferences_theme">テーマ</string>
-    <string name="no_map">地図アプリがインストールされていません</string>
-    <string name="rsvp_declined">辞退しました。</string>
-    <string name="rsvp_accepted">承諾しました。</string>
     <string name="no_reminder_label">なし</string>
     <plurals name="Nweeks">
         <item quantity="other"><xliff:g id="count">%d</xliff:g> 週間</item>
     </plurals>
     <string name="foreground_notification_channel_description">内部の同期に必要な通知です。このチャンネルは非表示にしても問題ありません。</string>
-    <string name="rsvp_tentative">未定にしました。</string>
     <string name="foreground_notification_title">新しいリマインダーを作成中…</string>
     <string name="foreground_notification_channel_name">バックグラウンドタスク</string>
     <string name="preferences_default_event_duration_title">デフォルトの予定の期間</string>

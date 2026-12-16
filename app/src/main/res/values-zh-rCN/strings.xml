@@ -123,10 +123,6 @@
     <string name="snooze_delay_dialog_title">设定暂停提醒的重复时间</string>
     <string name="preferences_default_snooze_delay_title">默认暂停提醒时长</string>
     <string name="preferences_default_snooze_delay_dialog">暂停提醒时长默认值</string>
-    <string name="no_map">手机里没有找到地图</string>
-    <string name="rsvp_accepted">回复是。</string>
-    <string name="rsvp_tentative">回复或许。</string>
-    <string name="rsvp_declined">回复不。</string>
     <string name="preferences_theme">主题</string>
     <string name="preferences_light_theme">亮</string>
     <string name="preferences_dark_theme">暗</string>

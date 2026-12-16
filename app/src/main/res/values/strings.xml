@@ -160,15 +160,6 @@
     <!-- Toast message displayed when a new event with guests is created -->
     <!-- Toast message displayed when an existing event with guests is saved after being modified -->
 
-    <!-- Toast message displayed responding to an event from an email as accepted
-     [CHAR LIMIT=50] -->
-    <string name="rsvp_accepted">"Responded yes."</string>
-    <!-- Toast message displayed responding to an event from an email as tentative
-     [CHAR LIMIT=50] -->
-    <string name="rsvp_tentative">"Responded maybe."</string>
-    <!-- Toast message displayed responding to an event from an email as declined
-     [CHAR LIMIT=50] -->
-    <string name="rsvp_declined">"Responded no."</string>
 
 
     <!-- Create event dialog -->
@@ -240,8 +231,6 @@
 
     <!-- Notification label for getting a map of the location. -->
     <string name="map_label">Map</string>
-    <!-- No maps found in phone -->
-    <string name="no_map">There is no maps app installed</string>
     <!-- Notification label for calling a phone number in the location. -->
     <string name="call_label">Call</string>
 

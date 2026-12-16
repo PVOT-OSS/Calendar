@@ -178,9 +178,6 @@
     <string name="preferences_light_theme">Világos</string>
     <string name="preferences_system_theme">Rendszer alapértelmezett</string>
     <string name="preferences_theme">Téma</string>
-    <string name="rsvp_declined">Nemmel válaszolt.</string>
-    <string name="rsvp_tentative">Talánnal válaszolt.</string>
-    <string name="rsvp_accepted">Igennel válaszolt.</string>
     <string name="preferences_list_add_remote_etesync">EteSync naptár hozzáadása</string>
     <string name="preferences_calendar_color_warning_message">A szín módosítása visszavonásra kerülhet, ha újból szinkronizálja a naptárat.
 \n
@@ -190,7 +187,6 @@
     <string name="changelog">Változásnapló</string>
     <string name="app_copyright">© 2015-<xliff:g>%1$s</xliff:g> Az Etar projekt. Egyes részekre a következő vonatkozik: © 2005-<xliff:g>%1$s</xliff:g> Android Open Source Project.</string>
     <string name="preferences_pure_black_night_mode">Teljesen fekete éjszakai mód</string>
-    <string name="no_map">Nincs telepített térképalkalmazás</string>
     <string name="foreground_notification_channel_description">A belső szinkronizáláshoz kapcsolódó értesítések- Elrejtheti ezt a csatornát.</string>
     <string name="foreground_notification_channel_name">Háttér feladatok</string>
     <string name="no_reminder_label">Nincs</string>

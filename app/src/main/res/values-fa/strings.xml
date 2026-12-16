@@ -135,7 +135,6 @@
     <string name="palestine_display_name" msgid="3485026339977302148">"فلسطین"</string>
     <string name="no_snooze_label">هیچ</string>
     <string name="foreground_notification_channel_name">کارهای پس‌زمینه</string>
-    <string name="no_map">نقشه‌ای در تلفن شما یافت نشد</string>
     <string name="preferences_system_theme">پیش‌فرض سیستم</string>
     <string name="preferences_light_theme">روشن</string>
     <string name="preferences_dark_theme">تاریک</string>

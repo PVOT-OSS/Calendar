@@ -103,7 +103,6 @@
     <string name="quick_response_settings_summary">Deasaich na freagairtean bunaiteach nuair a chuireas tu post-d dha na h-aoighean</string>
     <string name="quick_response_settings">Grad-fhreagairtean</string>
     <string name="call_label">Cuir fòn</string>
-    <string name="no_map">Cha deach aplacaid mhapaichean a stàladh</string>
     <string name="map_label">Mapa</string>
     <string name="email_picker_label">Cuir post-d le</string>
     <string name="email_guests_label">Cuir post-d dha na h-aoighean</string>
@@ -114,9 +113,6 @@
     <string name="calendar_color_picker_dialog_title">Dath a’ mhìosachain</string>
     <string name="edit_event_all_day_label">Fad an latha</string>
     <string name="alert_title">Brathan a’ mhìosachain</string>
-    <string name="rsvp_declined">Chaidh a dhiùltadh.</string>
-    <string name="rsvp_tentative">Chaidh gabhail ris gun chinnt.</string>
-    <string name="rsvp_accepted">Chaidh gabhail ris.</string>
     <string name="hint_description">Tuairisgeul</string>
     <string name="hint_where">Ionad</string>
     <string name="search">Lorg</string>

@@ -141,9 +141,6 @@
     <string name="snooze_delay_dialog_title">Nastaviť dĺžku odloženia</string>
     <string name="preferences_default_snooze_delay_title">Predvolená dĺžka odloženia</string>
     <string name="preferences_default_snooze_delay_dialog">Predvolená dĺžka odloženia</string>
-    <string name="rsvp_accepted">Odpovedal „Áno“.</string>
-    <string name="rsvp_tentative">Odpovedal „Možno“.</string>
-    <string name="rsvp_declined">Odpovedal „Nie“.</string>
     <string name="preferences_theme">Motív</string>
     <string name="preferences_light_theme">Svetlý</string>
     <string name="preferences_dark_theme">Tmavý</string>
@@ -157,7 +154,6 @@
     <string name="one_hour">1 hodina</string>
     <string name="one_and_a_half_hours">1,5 hodiny</string>
     <string name="two_hours">2 hodiny</string>
-    <string name="no_map">Nie je nainštalovaná žiadna aplikácia máp</string>
     <string name="cal_import_menu_title">Importovať udalosť</string>
     <string name="cal_nothing_to_import">Nič na importovanie</string>
     <string name="cal_import_error_msg">Importovanie do kalendára zlyhalo</string>

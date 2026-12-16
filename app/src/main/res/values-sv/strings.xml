@@ -132,9 +132,6 @@
     <string name="snooze_delay_dialog_title">Välj snoozelängd</string>
     <string name="preferences_default_snooze_delay_title">Standardfördröjningstid för snooze</string>
     <string name="preferences_default_snooze_delay_dialog">Standard snooze-fördröjning</string>
-    <string name="rsvp_accepted">Svarade ja.</string>
-    <string name="rsvp_tentative">Svarade kanske.</string>
-    <string name="rsvp_declined">Svarade nej.</string>
     <string name="preferences_theme">Tema</string>
     <string name="preferences_light_theme">Ljust</string>
     <string name="preferences_dark_theme">Mörkt</string>
@@ -148,7 +145,6 @@
     <string name="one_hour">1 timme</string>
     <string name="one_and_a_half_hours">1.5 timmar</string>
     <string name="two_hours">2 timmar</string>
-    <string name="no_map">Ingen kartapp är installerad</string>
     <string name="cal_import_menu_title">Importera händelse</string>
     <string name="cal_nothing_to_import">Ingenting att importera</string>
     <string name="cal_import_error_msg">Importering till kalendern misslyckades</string>

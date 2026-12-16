@@ -132,9 +132,6 @@
     <string name="snooze_delay_dialog_title">Duur sluimer-pauze instellen</string>
     <string name="preferences_default_snooze_delay_title">Standaard sluimer-pauzeduur</string>
     <string name="preferences_default_snooze_delay_dialog">Standaard sluimer-pauzeduur</string>
-    <string name="rsvp_accepted">Antwoord is Ja.</string>
-    <string name="rsvp_tentative">Antwoord is Misschien.</string>
-    <string name="rsvp_declined">Antwoord is Nee.</string>
     <string name="preferences_theme">Thema</string>
     <string name="preferences_light_theme">Licht</string>
     <string name="preferences_dark_theme">Donker</string>
@@ -148,7 +145,6 @@
     <string name="one_hour">1 uur</string>
     <string name="one_and_a_half_hours">1,5 uur</string>
     <string name="two_hours">2 uur</string>
-    <string name="no_map">Geen kaarten-app</string>
     <string name="cal_import_menu_title">Gebeurtenis importeren</string>
     <string name="cal_nothing_to_import">Niets te importeren</string>
     <string name="cal_import_error_msg">Agenda-import niet gelukt</string>

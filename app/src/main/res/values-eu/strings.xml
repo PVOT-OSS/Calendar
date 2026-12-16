@@ -25,9 +25,6 @@
     <string name="search">Bilatu</string>
     <string name="hint_where">Kokapena</string>
     <string name="hint_description">Deskribapena</string>
-    <string name="rsvp_accepted">Bai erantzunda.</string>
-    <string name="rsvp_tentative">Agian erantzunda.</string>
-    <string name="rsvp_declined">Ez erantzunda.</string>
     <string name="alert_title">Egutegi jakinarazpenak</string>
     <string name="edit_event_all_day_label">Egun osoa</string>
     <string name="calendar_color_picker_dialog_title">Egutegiaren Kolorea</string>
@@ -38,7 +35,6 @@
     <string name="email_guests_label">Gonbidatuen helbide elektronikoak</string>
     <string name="email_picker_label">Bidali mezua honekin</string>
     <string name="map_label">Mapa</string>
-    <string name="no_map">Ez dago mapa aplikaziorik instalatuta</string>
     <string name="call_label">Deitu</string>
     <string name="quick_response_settings">Erantzun azkarrak</string>
     <string name="quick_response_settings_summary">Editatu erantzun lehenetsiak gonbidatuei mezua bidaltzerakoan</string>

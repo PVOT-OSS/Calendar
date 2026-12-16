@@ -135,9 +135,6 @@
         <item quantity="few">+<xliff:g id="count">%d</xliff:g> događaja</item>
         <item quantity="other">+<xliff:g id="count">%d</xliff:g> događaja</item>
     </plurals>
-    <string name="rsvp_accepted">Prihvaćeno.</string>
-    <string name="rsvp_tentative">Možda.</string>
-    <string name="rsvp_declined">Odbijeno.</string>
     <string name="preferences_theme">Tema</string>
     <string name="preferences_light_theme">Svijetla</string>
     <string name="preferences_dark_theme">Tamna</string>
@@ -151,7 +148,6 @@
     <string name="one_hour">1 sat</string>
     <string name="one_and_a_half_hours">sat i pol</string>
     <string name="two_hours">2 sata</string>
-    <string name="no_map">Aplikacija za karte nije instalirana</string>
     <string name="preferences_alerts_custom_snooze_delay_title">Pitaj za odgodu podsjetnika</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_on">Upitaj trajanje odgode alarma pri odgađanju podsjetnika</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_off">Uvijek koristi standardnu odgodu</string>

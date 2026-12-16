@@ -23,7 +23,6 @@
     <string name="response_maybe">لەوانەیە</string>
     <string name="response_no">نەخێر</string>
     <string name="map_label">نەخشە</string>
-    <string name="no_map">هیچ نەخشەیەک دانمەزراوە</string>
     <string name="monthly">مانگانە</string>
     <string name="yearly_plain">ساڵانە</string>
     <string name="preferences_title">ڕێکخستنەکان</string>
@@ -58,9 +57,6 @@
         <item quantity="one">حەفتەک</item>
         <item quantity="other"><xliff:g id="count">%d</xliff:g> حەفتە</item>
     </plurals>
-    <string name="rsvp_accepted">بە بەڵێ وەڵامدرایەوە.</string>
-    <string name="rsvp_tentative">بە لەوانەیە وەڵامدرایەوە.</string>
-    <string name="rsvp_declined">بە نەخێر وەڵامدرایەوە.</string>
     <string name="call_label">پەیوەندی</string>
     <string name="quick_response_custom_msg">وەڵامەکەت بنووسە…</string>
     <string name="agenda_today">ئەمڕۆ، <xliff:g id="date">%1$s</xliff:g></string>

@@ -117,9 +117,6 @@
     <plurals name="N_remaining_events">
         <item quantity="other">남은 일정 <xliff:g id="count">%d</xliff:g>개</item>
     </plurals>
-    <string name="rsvp_accepted">승낙하다.</string>
-    <string name="rsvp_tentative">잘모르겠다고 응답.</string>
-    <string name="rsvp_declined">거절하다.</string>
     <string name="preferences_theme">테마</string>
     <string name="preferences_light_theme">밝게</string>
     <string name="preferences_dark_theme">어둡게</string>
@@ -133,7 +130,6 @@
     <string name="one_hour">1시간</string>
     <string name="one_and_a_half_hours">1시간30분</string>
     <string name="two_hours">2시간</string>
-    <string name="no_map">설치된 지도 앱이없음</string>
     <string name="preferences_alerts_custom_snooze_delay_title">스누즈 지연 요청</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_on">스누징 알림이 나타날 때마다 스누징 지연 요청</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_off">항상 기본 스누즈 딜레이사용</string>

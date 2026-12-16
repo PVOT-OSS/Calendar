@@ -18,7 +18,6 @@
     <string name="email_guests_label">Send e-brev til gjestar</string>
     <string name="email_picker_label">Send e-brev til</string>
     <string name="map_label">Kart</string>
-    <string name="no_map">Ingen kartapp lagd inn</string>
     <string name="call_label">Ring</string>
     <string name="quick_response_settings">Snøggsvar</string>
     <string name="quick_response_settings_summary">Brigd forvalde svar for e-brev til gjestar</string>
@@ -113,11 +112,8 @@
         <item quantity="other"><xliff:g id="count">%d</xliff:g> veker</item>
     </plurals>
     <string name="search">Søk</string>
-    <string name="rsvp_accepted">Svara «ja».</string>
     <string name="hint_where">Stad</string>
     <string name="hint_description">Utgreiing</string>
-    <string name="rsvp_tentative">Svara «kan henda».</string>
-    <string name="rsvp_declined">Svara «nei».</string>
     <string name="alert_title">Kalendervarsel</string>
     <string name="edit_event_all_day_label">Heile dagen</string>
     <string name="preferences_reminder_title">Varsel og påminningar</string>
