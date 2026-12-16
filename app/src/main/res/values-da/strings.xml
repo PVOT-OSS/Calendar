@@ -185,7 +185,7 @@
     <string name="preferences_calendar_info_category">Kalendar information</string>
     <plurals name="Nweeks">
         <item quantity="one">1 uge</item>
-        <item quantity="other">&lt;xliff:g xmlns:xliff=\"urn:oasis:names:tc:xliff:document:1.2\" id=\"count\"&gt; uger</item>
+        <item quantity="other">%d uger</item>
     </plurals>
     <string name="foreground_notification_title">Planlægger nye påmindelser…</string>
     <string name="preferences_system_theme">Systemstandard</string>

@@ -167,7 +167,7 @@
     <plurals name="Nevents">
         <item quantity="zero"><xliff:g id="count">%d</xliff:g> digwyddiadau</item>
         <item quantity="one">1 digwyddiad</item>
-        <item quantity="two">&lt;xliff:g xmlns:xliff=\"urn:oasis:names:tc:xliff:document:1.2\" id=\"count\"&gt;%d&lt;/xlif&lt;/xliff:g&gt;&lt;xliff:g xmlns:xliff=\"urn:oasis:names:tc:xliff:document:1.2\" id=\"count\"&gt;&lt;xliff:g xmlns:xliff=\"urn:oasis:names:tc:xliff:document:1.2\" id=\"count\"&gt;f:g&gt; ddigwyddiad</item>
+        <item quantity="two"><xliff:g id="count">%d</xliff:g> ddigwyddiad</item>
         <item quantity="few"><xliff:g id="count">%d</xliff:g> digwyddiad</item>
         <item quantity="many"><xliff:g id="count">%d</xliff:g> digwyddiad</item>
         <item quantity="other"><xliff:g id="count">%d</xliff:g> digwyddiad</item>

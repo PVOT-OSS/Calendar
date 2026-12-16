@@ -17,7 +17,7 @@
         <item quantity="other"><xliff:g id="count">%d</xliff:g> মিনিট</item>
     </plurals>
     <string name="no_title_label">(শিরোনাম নেই)</string>
-    <string name="date_time_fmt"><xliff:g id="time_interval"> সময় </xliff:g>,<xliff:g id="date"> তারিখ </xliff:g></string>
+    <string name="date_time_fmt"><xliff:g id="date">%1$s</xliff:g>, <xliff:g id="time_interval">%2$s</xliff:g></string>
     <string name="tomorrow_at_time_fmt">আগামীকাল <xliff:g id="time_interval">%s</xliff:g>"</string>
     <string name="today_at_time_fmt">আজকে <xliff:g id="time_interval">%s</xliff:g>"</string>
     <string name="tomorrow">আগামীকাল</string>

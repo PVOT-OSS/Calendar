@@ -7,7 +7,7 @@
      SPDX-License-Identifier: GPL-3.0-or-later
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="today_at_time_fmt">आज &lt;xliff:g xmlns:xliff=\"urn:oasis:names:tc:xliff:document:1.2\" id=\"time_interval\"&gt;</string>
+    <string name="today_at_time_fmt">आज <xliff:g id="time_interval">%s</xliff:g></string>
     <string name="no_title_label">(शीर्षक छैन)</string>
     <plurals name="Nminutes">
         <item quantity="one">१ मिनेट</item>

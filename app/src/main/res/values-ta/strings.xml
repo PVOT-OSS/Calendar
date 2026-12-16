@@ -29,7 +29,7 @@
         <item quantity="one">1 மணிநேரம்</item>
         <item quantity="other"><xliff:g id="count">%d</xliff:g> மணிநேரம்</item>
     </plurals>
-    <string name="date_time_fmt">&lt;xliff: g ஐடி = \"தேதி\"&gt;%1$s &lt;/xliff: g&gt;, &lt;xliff: g ஐடி = \"time_interval\"&gt;%2$s &lt;/xliff: g&gt;</string>
+    <string name="date_time_fmt">%1$s, %2$s</string>
     <string name="no_title_label">(தலைப்பு இல்லை)</string>
     <string name="no_snooze_label">எதுவுமில்லை</string>
     <plurals name="Nminutes">
@@ -75,15 +75,15 @@
     <string name="quick_response_email_failed">மின்னஞ்சல் நிரலைக் கண்டுபிடிப்பதில் தோல்வி</string>
     <string name="quick_response_custom_msg">உங்கள் சொந்தமாக எழுதுங்கள்…</string>
     <string name="every_weekday">ஒவ்வொரு வாரமும் (திங்கள் -வெள்ளி)</string>
-    <string name="agenda_today">இன்று, &lt;xliff: g ஐடி = \"தேதி\"&gt;%1$s &lt;/xliff: g&gt;</string>
-    <string name="agenda_yesterday">நேற்று, &lt;xliff: g ஐடி = \"தேதி\"&gt;%1$s &lt;/xliff: g&gt;</string>
-    <string name="agenda_tomorrow">நாளை, &lt;xliff: g ஐடி = \"தேதி\"&gt;%1$s &lt;/xliff: g&gt;</string>
+    <string name="agenda_today">இன்று, %1$s</string>
+    <string name="agenda_yesterday">நேற்று, %1$s</string>
+    <string name="agenda_tomorrow">நாளை, %1$s</string>
     <string name="loading">ஏற்றுகிறது…</string>
     <string name="search_title">எனது காலெண்டர்களைத் தேடுங்கள்</string>
     <string name="dismiss_all_label">அனைத்தையும் நிராகரிக்கவும்</string>
     <string name="snooze_label">உறக்கநிலை</string>
     <string name="does_not_repeat">ஒரு முறை நிகழ்வு</string>
-    <string name="endByDate">; &lt;xliff வரை: g ஐடி = \"தேதி\"&gt;%s &lt;/xliff: g&gt;</string>
+    <string name="endByDate">; %s வரை</string>
     <plurals name="endByCount">
         <item quantity="one">; ஒரு முறை</item>
         <item quantity="other">; <xliff:g id="number">%d</xliff:g> முறை</item>
@@ -100,7 +100,7 @@
     <string name="modify_all">தொடரின் அனைத்து நிகழ்வுகளையும் மாற்றவும்</string>
     <string name="modify_all_following">இதையும் எதிர்கால நிகழ்வுகளையும் மாற்றவும்</string>
     <string name="delete_this_event_title">இந்த நிகழ்வை நீக்கவா?</string>
-    <string name="delete_recurring_event_title">&lt;XLIFF: G ஐடி = \"EventTitle\"&gt;%s &lt;/xliff: g&gt;?</string>
+    <string name="delete_recurring_event_title">%s?</string>
     <string name="preferences_title">அமைப்புகள்</string>
     <string name="preferences_general_title">காலண்டர் பார்வை அமைப்பு</string>
     <string name="preferences_theme">கருப்பொருள்</string>
@@ -132,7 +132,7 @@
     <string name="snooze_delay_dialog_title">உறக்கநிலை தாமதத்தை அமைக்கவும்</string>
     <string name="preferences_default_snooze_delay_title">இயல்புநிலை உறக்கநிலை தாமத நேரம்</string>
     <string name="preferences_default_snooze_delay_dialog">இயல்புநிலை உறக்கநிலை நேரந்தவறுகை</string>
-    <string name="app_copyright">© 2015- &lt;xliff: g&gt;%1$s &lt;/xliff: g&gt; etar திட்டம். பகுதிகள் © 2005- &lt;xliff: g&gt;%1$s &lt;/xliff: g&gt; ஆண்ட்ராய்டு திறந்த மூல திட்டம்.</string>
+    <string name="app_copyright">© 2015- %1$s etar திட்டம். பகுதிகள் © 2005- %1$s ஆண்ட்ராய்டு திறந்த மூல திட்டம்.</string>
     <string name="preferences_build_version">பதிப்பை உருவாக்குங்கள்</string>
     <string name="preferences_issues">சிக்கல்களைப் புகாரளிக்கவும்</string>
     <string name="source_code">மூலம்</string>
