@@ -230,9 +230,7 @@
     <string name="rsvp_tentative">تمت الإحابة بمحتمل.</string>
     <string name="no_reminder_label">لا شيء</string>
     <string name="foreground_notification_title">جارى اضافة التذكيرات جديد…</string>
-    <string name="preferences_do_not_check_battery_optimization">لا تتحقق من اعداد تحسين البطارية</string>
     <string name="preferences_manage_notifications">إدارة الاشعارات</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">استخدمها على مسؤليتك! لن تعمل التنبيهات, لن يتم تحديث الويدجيت ولن تعمل الخدمات التى تعمل فى الخلفية بشكل جيد. لكنه لن يسالك مرة اخرى اذا كنت لاتريد للخدمات التى تعمل فى الخلفية ان تعمل.</string>
     <string name="calendars">التقويمات</string>
     <string name="no_snooze_label">بدون</string>
     <string name="cancel">إلغاء</string>

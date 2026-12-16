@@ -199,9 +199,7 @@
         <item quantity="other"><xliff:g id="count">%d</xliff:g> εβδομάδες</item>
     </plurals>
     <string name="preferences_real_event_colors">Χρήση πραγματικών χρωμάτων συμβάντων</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Χρήση με δική σας ευθύνη! Οι ειδοποιήσεις δεν θα λειτουργούν πλέον, το widget δεν θα ενημερώνεται πλέον και οι υπηρεσίες παρασκηνίου θα καταρρεύσουν. Αλλά δεν θα σας ρωτήσουν ξανά αν θέλετε να ενεργοποιήσετε την υπηρεσία παρασκηνίου.</string>
     <string name="cancel">Ακύρωση</string>
-    <string name="preferences_do_not_check_battery_optimization">Μην ελέγχετε τη βελτιστοποίηση της μπαταρίας</string>
     <string name="preferences_manage_notifications">Διαχείριση ειδοποιήσεων</string>
     <string name="preferences_pure_black_night_mode">Καθαρή μαύρη νυχτερινή λειτουργία</string>
     <string name="calendars">Ημερολόγια</string>

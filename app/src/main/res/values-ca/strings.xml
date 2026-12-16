@@ -200,10 +200,8 @@
     </plurals>
     <string name="preferences_real_event_colors">Fes servir colors d\'esdeveniments reals</string>
     <string name="no_snooze_label">Cap</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Utilitzeu sota el vostre compte i risc! Les notificacions no funcionaran, el giny no s\'actualitzarà i els serveis en rerefons fallaran. I no si us demanarà més si voleu tornar-los a habilitar.</string>
     <string name="preferences_manage_notifications">Administra les notificacions</string>
     <string name="calendars">Calendaris</string>
-    <string name="preferences_do_not_check_battery_optimization">No verifiquis l\'optimització de la bateria</string>
     <string name="cancel">Cancel·la</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Escriu el nom del país"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Esborra la consulta"</string>

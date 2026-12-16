@@ -210,8 +210,6 @@
     <string name="foreground_notification_title">Planiranje novih podsjetnika …</string>
     <string name="preferences_real_event_colors">Koristi boje stvarnog događaja</string>
     <string name="preferences_manage_notifications">Upravljaj obavijestima</string>
-    <string name="preferences_do_not_check_battery_optimization">Nemoj provjeravati optimizaciju baterije</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Koristi na vlastitu odgovornost! Obavijesti više neće raditi, widget se više neće ažurirati, a pozadinske usluge će se srušiti. Ali nećeš biti ponovo upitan/a je li želiš omogućiti pozadinsku uslugu.</string>
     <string name="calendars">Kalendari</string>
     <string name="no_snooze_label">Ništa</string>
     <string name="cancel">Odustani</string>

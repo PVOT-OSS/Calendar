@@ -208,8 +208,6 @@
     <string name="foreground_notification_title">Planificando nuevos recordatorios…</string>
     <string name="preferences_real_event_colors">Usar colores de eventos reales</string>
     <string name="preferences_manage_notifications">Gestionar las notificaciones</string>
-    <string name="preferences_do_not_check_battery_optimization">No comprobar la optimización de la batería</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">¡Use bajo su propio riesgo! Las notificaciones dejarán de funcionar, el widget dejará de actualizarse y los servicios en segundo plano se bloquearán. Pero no se le preguntará de nuevo si desea habilitar el servicio en segundo plano.</string>
     <string name="calendars">Calendarios</string>
     <string name="no_snooze_label">Ninguno</string>
     <string name="cancel">Cancelar</string>

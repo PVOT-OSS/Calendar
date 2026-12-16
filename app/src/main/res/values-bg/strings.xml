@@ -201,8 +201,6 @@
     <string name="thirty_minutes">30 минути</string>
     <string name="no_snooze_label">Няма</string>
     <string name="preferences_manage_notifications">Управления на известията</string>
-    <string name="preferences_do_not_check_battery_optimization">Без проверка на оптимизацията на батерията</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Използвайте на своя отговорност! Известията няма да работят, приспособленията няма да се обновяват, услугата във фонов режим ще се срине, но няма да бъдете питани отново дали желаете услугата във фонов режим да бъде включена.</string>
     <string name="calendars">Календари</string>
     <string name="cancel">Отказ</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Въведете име на държава"</string>

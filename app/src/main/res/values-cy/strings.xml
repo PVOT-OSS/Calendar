@@ -242,8 +242,6 @@
     <string name="preferences_list_add_offline_cancel">Na</string>
     <string name="preferences_menu_about">Ynglŷn ag Etar</string>
     <string name="offline_account_name">Calendr All-lein</string>
-    <string name="preferences_do_not_check_battery_optimization">Peidiwch â gwirio optimeiddio batri</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Defnyddiwch ar eich risg eich hun! Bydd hysbysiadau ddim yn gweithio mwyach, bydd y teclyn ddim yn diweddaru mwyach a bydd y gwasanaethau cefndir yn chwalu. Ond byddwn ddim yn gofyn i chi eto a ydych chi am alluogi\'r gwasanaeth cefndir.</string>
     <string name="calendars">Calendrau</string>
     <string name="cancel">Na</string>
     <string name="hint_time_zone_search">Teipiwch enw gwlad</string>

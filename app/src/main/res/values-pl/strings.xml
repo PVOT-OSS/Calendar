@@ -216,10 +216,8 @@
     </plurals>
     <string name="foreground_notification_title">Planowanie nowych przypomnień…</string>
     <string name="preferences_real_event_colors">Używaj prawdziwych kolorów wydarzenia</string>
-    <string name="preferences_do_not_check_battery_optimization">Nie sprawdzaj optymalizacji baterii</string>
     <string name="preferences_manage_notifications">Zarządzanie powiadomieniami</string>
     <string name="calendars">Kalendarze</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Używasz tej opcji na własne ryzyko! Powiadomienia nie będą już działać, widżet nie będzie już aktualizowany, a usługi działające w tle ulegną awarii. Ale nie będziesz już więcej pytany, czy chcesz włączyć usługę w tle.</string>
     <string name="no_snooze_label">Brak</string>
     <string name="cancel">Anuluj</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Wpisz nazwę kraju"</string>

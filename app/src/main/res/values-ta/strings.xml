@@ -186,8 +186,6 @@
     <string name="preferences_list_add_offline_name">பெயர்</string>
     <string name="preferences_menu_about">அதைப் பற்றி</string>
     <string name="offline_account_name">இணைப்பில்லாத காலண்டர்</string>
-    <string name="preferences_do_not_check_battery_optimization">பேட்டரி தேர்வுமுறை சரிபார்க்க வேண்டாம்</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">உங்கள் சொந்த ஆபத்தில் பயன்படுத்தவும்! அறிவிப்புகள் இனி இயங்காது, விட்செட் இனி புதுப்பிக்கப்படாது மற்றும் பின்னணி சேவைகள் செயலிழக்கும். ஆனால் பின்னணி சேவையை இயக்க விரும்பினால் நீங்கள் மீண்டும் கேட்க மாட்டீர்கள்.</string>
     <string name="cancel">ரத்துசெய்</string>
     <string name="color_picker_default_title" msgid="1248663997452044787">"வண்ணத்தைத் தேர்ந்தெடுக்கவும்"</string>
     <string name="color_swatch_description" msgid="2883438431173736180">"வண்ணம் <xliff:g id="COLOR_INDEX">%1$d</xliff:g>"</string>

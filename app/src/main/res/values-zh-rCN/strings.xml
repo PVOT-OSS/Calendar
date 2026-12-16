@@ -191,8 +191,6 @@
     <string name="preferences_real_event_colors">使用真实活动颜色</string>
     <string name="preferences_manage_notifications">管理通知</string>
     <string name="calendars">日历</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">风险自负！通知将不再工作，小部件将不再更新，后台服务将崩溃。不过如果你想启用后台服务，程序将不再进行询问。</string>
-    <string name="preferences_do_not_check_battery_optimization">不检查电池优化</string>
     <string name="no_snooze_label">无</string>
     <string name="cancel">取消</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"输入国家/地区名称"</string>

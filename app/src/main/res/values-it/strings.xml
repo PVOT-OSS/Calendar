@@ -209,8 +209,6 @@
         <item quantity="other"><xliff:g id="count">%d</xliff:g> settimane</item>
     </plurals>
     <string name="preferences_real_event_colors">Usa colori di eventi reali</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Usa a tuo rischio! Le notifiche non funzioneranno più, il widget non si aggiornerà e i servizi in secondo piano verranno terminati. Ma non ti verrà più chiesto se vuoi attivare il servizio in secondo piano.</string>
-    <string name="preferences_do_not_check_battery_optimization">Non controllare l\'ottimizzazione della batteria</string>
     <string name="preferences_manage_notifications">Gestisci le notifiche</string>
     <string name="calendars">Calendari</string>
     <string name="no_snooze_label">Nessuno</string>

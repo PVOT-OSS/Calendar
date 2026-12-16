@@ -194,7 +194,6 @@
     <string name="preferences_list_add_offline_button">Lisa kalender</string>
     <string name="preferences_list_add_offline_name">Nimi</string>
     <string name="offline_account_name">Võrguühenduseta kalender</string>
-    <string name="preferences_do_not_check_battery_optimization">Ära kontrolli aku optimeerimist</string>
     <string name="preferences_calendar_account">%1$s konto</string>
     <string name="preferences_calendar_account_local">Võrguühenduseta kalender</string>
     <string name="preferences_calendar_number_of_events">%1$d sündmust</string>
@@ -203,7 +202,6 @@
     <string name="preferences_calendar_color">Värv</string>
     <string name="calendars">Kalendrid</string>
     <string name="cancel">Tühista</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Kasuta omal vastutusel! Märguanded enam ei tööta, vidinat ei värskendata ja taustateenused jooksevad kokku. Kuid taustateenuse lubamise kohta rohkem ei küsita.</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Sisestage riigi nimi"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Päringu tühistamine"</string>
     <string name="no_results_found" msgid="5475293015394772651">"Tulemusi ei leitud"</string>

@@ -200,9 +200,7 @@
     <string name="foreground_notification_title">Yeni hatırlatıcılar planlanıyor…</string>
     <string name="preferences_real_event_colors">Gerçek etkinlik renklerini kullan</string>
     <string name="preferences_manage_notifications">Bildirimleri yönet</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Kendi sorumluluğunuzda kullanın! Bildirimler artık çalışmayacak, widget güncellenmeyecek ve arka plan hizmetleri çökecektir. Ancak arka plan hizmetini etkinleştirmek isteyip istemediğiniz tekrar sorulmayacaktır.</string>
     <string name="calendars">Takvimler</string>
-    <string name="preferences_do_not_check_battery_optimization">Pil iyileştirmesini denetleme</string>
     <string name="no_snooze_label">Yok</string>
     <string name="cancel">İptal</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Ülke adını yazın"</string>

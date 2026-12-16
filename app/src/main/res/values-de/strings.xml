@@ -200,9 +200,7 @@
     <string name="foreground_notification_title">Neue Erinnerungen planen…</string>
     <string name="preferences_real_event_colors">Echte Terminfarben verwenden</string>
     <string name="preferences_manage_notifications">Benachrichtigungen verwalten</string>
-    <string name="preferences_do_not_check_battery_optimization">Akku-Optimierung nicht überprüfen</string>
     <string name="calendars">Kalender</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Verwendung auf eigene Gefahr! Benachrichtigungen werden nicht mehr funktionieren, Widgets werden nicht mehr aktualisiert und Hintergrunddienste werden abstürzen. Aber Sie werden nicht mehr gefragt, ob Sie den Hintergrunddienst aktivieren möchten.</string>
     <string name="no_snooze_label">Kein</string>
     <string name="cancel">Abbrechen</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Ländernamen eingeben"</string>

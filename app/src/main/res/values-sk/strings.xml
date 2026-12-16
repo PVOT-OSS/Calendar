@@ -211,8 +211,6 @@
     <string name="preferences_calendar_delete">Odstrániť kalendár</string>
     <string name="cancel">Zrušiť</string>
     <string name="preferences_manage_notifications">Správa notifikácie</string>
-    <string name="preferences_do_not_check_battery_optimization">Nekontrolujte optimalizáciu batérie</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Použite na vlastné riziko! Oznámenia už nebudú fungovať, widget už nebude aktualizovať a služby pozadia sa zrúti. Ale nebudete sa pýtať znova, ak chcete povoliť službu pozadia.</string>
     <string name="calendars">Kalendáre</string>
     <string name="no_snooze_label">Žiadne</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Zadajte názov krajiny"</string>

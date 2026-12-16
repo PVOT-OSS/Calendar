@@ -69,7 +69,6 @@ class GeneralPreferences :
     private lateinit var themePref: ListPreference
     private lateinit var realEventColors: SwitchPreference
     private lateinit var pureBlackNightModePref: SwitchPreference
-    private lateinit var doNotCheckBatteryOptimizationPref: SwitchPreference
     private lateinit var hideDeclinedPref: SwitchPreference
     private lateinit var weekStartPref: ListPreference
     private lateinit var defaultEventDurationPref: ListPreference
@@ -111,8 +110,6 @@ class GeneralPreferences :
         themePref = preferenceScreen.findPreference(KEY_THEME_PREF)!!
         realEventColors = preferenceScreen.findPreference(KEY_REAL_EVENT_COLORS)!!
         pureBlackNightModePref = preferenceScreen.findPreference(KEY_PURE_BLACK_NIGHT_MODE)!!
-        doNotCheckBatteryOptimizationPref =
-            preferenceScreen.findPreference(KEY_DO_NOT_CHECK_BATTERY_OPTIMIZATION)!!
         hideDeclinedPref = preferenceScreen.findPreference(KEY_HIDE_DECLINED)!!
         weekStartPref = preferenceScreen.findPreference(KEY_WEEK_START_DAY)!!
         defaultEventDurationPref = preferenceScreen.findPreference(KEY_DEFAULT_EVENT_DURATION)!!
@@ -226,7 +223,6 @@ class GeneralPreferences :
     private fun setPreferenceListeners(listener: Preference.OnPreferenceChangeListener) {
         themePref.onPreferenceChangeListener = listener
         pureBlackNightModePref.onPreferenceChangeListener = listener
-        doNotCheckBatteryOptimizationPref.onPreferenceChangeListener = listener
         hideDeclinedPref.onPreferenceChangeListener = listener
         weekStartPref.onPreferenceChangeListener = listener
         defaultEventDurationPref.onPreferenceChangeListener = listener
@@ -521,7 +517,6 @@ class GeneralPreferences :
         const val KEY_REAL_EVENT_COLORS = "pref_real_event_colors"
         /** Show buttons to switch between the day, week and month views in the toolbar */
         const val KEY_VIEW_SWITCH_BUTTONS = "pref_view_switch_buttons"
-        const val KEY_DO_NOT_CHECK_BATTERY_OPTIMIZATION = "pref_do_not_check_battery_optimization"
         const val KEY_PURE_BLACK_NIGHT_MODE = "pref_pure_black_night_mode"
         const val KEY_DEFAULT_START = "preferences_default_start"
         const val KEY_HIDE_DECLINED = "preferences_hide_declined"

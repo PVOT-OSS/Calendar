@@ -200,9 +200,7 @@
     <string name="preferences_calendar_account_local">Ej uppkopplad kalender</string>
     <string name="preferences_list_add_remote_etesync">Lägg till EteSync-kalender</string>
     <string name="preferences_manage_notifications">Hantera aviseringar</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Använd på egen risk! Aviseringar kommer inte längre fungera, widgeten kommer inte längre uppdatera och bakgrundstjänster kommer att krascha, men du kommer inte att bli tillfrågad igen om du vill aktivera bakgrundstjänsten.</string>
     <string name="calendars">Kalendrar</string>
-    <string name="preferences_do_not_check_battery_optimization">Kontrollera inte optimering av batteriet</string>
     <string name="no_snooze_label">Ingen</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Ange land"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Ta bort frågan"</string>

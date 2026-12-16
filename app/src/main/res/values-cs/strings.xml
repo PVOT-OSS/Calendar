@@ -212,8 +212,6 @@
     <string name="no_snooze_label">Žádný</string>
     <string name="calendars">Kalendáře</string>
     <string name="preferences_manage_notifications">Správa oznámení</string>
-    <string name="preferences_do_not_check_battery_optimization">Nekontrolovat optimalizace baterie</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Použijte na vlastní nebezpečí! Oznámení nebudou fungovat, widget se nebude aktualizovat a služby na pozadí mohou být ukončeny. Nebudete ale znovu dotázáni, zda chcete povolit službu na pozadí.</string>
     <string name="cancel">Zrušit</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Zadejte název země"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Smazat dotaz"</string>
