@@ -11,7 +11,7 @@
 import org.gradle.api.initialization.resolve.RepositoriesMode
 
 pluginManagement {
-    includeBuild("PvotLib/build-logic")
+    includeBuild("build-logic")
     repositories {
         gradlePluginPortal()
         google()

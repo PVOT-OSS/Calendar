@@ -1,0 +1,242 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ComplexCondition:DynamicTheme.kt:selectedTheme == Theme.SYSTEM &amp;&amp; isPureBlackModeEnabled &amp;&amp; isSystemInDarkTheme(this) || selectedTheme == Theme.DARK &amp;&amp; isPureBlackModeEnabled</ID>
+    <ID>ComplexCondition:EditorViewModel.kt:EditorViewModel$editingId &gt;= 0 &amp;&amp; before != null &amp;&amp; s.recurring &amp;&amp; scope != null</ID>
+    <ID>ComplexCondition:IcsParser.kt:IcsParser$raw.isNotEmpty() &amp;&amp; (raw[0] == ' ' || raw[0] == '\t') &amp;&amp; started</ID>
+    <ID>ComplexCondition:IcsTime.kt:IcsTime$weeks.isEmpty() &amp;&amp; days.isEmpty() &amp;&amp; hours.isEmpty() &amp;&amp; minutes.isEmpty() &amp;&amp; seconds.isEmpty()</ID>
+    <ID>CyclomaticComplexMethod:CalendarPreferences.kt:CalendarPreferences$private fun populatePreferences</ID>
+    <ID>CyclomaticComplexMethod:CalendarScreen.kt:@Composable fun CalendarScreen</ID>
+    <ID>CyclomaticComplexMethod:ColorFilterExtension.kt:Mode$@SuppressLint("NewApi") fun getBlendMode: BlendMode</ID>
+    <ID>CyclomaticComplexMethod:ColorFilterExtension.kt:Mode$fun getPorterDuffMode: PorterDuff.Mode</ID>
+    <ID>CyclomaticComplexMethod:EditorScreen.kt:@Composable fun EditorScreen</ID>
+    <ID>CyclomaticComplexMethod:EventMover.kt:EventMover$fun createException: Created?</ID>
+    <ID>CyclomaticComplexMethod:IcsEvent.kt:IcsEvent$fun toEventValues: ContentValues</ID>
+    <ID>CyclomaticComplexMethod:IcsEvent.kt:IcsEvent.Companion$fun from: IcsEvent?</ID>
+    <ID>CyclomaticComplexMethod:IcsImporter.kt:IcsImporter$fun import: ImportResult</ID>
+    <ID>CyclomaticComplexMethod:IcsParser.kt:IcsParser$fun parseLine: IcsProperty?</ID>
+    <ID>CyclomaticComplexMethod:TasksRepository.kt:TasksRepository$@JvmStatic fun mergeIntoAgenda: Cursor</ID>
+    <ID>CyclomaticComplexMethod:Timeline.kt:@Composable fun Timeline</ID>
+    <ID>DestructuringDeclarationWithTooManyEntries:IcsTime.kt:IcsTime$val (sign, weeks, days, hours, minutes, seconds) = match.destructured</ID>
+    <ID>EmptyCatchBlock:AppShortcuts.kt:AppShortcuts${}</ID>
+    <ID>EmptyFunctionBlock:AddOfflineCalendarDialogFragment.kt:AddOfflineCalendarDialogFragment.&lt;no name provided&gt;${}</ID>
+    <ID>EmptyFunctionBlock:ImportActivity.kt:ImportActivity.&lt;no name provided&gt;${}</ID>
+    <ID>ForEachOnRange:MonthGrid.kt:a.startDay..a.endDay</ID>
+    <ID>ForbiddenComment:AccountDataSource.kt:AccountDataSource$ TODO Document </ID>
+    <ID>ForbiddenComment:AccountDataSource.kt:AccountDataSource$// TODO Is this the right type?</ID>
+    <ID>ForbiddenComment:CalendarDataSource.kt:CalendarDataSource$ TODO Document </ID>
+    <ID>ForbiddenComment:CalendarDataSource.kt:CalendarDataSource$ TODO Figure out exactly what this does </ID>
+    <ID>ForbiddenComment:CalendarDataSource.kt:CalendarDataSource$ TODO Figure out why is this a maybe? </ID>
+    <ID>ForbiddenComment:CalendarRepository.kt:CalendarRepository$* Source of truth for everything related to Calendars. * * Repository as in https://developer.android.com/jetpack/docs/guide#recommended-app-arch * * TODO: Replace usages of AsyncQueryService in Etar with repositories Currently CalendarRepository * is only used for settings * * TODO Move to a proper /repository folder</ID>
+    <ID>ForbiddenComment:CalendarRepository.kt:CalendarRepository.Companion$* Operations only work if they are made "under" the correct account * * TODO Find a better place for this function</ID>
+    <ID>ForbiddenComment:EventDataSource.kt:EventDataSource$ TODO Document </ID>
+    <ID>ForbiddenComment:ICalendarRepository.kt:ICalendarRepository$ TODO document </ID>
+    <ID>ForbiddenComment:ICalendarRepository.kt:ICalendarRepository$* Get flow of calendars order by their account. * * Automatically updates when collected, disconnects afterwards. * * TODO Better documentation, idk if this actually orders or not.</ID>
+    <ID>ForbiddenComment:ICalendarRepository.kt:ICalendarRepository$* Interface for a Source of truth of all things Calendars. * * TODO Move to proper /repository folder</ID>
+    <ID>ForbiddenComment:ICalendarRepository.kt:ICalendarRepository$* TODO document better * * @return true iff exactly one row is deleted</ID>
+    <ID>ForbiddenComment:ICalendarRepository.kt:ICalendarRepository.Companion$ TODO Replace with proper dependency injection </ID>
+    <ID>LongMethod:CalendarApp.kt:@Composable fun CalendarApp</ID>
+    <ID>LongMethod:CalendarPreferences.kt:CalendarPreferences$private fun populatePreferences</ID>
+    <ID>LongMethod:CalendarScreen.kt:@Composable fun CalendarScreen</ID>
+    <ID>LongMethod:DetailsScreen.kt:@Composable fun DetailsScreen</ID>
+    <ID>LongMethod:DetailsScreen.kt:@Composable private fun When</ID>
+    <ID>LongMethod:EditorScreen.kt:@Composable fun EditorScreen</ID>
+    <ID>LongMethod:EventCopier.kt:EventCopier$fun copy: Long?</ID>
+    <ID>LongMethod:EventDetails.kt:EventDetailsLoader$fun load: EventDetails?</ID>
+    <ID>LongMethod:EventDraft.kt:EventWriter$fun load: EventDraft?</ID>
+    <ID>LongMethod:ExtraCalendarsPreferences.kt:ExtraCalendarsPreferences$override fun onCreatePreferences</ID>
+    <ID>LongMethod:GeneralPreferences.kt:GeneralPreferences$override fun onCreate</ID>
+    <ID>LongMethod:GeneralPreferences.kt:GeneralPreferences$override fun onPreferenceChange: Boolean</ID>
+    <ID>LongMethod:IcsEvent.kt:IcsEvent.Companion$fun from: IcsEvent?</ID>
+    <ID>LongMethod:IcsEventTest.kt:IcsEventTest$@Test fun mapsAllFieldsOfATimedEvent</ID>
+    <ID>LongMethod:IcsImporter.kt:IcsImporter$fun import: ImportResult</ID>
+    <ID>LongMethod:MainListPreferences.kt:MainListPreferences$private fun updateCalendarPreferences</ID>
+    <ID>LongMethod:MonthGrid.kt:@Composable fun MonthGrid</ID>
+    <ID>LongMethod:SearchActivity.kt:@Composable private fun SearchScreen</ID>
+    <ID>LongMethod:TasksRepository.kt:TasksRepository$@JvmStatic fun mergeIntoAgenda: Cursor</ID>
+    <ID>LongMethod:Timeline.kt:@Composable fun Timeline</ID>
+    <ID>LongMethod:Timeline.kt:@Composable private fun TimelineCard</ID>
+    <ID>LongMethod:WeekGrid.kt:@Composable fun WeekGrid</ID>
+    <ID>LoopWithTooManyJumpStatements:BirthdaySync.kt:BirthdaySync$while</ID>
+    <ID>MagicNumber:Actions.kt:Actions$3_600_000L</ID>
+    <ID>MagicNumber:AgendaRepository.kt:AgendaRepository$10</ID>
+    <ID>MagicNumber:AgendaRepository.kt:AgendaRepository$11</ID>
+    <ID>MagicNumber:AgendaRepository.kt:AgendaRepository$3</ID>
+    <ID>MagicNumber:AgendaRepository.kt:AgendaRepository$4</ID>
+    <ID>MagicNumber:AgendaRepository.kt:AgendaRepository$5</ID>
+    <ID>MagicNumber:AgendaRepository.kt:AgendaRepository$6</ID>
+    <ID>MagicNumber:AgendaRepository.kt:AgendaRepository$7</ID>
+    <ID>MagicNumber:AgendaRepository.kt:AgendaRepository$8</ID>
+    <ID>MagicNumber:AgendaRepository.kt:AgendaRepository$9</ID>
+    <ID>MagicNumber:BirthdaySync.kt:BirthdaySync$10</ID>
+    <ID>MagicNumber:BirthdaySync.kt:BirthdaySync$2000</ID>
+    <ID>MagicNumber:BirthdaySync.kt:BirthdaySync$3</ID>
+    <ID>MagicNumber:BirthdaySync.kt:BirthdaySync$4</ID>
+    <ID>MagicNumber:BirthdaySync.kt:BirthdaySync$5</ID>
+    <ID>MagicNumber:BirthdaySync.kt:BirthdaySync$6</ID>
+    <ID>MagicNumber:BirthdaySync.kt:BirthdaySync$7</ID>
+    <ID>MagicNumber:BirthdaySync.kt:BirthdaySync$8</ID>
+    <ID>MagicNumber:CalendarDefaults.kt:7</ID>
+    <ID>MagicNumber:CalendarDefaults.kt:CalendarDefaults$15</ID>
+    <ID>MagicNumber:CalendarDefaults.kt:CalendarDefaults$24</ID>
+    <ID>MagicNumber:CalendarDefaults.kt:CalendarDefaults$60</ID>
+    <ID>MagicNumber:CalendarDefaults.kt:CalendarDefaults$7</ID>
+    <ID>MagicNumber:CalendarDefaults.kt:CalendarDefaults$9</ID>
+    <ID>MagicNumber:CalendarScreen.kt:50</ID>
+    <ID>MagicNumber:CalendarViewModel.kt:CalendarViewModel$5_000</ID>
+    <ID>MagicNumber:CalendarViewModel.kt:CalendarViewModel$6</ID>
+    <ID>MagicNumber:DetailsActivity.kt:DetailsActivity$3</ID>
+    <ID>MagicNumber:DetailsActivity.kt:DetailsActivity$4</ID>
+    <ID>MagicNumber:DetailsScreen.kt:16f</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFF039BE5</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFF0B8043</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFF33B679</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFF3F51B5</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFF616161</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFF795548</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFF7986CB</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFF8E24AA</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFFD50000</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFFE67C73</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFFF4511E</ID>
+    <ID>MagicNumber:EditorScreen.kt:0xFFF6BF26</ID>
+    <ID>MagicNumber:EditorScreen.kt:10</ID>
+    <ID>MagicNumber:EditorScreen.kt:10080</ID>
+    <ID>MagicNumber:EditorScreen.kt:120</ID>
+    <ID>MagicNumber:EditorScreen.kt:1440</ID>
+    <ID>MagicNumber:EditorScreen.kt:15</ID>
+    <ID>MagicNumber:EditorScreen.kt:2880</ID>
+    <ID>MagicNumber:EditorScreen.kt:30</ID>
+    <ID>MagicNumber:EditorScreen.kt:5</ID>
+    <ID>MagicNumber:EditorScreen.kt:60</ID>
+    <ID>MagicNumber:EventDetails.kt:EventDetailsLoader$3</ID>
+    <ID>MagicNumber:EventDetails.kt:EventDetailsLoader$3_600_000L</ID>
+    <ID>MagicNumber:EventDetails.kt:EventDetailsLoader$4</ID>
+    <ID>MagicNumber:EventMover.kt:EventMover$3</ID>
+    <ID>MagicNumber:EventMover.kt:EventMover$4</ID>
+    <ID>MagicNumber:EventMover.kt:EventMover$5</ID>
+    <ID>MagicNumber:EventMover.kt:EventMover$6</ID>
+    <ID>MagicNumber:EventMover.kt:EventMover.Companion$16</ID>
+    <ID>MagicNumber:EventMover.kt:EventMover.Companion$3</ID>
+    <ID>MagicNumber:HolidaySync.kt:HolidaySync$24</ID>
+    <ID>MagicNumber:HolidaySync.kt:HolidaySync$3600_000L</ID>
+    <ID>MagicNumber:HomeScreen.kt:1_000</ID>
+    <ID>MagicNumber:HomeScreen.kt:30_000</ID>
+    <ID>MagicNumber:HomeScreen.kt:500</ID>
+    <ID>MagicNumber:HomeViewModel.kt:HomeViewModel$5_000</ID>
+    <ID>MagicNumber:IcsEvent.kt:IcsEvent$8</ID>
+    <ID>MagicNumber:IcsEvent.kt:IcsEvent.Companion$8</ID>
+    <ID>MagicNumber:IcsTime.kt:IcsTime$1000</ID>
+    <ID>MagicNumber:ImportActivity.kt:ImportActivity.EventAdapter$0.6f</ID>
+    <ID>MagicNumber:MainListPreferences.kt:MainListPreferences$10</ID>
+    <ID>MagicNumber:MainListPreferences.kt:MainListPreferences$11</ID>
+    <ID>MagicNumber:MonthGrid.kt:50</ID>
+    <ID>MagicNumber:MonthGrid.kt:6</ID>
+    <ID>MagicNumber:MonthGrid.kt:7</ID>
+    <ID>MagicNumber:MonthGrid.kt:7L</ID>
+    <ID>MagicNumber:NextEventTileService.kt:NextEventTileService$34</ID>
+    <ID>MagicNumber:OnboardingActivity.kt:OnboardingActivity$31</ID>
+    <ID>MagicNumber:OnboardingActivity.kt:OnboardingActivity$33</ID>
+    <ID>MagicNumber:SearchActivity.kt:SearchViewModel$250</ID>
+    <ID>MagicNumber:SearchActivity.kt:SearchViewModel$5_000</ID>
+    <ID>MagicNumber:SeriesWriter.kt:SeriesWriter$3</ID>
+    <ID>MagicNumber:SeriesWriter.kt:SeriesWriter$4</ID>
+    <ID>MagicNumber:SeriesWriter.kt:SeriesWriter$5</ID>
+    <ID>MagicNumber:TasksRepository.kt:TasksRepository$1000</ID>
+    <ID>MagicNumber:TasksRepository.kt:TasksRepository$24</ID>
+    <ID>MagicNumber:TasksRepository.kt:TasksRepository$30</ID>
+    <ID>MagicNumber:TasksRepository.kt:TasksRepository$60</ID>
+    <ID>MagicNumber:TasksRepository.kt:TasksRepository$60_000L</ID>
+    <ID>MagicNumber:TasksRepository.kt:TasksRepository$7</ID>
+    <ID>MagicNumber:Timeline.kt:15</ID>
+    <ID>MagicNumber:Timeline.kt:24</ID>
+    <ID>MagicNumber:Timeline.kt:60</ID>
+    <ID>MagicNumber:Timeline.kt:60f</ID>
+    <ID>MagicNumber:WeekGrid.kt:24</ID>
+    <ID>MagicNumber:WeekGrid.kt:60</ID>
+    <ID>MagicNumber:WeekGrid.kt:60f</ID>
+    <ID>MagicNumber:WorkingHours.kt:WorkingHoursPreferences$24</ID>
+    <ID>MagicNumber:WorkingHours.kt:WorkingHoursPreferences$60</ID>
+    <ID>MagicNumber:WritableCalendars.kt:WritableCalendars$3</ID>
+    <ID>MagicNumber:WritableCalendars.kt:WritableCalendars$4</ID>
+    <ID>MagicNumber:YearGrid.kt:3</ID>
+    <ID>MagicNumber:YearGrid.kt:7</ID>
+    <ID>MatchingDeclarationName:CalendarApp.kt:Destination</ID>
+    <ID>ModifierMissing:CalendarApp.kt:@Composable fun CalendarApp</ID>
+    <ID>ModifierMissing:DetailsScreen.kt:@Composable fun DetailsScreen</ID>
+    <ID>ModifierMissing:EditorScreen.kt:@Composable fun EditorScreen</ID>
+    <ID>ModifierWithoutDefault:WeekGrid.kt:modifier: Modifier</ID>
+    <ID>NestedBlockDepth:IcsImporter.kt:IcsImporter$fun import: ImportResult</ID>
+    <ID>NestedBlockDepth:TasksRepository.kt:TasksRepository$@JvmStatic fun appendTasks</ID>
+    <ID>ParameterNaming:CalendarApp.kt:onLaunched: () -&gt; Unit = {}</ID>
+    <ID>ParameterNaming:MainActivity.kt:onGranted: () -&gt; Unit</ID>
+    <ID>ReturnCount:BirthdaySync.kt:BirthdaySync$@Synchronized fun sync: Boolean</ID>
+    <ID>ReturnCount:CalendarColorPickerDialogX.kt:CalendarColorPickerDialogX.QueryService$override fun onQueryComplete</ID>
+    <ID>ReturnCount:CalendarDefaults.kt:CalendarDefaults$fun reminderMinutes: Int</ID>
+    <ID>ReturnCount:CalendarPreferences.kt:CalendarPreferences$private fun getAuthenticatorInfo: AuthenticatorInfo?</ID>
+    <ID>ReturnCount:DynamicTheme.kt:fun getDialogStyle: Int</ID>
+    <ID>ReturnCount:DynamicTheme.kt:fun getWidgetBackgroundStyle: Int</ID>
+    <ID>ReturnCount:EventCopier.kt:EventCopier$fun copy: Long?</ID>
+    <ID>ReturnCount:EventDetails.kt:EventDetailsLoader$fun load: EventDetails?</ID>
+    <ID>ReturnCount:EventDetails.kt:EventDetailsLoader$fun respondOnce: Boolean</ID>
+    <ID>ReturnCount:EventDraft.kt:EventWriter$fun load: EventDraft?</ID>
+    <ID>ReturnCount:EventDraft.kt:EventWriter$fun updateSeries: Boolean</ID>
+    <ID>ReturnCount:EventDraft.kt:EventWriter$private fun updateAll: Boolean</ID>
+    <ID>ReturnCount:EventMover.kt:EventMover$fun createException: Created?</ID>
+    <ID>ReturnCount:EventMover.kt:EventMover$fun move: (() -&gt; Unit)?</ID>
+    <ID>ReturnCount:EventMover.kt:EventMover$private fun moveSeries: (() -&gt; Unit)?</ID>
+    <ID>ReturnCount:EventMover.kt:EventMover$private fun moveSingle: (() -&gt; Unit)?</ID>
+    <ID>ReturnCount:EventMover.kt:EventMover.Companion$fun shiftWeekday: String?</ID>
+    <ID>ReturnCount:GeneralPreferences.kt:GeneralPreferences$override fun onPreferenceChange: Boolean</ID>
+    <ID>ReturnCount:GeneralPreferences.kt:GeneralPreferences$override fun onPreferenceTreeClick: Boolean</ID>
+    <ID>ReturnCount:IcsEvent.kt:IcsEvent.Companion$fun from: IcsEvent?</ID>
+    <ID>ReturnCount:IcsEvent.kt:IcsEvent.Companion$private fun alarm: IcsAlarm?</ID>
+    <ID>ReturnCount:IcsParser.kt:IcsParser$fun parseLine: IcsProperty?</ID>
+    <ID>ReturnCount:IcsTime.kt:IcsTime$fun parseDuration: Long?</ID>
+    <ID>ReturnCount:IcsTime.kt:IcsTime$fun resolveZone: String?</ID>
+    <ID>ReturnCount:LaunchTarget.kt:LaunchTarget.Companion$fun from: LaunchTarget?</ID>
+    <ID>ReturnCount:OnboardingActivity.kt:OnboardingActivity.Companion$@JvmStatic fun shouldShow: Boolean</ID>
+    <ID>ReturnCount:SeriesWriter.kt:SeriesWriter$fun ensureSyncId: String?</ID>
+    <ID>ReturnCount:SeriesWriter.kt:SeriesWriter$private fun updateExdates</ID>
+    <ID>ReturnCount:TasksRepository.kt:TasksRepository$@JvmStatic fun mergeIntoAgenda: Cursor</ID>
+    <ID>ReturnCount:TasksRepository.kt:TasksRepository$fun open: Boolean</ID>
+    <ID>ReturnCount:TasksRepository.kt:TasksRepository$fun toggleDone: Boolean</ID>
+    <ID>ReturnCount:ThemeUtils.kt:ThemeUtils$fun getSuffix: String</ID>
+    <ID>SwallowedException:AppShortcuts.kt:AppShortcuts$e: RuntimeException</ID>
+    <ID>SwallowedException:BirthdaySync.kt:BirthdaySync$e: RuntimeException</ID>
+    <ID>SwallowedException:IcsTime.kt:IcsTime$e: RuntimeException</ID>
+    <ID>SwallowedException:IcsTime.kt:IcsTime$e: Throwable</ID>
+    <ID>SwallowedException:ImportActivity.kt:ImportActivity$e: ActivityNotFoundException</ID>
+    <ID>SwallowedException:ImportActivity.kt:ImportActivity$e: Exception</ID>
+    <ID>SwallowedException:NextEventTileService.kt:NextEventTileService$e: SecurityException</ID>
+    <ID>SwallowedException:OnboardingActivity.kt:OnboardingActivity$e: ActivityNotFoundException</ID>
+    <ID>SwallowedException:TasksRepository.kt:TasksRepository$e: RuntimeException</ID>
+    <ID>SwallowedException:WebcalActivity.kt:WebcalActivity$e: ActivityNotFoundException</ID>
+    <ID>ThrowingExceptionsWithoutMessageOrCause:CalendarDataSource.kt:CalendarDataSource$IllegalArgumentException()</ID>
+    <ID>TooGenericExceptionCaught:AppShortcuts.kt:AppShortcuts$e: RuntimeException</ID>
+    <ID>TooGenericExceptionCaught:BirthdaySync.kt:BirthdaySync$e: RuntimeException</ID>
+    <ID>TooGenericExceptionCaught:CalendarPreferences.kt:CalendarPreferences$e: Exception</ID>
+    <ID>TooGenericExceptionCaught:HolidaySync.kt:HolidaySync$e: RuntimeException</ID>
+    <ID>TooGenericExceptionCaught:IcsImporter.kt:IcsImporter$e: RuntimeException</ID>
+    <ID>TooGenericExceptionCaught:IcsTime.kt:IcsTime$e: RuntimeException</ID>
+    <ID>TooGenericExceptionCaught:IcsTime.kt:IcsTime$e: Throwable</ID>
+    <ID>TooGenericExceptionCaught:ImportActivity.kt:ImportActivity$e: Exception</ID>
+    <ID>TooGenericExceptionCaught:TasksRepository.kt:TasksRepository$e: Exception</ID>
+    <ID>TooGenericExceptionCaught:TasksRepository.kt:TasksRepository$e: RuntimeException</ID>
+    <ID>TooManyFunctions:CalendarColorPickerDialogX.kt:CalendarColorPickerDialogX : ColorPickerDialog</ID>
+    <ID>TooManyFunctions:DynamicTheme.kt:org.prauga.calendar.theme.DynamicTheme.kt</ID>
+    <ID>TooManyFunctions:GeneralPreferences.kt:GeneralPreferences : PreferenceFragmentCompatOnSharedPreferenceChangeListenerOnPreferenceChangeListenerOnTimeZoneSetListener</ID>
+    <ID>TooManyFunctions:HolidaySync.kt:HolidaySync</ID>
+    <ID>TooManyFunctions:TasksRepository.kt:TasksRepository</ID>
+    <ID>UnstableCollections:DetailsScreen.kt:List&lt;Guest&gt;</ID>
+    <ID>UnstableCollections:EditorScreen.kt:List&lt;String&gt;</ID>
+    <ID>UnstableCollections:MonthGrid.kt:List&lt;Agenda&gt;</ID>
+    <ID>UnstableCollections:Timeline.kt:List&lt;Agenda&gt;</ID>
+    <ID>UnstableCollections:WeekGrid.kt:List&lt;Agenda&gt;</ID>
+    <ID>UnstableCollections:WeekGrid.kt:List&lt;List&lt;Agenda&gt;&gt;</ID>
+    <ID>UnstableCollections:WeekGrid.kt:List&lt;LocalDate&gt;</ID>
+    <ID>UnusedParameter:EventMover.kt:EventMover$oldEnd: Long</ID>
+    <ID>ViewModelInjection:CalendarApp.kt:val calendarViewModel: CalendarViewModel = viewModel()</ID>
+  </CurrentIssues>
+</SmellBaseline>
