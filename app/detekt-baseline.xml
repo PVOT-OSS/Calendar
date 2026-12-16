@@ -216,7 +216,6 @@
     <ID>ThrowingExceptionsWithoutMessageOrCause:CalendarDataSource.kt:CalendarDataSource$IllegalArgumentException()</ID>
     <ID>TooGenericExceptionCaught:AppShortcuts.kt:AppShortcuts$e: RuntimeException</ID>
     <ID>TooGenericExceptionCaught:BirthdaySync.kt:BirthdaySync$e: RuntimeException</ID>
-    <ID>TooGenericExceptionCaught:CalendarPreferences.kt:CalendarPreferences$e: Exception</ID>
     <ID>TooGenericExceptionCaught:HolidaySync.kt:HolidaySync$e: RuntimeException</ID>
     <ID>TooGenericExceptionCaught:IcsImporter.kt:IcsImporter$e: RuntimeException</ID>
     <ID>TooGenericExceptionCaught:IcsTime.kt:IcsTime$e: RuntimeException</ID>

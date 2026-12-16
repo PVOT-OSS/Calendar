@@ -28,11 +28,11 @@ import android.graphics.drawable.Drawable
 import android.os.Bundle
 import android.provider.CalendarContract
 import android.provider.Settings
-import android.util.Log
 import android.widget.Toast
 import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.content.ContextCompat
+import androidx.lifecycle.lifecycleScope
 import androidx.preference.EditTextPreference
 import androidx.preference.ListPreference
 import androidx.preference.Preference
@@ -41,7 +41,6 @@ import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.PreferenceScreen
 import androidx.preference.SwitchPreference
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -50,8 +49,6 @@ import org.prauga.calendar.Utils
 import org.prauga.calendar.alerts.channelId
 import org.prauga.calendar.event.EventViewUtils
 import org.prauga.calendar.icalendar.IcalExporter
-import org.prauga.calendar.icalendar.IcalendarUtils
-import org.prauga.calendar.icalendar.VCalendar
 import org.prauga.calendar.persistence.ICalendarRepository
 
 class CalendarPreferences : PreferenceFragmentCompat() {
@@ -61,44 +58,21 @@ class CalendarPreferences : PreferenceFragmentCompat() {
     private lateinit var account: Account
     private var numberOfEvents: Long = -1
 
-    private var mLastCalendarToExport: VCalendar? = null
     private val mExportLauncher: ActivityResultLauncher<Intent> =
         registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
-            if (result.resultCode == Activity.RESULT_OK && result.data != null) {
-                val uri = result.data?.data
-                if (uri != null) {
-                    CoroutineScope(Dispatchers.IO).launch {
-                        val success =
-                            try {
-                                activity?.contentResolver?.openOutputStream(uri)?.use { outputStream
-                                    ->
-                                    IcalendarUtils.writeCalendarToStream(
-                                        mLastCalendarToExport,
-                                        outputStream,
-                                    )
-                                } ?: false
-                            } catch (e: Exception) {
-                                Log.e("CalendarPreferences", "Error exporting calendar", e)
-                                false
-                            }
-                        withContext(Dispatchers.Main) {
-                            if (success) {
-                                Toast.makeText(
-                                        activity,
-                                        R.string.cal_export_success,
-                                        Toast.LENGTH_SHORT,
-                                    )
-                                    .show()
-                            } else {
-                                Toast.makeText(
-                                        activity,
-                                        R.string.cal_export_error,
-                                        Toast.LENGTH_SHORT,
-                                    )
-                                    .show()
-                            }
-                        }
-                    }
+            val uri = result.data?.data
+            if (result.resultCode == Activity.RESULT_OK && uri != null) {
+                val context = requireContext().applicationContext
+                val id = requireArguments().getLong(ARG_CALENDAR_ID)
+                lifecycleScope.launch {
+                    val success =
+                        withContext(Dispatchers.IO) { IcalExporter(context).exportTo(id, uri) }
+                    Toast.makeText(
+                            context,
+                            if (success) R.string.cal_export_success else R.string.cal_export_error,
+                            Toast.LENGTH_SHORT,
+                        )
+                        .show()
                 }
             }
         }
@@ -387,25 +361,13 @@ class CalendarPreferences : PreferenceFragmentCompat() {
     private fun startExport() {
         val displayName =
             preferenceManager.preferenceDataStore!!.getString(DISPLAY_NAME_KEY, "calendar")!!
-        CoroutineScope(Dispatchers.IO).launch {
-            val exporter = IcalExporter(requireContext())
-            mLastCalendarToExport = exporter.exportCalendar(calendarId)
-
-            withContext(Dispatchers.Main) {
-                if (mLastCalendarToExport != null) {
-                    val intent =
-                        Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
-                            addCategory(Intent.CATEGORY_OPENABLE)
-                            type = "text/calendar"
-                            val fileName = displayName.replace("\\W+".toRegex(), "_") + ".ics"
-                            putExtra(Intent.EXTRA_TITLE, fileName)
-                        }
-                    mExportLauncher.launch(intent)
-                } else {
-                    Toast.makeText(activity, R.string.cal_export_error, Toast.LENGTH_SHORT).show()
-                }
+        mExportLauncher.launch(
+            Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
+                addCategory(Intent.CATEGORY_OPENABLE)
+                type = "text/calendar"
+                putExtra(Intent.EXTRA_TITLE, displayName.replace("\\W+".toRegex(), "_") + ".ics")
             }
-        }
+        )
     }
 
     companion object {
