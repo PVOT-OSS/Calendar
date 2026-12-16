@@ -52,6 +52,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.TimeZone;
 
+import org.prauga.calendar.BuildConfig;
 import org.prauga.calendar.R;
 
 /**
@@ -64,7 +65,7 @@ public class AlertService {
 
     // Hard limit to the number of notifications displayed.
     public static final int MAX_NOTIFICATIONS = 20;
-    static final boolean DEBUG = true;
+    static final boolean DEBUG = BuildConfig.DEBUG;
     static final String[] ALERT_PROJECTION = new String[] {
         CalendarAlerts._ID,                     // 0
         CalendarAlerts.EVENT_ID,                // 1

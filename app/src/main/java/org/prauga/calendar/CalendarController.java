@@ -638,9 +638,6 @@ public class CalendarController {
 
         String authority = Calendars.CONTENT_URI.getAuthority();
         for (Account account : accounts) {
-            if (Log.isLoggable(TAG, Log.DEBUG)) {
-                Log.d(TAG, "Refreshing calendars for: " + account);
-            }
             Bundle extras = new Bundle();
             extras.putBoolean(ContentResolver.SYNC_EXTRAS_MANUAL, true);
             ContentResolver.requestSync(account, authority, extras);

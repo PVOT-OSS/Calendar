@@ -50,6 +50,7 @@ import java.util.Locale;
 import java.util.Map;
 import java.util.TimeZone;
 
+import org.prauga.calendar.BuildConfig;
 import org.prauga.calendar.R;
 
 public class AlertUtils {
@@ -63,7 +64,7 @@ public class AlertUtils {
     public static final String EVENT_IDS_KEY = "eventids";
     public static final String SNOOZE_DELAY_KEY = "snoozedelay";
     public static final String EVENT_STARTS_KEY = "starts";
-    static final boolean DEBUG = true;
+    static final boolean DEBUG = BuildConfig.DEBUG;
     private static final String TAG = "AlertUtils";
     // SharedPrefs table name for storing fired alerts.  This prevents other installed
     // Calendar apps from eating the alerts.
