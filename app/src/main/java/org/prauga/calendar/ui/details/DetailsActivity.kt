@@ -10,7 +10,6 @@ import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import android.provider.CalendarContract
-import android.provider.CalendarContract.Attendees
 import android.widget.Toast
 import androidx.activity.viewModels
 import androidx.compose.runtime.getValue
@@ -39,9 +38,6 @@ class DetailsActivity : PvotBaseActivity() {
             begin = segments[3].toLongOrNull() ?: begin
             end = segments[4].toLongOrNull() ?: end
         }
-        viewModel.respondOnLoad(
-            intent.getIntExtra(Attendees.ATTENDEE_STATUS, Attendees.ATTENDEE_STATUS_NONE)
-        )
         if (eventId < 0) {
             finish()
             return

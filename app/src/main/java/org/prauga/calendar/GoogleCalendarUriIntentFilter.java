@@ -20,22 +20,17 @@ package org.prauga.calendar;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
-import android.content.AsyncQueryHandler;
-import android.content.ContentResolver;
 import android.content.ContentUris;
-import android.content.ContentValues;
 import android.content.Intent;
 import android.database.Cursor;
 import android.net.Uri;
 import android.os.Bundle;
 import android.provider.CalendarContract;
-import android.provider.CalendarContract.Attendees;
 import android.provider.CalendarContract.Calendars;
 import android.provider.CalendarContract.Events;
 import android.text.TextUtils;
 import android.util.Base64;
 import android.util.Log;
-import android.widget.Toast;
 
 import org.prauga.calendar.calendarcommon2.DateException;
 import org.prauga.calendar.calendarcommon2.Duration;
@@ -131,7 +126,7 @@ public class GoogleCalendarUriIntentFilter extends Activity {
                 }
             }
         } catch (RuntimeException e) {
-            Log.w(TAG, "Punting malformed URI " + uri);
+            Log.w(TAG, "Punting malformed URI");
         }
         return null;
     }
@@ -146,33 +141,30 @@ public class GoogleCalendarUriIntentFilter extends Activity {
             if (uri != null) {
                 String[] eidParts = extractEidAndEmail(uri);
                 if (eidParts == null) {
-                    Log.i(TAG, "Could not find event for uri: " +uri);
+                    Log.i(TAG, "Could not find event for uri");
                 } else {
                     final String syncId = eidParts[0];
                     final String ownerAccount = eidParts[1];
                     if (debug) Log.d(TAG, "eidParts=" + syncId + "/" + ownerAccount);
-                    final String selection = Events._SYNC_ID + " LIKE \"%" + syncId + "\" AND "
-                            + Calendars.OWNER_ACCOUNT + " LIKE \"" + ownerAccount + "\"";
-
-                    if (debug) Log.d(TAG, "selection: " + selection);
+                    final String selection = Events._SYNC_ID + " LIKE ? AND "
+                            + Calendars.OWNER_ACCOUNT + " LIKE ?";
+                    final String[] selectionArgs = {"%" + syncId, ownerAccount};
 
                     if (!Utils.isCalendarPermissionGranted(this, false)) {
                         //If permission is not granted then just return.
                         Log.d(TAG, "Manifest.permission.READ_CALENDAR is not granted");
+                        finish();
                         return;
                     }
                     Cursor eventCursor = getContentResolver().query(Events.CONTENT_URI,
-                            EVENT_PROJECTION, selection, null,
+                            EVENT_PROJECTION, selection, selectionArgs,
                             Calendars.CALENDAR_ACCESS_LEVEL + " desc");
-                    if (debug) Log.d(TAG, "Found: " + eventCursor.getCount());
-
                     if (eventCursor == null) {
-                        Log.i(TAG, "NOTE: found no matches on event with id='" + syncId + "'");
+                        Log.i(TAG, "NOTE: found no matches on event");
+                        finish();
                         return;
                     }
-                    Log.i(TAG, "NOTE: found " + eventCursor.getCount()
-                            + " matches on event with id='" + syncId + "'");
-                    // Don't print eidPart[1] as it contains the user's PII
+                    Log.i(TAG, "NOTE: found " + eventCursor.getCount() + " matches on event");
 
                     try {
                         // Get info from Cursor
@@ -206,39 +198,13 @@ public class GoogleCalendarUriIntentFilter extends Activity {
                                 }
                             }
 
-                            // Pick up attendee status action from uri clicked
-                            int attendeeStatus = Attendees.ATTENDEE_STATUS_NONE;
-                            if ("RESPOND".equals(uri.getQueryParameter("action"))) {
-                                try {
-                                    switch (Integer.parseInt(uri.getQueryParameter("rst"))) {
-                                    case 1: // Yes
-                                        attendeeStatus = Attendees.ATTENDEE_STATUS_ACCEPTED;
-                                        break;
-                                    case 2: // No
-                                        attendeeStatus = Attendees.ATTENDEE_STATUS_DECLINED;
-                                        break;
-                                    case 3: // Maybe
-                                        attendeeStatus = Attendees.ATTENDEE_STATUS_TENTATIVE;
-                                        break;
-                                    }
-                                } catch (NumberFormatException e) {
-                                    // ignore this error as if the response code
-                                    // wasn't in the uri.
-                                }
-                            }
-
                             final Uri calendarUri = ContentUris.withAppendedId(
                                     Events.CONTENT_URI, eventId);
                             intent = new Intent(Intent.ACTION_VIEW, calendarUri);
                             intent.setClass(this, DetailsActivity.class);
                             intent.putExtra(CalendarContract.EXTRA_EVENT_BEGIN_TIME, startMillis);
                             intent.putExtra(CalendarContract.EXTRA_EVENT_END_TIME, endMillis);
-                            if (attendeeStatus == Attendees.ATTENDEE_STATUS_NONE) {
-                                startActivity(intent);
-                            } else {
-                                updateSelfAttendeeStatus(
-                                        eventId, ownerAccount, attendeeStatus, intent);
-                            }
+                            startActivity(intent);
                             finish();
                             return;
                         }
@@ -256,45 +222,5 @@ public class GoogleCalendarUriIntentFilter extends Activity {
             }
         }
         finish();
-    }
-
-    private void updateSelfAttendeeStatus(
-            int eventId, String ownerAccount, final int status, final Intent intent) {
-        final ContentResolver cr = getContentResolver();
-        final AsyncQueryHandler queryHandler =
-                new AsyncQueryHandler(cr) {
-                    @Override
-                    protected void onUpdateComplete(int token, Object cookie, int result) {
-                        if (result == 0) {
-                            Log.w(TAG, "No rows updated - starting event viewer");
-                            intent.putExtra(Attendees.ATTENDEE_STATUS, status);
-                            startActivity(intent);
-                            return;
-                        }
-                        final int toastId;
-                        switch (status) {
-                            case Attendees.ATTENDEE_STATUS_ACCEPTED:
-                                toastId = R.string.rsvp_accepted;
-                                break;
-                            case Attendees.ATTENDEE_STATUS_DECLINED:
-                                toastId = R.string.rsvp_declined;
-                                break;
-                            case Attendees.ATTENDEE_STATUS_TENTATIVE:
-                                toastId = R.string.rsvp_tentative;
-                                break;
-                            default:
-                                return;
-                        }
-                        Toast.makeText(GoogleCalendarUriIntentFilter.this,
-                                toastId, Toast.LENGTH_LONG).show();
-                    }
-                };
-        final ContentValues values = new ContentValues();
-        values.put(Attendees.ATTENDEE_STATUS, status);
-        queryHandler.startUpdate(0, null,
-                Attendees.CONTENT_URI,
-                values,
-                Attendees.ATTENDEE_EMAIL + "=? AND " + Attendees.EVENT_ID + "=?",
-                new String[]{ ownerAccount, String.valueOf(eventId) });
     }
 }
