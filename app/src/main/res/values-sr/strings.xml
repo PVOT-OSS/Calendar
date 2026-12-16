@@ -128,6 +128,9 @@
         <item quantity="one" msgid="431585781647034528">"још 1 догађај"</item>
         <item quantity="other" msgid="3609243840882275136">"још <xliff:g id="COUNT">%d</xliff:g> догађаја"</item>
     </plurals>
+    <string name="rsvp_accepted">Одговор је потврдан.</string>
+    <string name="rsvp_tentative">Одговор је можда.</string>
+    <string name="rsvp_declined">Одговор је негативан.</string>
     <string name="preferences_theme">Тема</string>
     <string name="preferences_light_theme">Светла</string>
     <string name="preferences_dark_theme">Тамна</string>

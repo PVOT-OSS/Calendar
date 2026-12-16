@@ -40,6 +40,9 @@
     <string name="foreground_notification_channel_description">ਅੰਦਰੂਨੀ ਸਮਕਾਲੀਕਰਨ ਲਈ ਸੂਚਨਾਵਾਂ ਦੀ ਲੋੜ ਹੈ। ਤੁਸੀਂ ਬਿਨਾਂ ਫ਼ਿਕਰ ਕੀਤੇ ਇਹ ਚੈਨਲ ਲੁਕਾ ਸਕਦੇ ਹੋ।</string>
     <string name="foreground_notification_channel_name">ਮਗਰ ਹੋਣ ਵਾਲੇ ਕਾਰਜ</string>
     <string name="alert_title">ਜੰਤਰੀ ਦੀਆਂ ਸੂਚਨਾਵਾਂ</string>
+    <string name="rsvp_declined">ਨਾ ਵਜੋਂ ਜਵਾਬ ਦਿੱਤਾ।</string>
+    <string name="rsvp_tentative">ਸ਼ਾਇਦ ਵਜੋਂ ਜਵਾਬ ਦਿੱਤਾ।</string>
+    <string name="rsvp_accepted">ਹਾਂ ਵਜੋਂ ਜਵਾਬ ਦਿੱਤਾ।</string>
     <string name="no_reminder_label">ਕੁਝ ਨਹੀਂ</string>
     <string name="foreground_notification_title">ਨਵੀਆਂ ਯਾਦ-ਸੂਚਨਾਵਾਂ ਦਾ ਸਮਾਂ ਤੈਅ ਹੋ ਰਿਹਾ…</string>
     <plurals name="Nweeks">

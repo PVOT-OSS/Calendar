@@ -27,6 +27,9 @@
     <string name="response_yes">Jes</string>
     <string name="calendar_color_picker_dialog_title">Kalendara koloro</string>
     <string name="alert_title">Kalendaraj sciigoj</string>
+    <string name="rsvp_declined">Respondis: ne.</string>
+    <string name="rsvp_tentative">Respondis: eble.</string>
+    <string name="rsvp_accepted">Respondis: jes.</string>
     <string name="hint_description">Priskribo</string>
     <string name="hint_where">Loko</string>
     <string name="search">Serĉi</string>

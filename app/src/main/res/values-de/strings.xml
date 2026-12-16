@@ -137,6 +137,9 @@
     <string name="cal_nothing_to_import">Nichts zu importieren</string>
     <string name="cal_import_menu_title">Importiere Termin</string>
     <string name="cal_import_error_msg">Import zum Kalender ist fehlgeschlagen</string>
+    <string name="rsvp_accepted">Zugesagt.</string>
+    <string name="rsvp_declined">Abgelehnt.</string>
+    <string name="rsvp_tentative">Vielleicht.</string>
     <string name="preferences_issues">Fehler melden</string>
     <string name="preferences_black_theme">Schwarz</string>
     <string name="preferences_default_event_duration_title">Standard-Termindauer</string>

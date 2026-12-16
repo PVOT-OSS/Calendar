@@ -132,6 +132,9 @@
     <string name="snooze_delay_dialog_title">Duur sluimer-pauze instellen</string>
     <string name="preferences_default_snooze_delay_title">Standaard sluimer-pauzeduur</string>
     <string name="preferences_default_snooze_delay_dialog">Standaard sluimer-pauzeduur</string>
+    <string name="rsvp_accepted">Antwoord is Ja.</string>
+    <string name="rsvp_tentative">Antwoord is Misschien.</string>
+    <string name="rsvp_declined">Antwoord is Nee.</string>
     <string name="preferences_theme">Thema</string>
     <string name="preferences_light_theme">Licht</string>
     <string name="preferences_dark_theme">Donker</string>

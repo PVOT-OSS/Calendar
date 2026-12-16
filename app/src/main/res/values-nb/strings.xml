@@ -41,6 +41,9 @@
     <string name="search" msgid="550656004486017426">"Søk"</string>
     <string name="hint_where" msgid="4972598001033801974">"Sted"</string>
     <string name="hint_description" msgid="1910143586169033232">"Beskrivelse"</string>
+    <string name="rsvp_accepted">"Svarte «Ja»."</string>
+    <string name="rsvp_tentative">"Svarte «Kanskje»."</string>
+    <string name="rsvp_declined">"Svarte «Nei»."</string>
     <string name="alert_title" msgid="7869592820853066853">"Kalendervarslinger"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Hele dagen"</string>
     <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"Kalenderfarge"</string>

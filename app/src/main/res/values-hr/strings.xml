@@ -135,6 +135,9 @@
         <item quantity="few">+<xliff:g id="count">%d</xliff:g> događaja</item>
         <item quantity="other">+<xliff:g id="count">%d</xliff:g> događaja</item>
     </plurals>
+    <string name="rsvp_accepted">Prihvaćeno.</string>
+    <string name="rsvp_tentative">Možda.</string>
+    <string name="rsvp_declined">Odbijeno.</string>
     <string name="preferences_theme">Tema</string>
     <string name="preferences_light_theme">Svijetla</string>
     <string name="preferences_dark_theme">Tamna</string>

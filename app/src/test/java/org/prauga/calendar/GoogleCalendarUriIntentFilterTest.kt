@@ -14,15 +14,17 @@ import android.database.Cursor
 import android.database.MatrixCursor
 import android.net.Uri
 import android.provider.CalendarContract
+import android.provider.CalendarContract.Attendees
 import android.provider.CalendarContract.Events
 import android.util.Base64
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.TimeUnit
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.prauga.calendar.ui.details.DetailsActivity
 import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
@@ -68,14 +70,22 @@ class GoogleCalendarUriIntentFilterTest {
             )
 
     @Test
-    fun respondLinkOpensTheEventWithoutAnswering() {
+    fun respondLinkAnswersTheInvitation() {
         grantCalendar()
-        val activity = open("abc me@example.com")
-        shadowOf(app.mainLooper).idle()
-        val started = shadowOf(activity).nextStartedActivity
-        assertEquals(DetailsActivity::class.java.name, started.component?.className)
-        assertEquals("7", started.data?.lastPathSegment)
-        assertEquals(0, provider.updates)
+        open("abc me@example.com")
+        assertTrue(provider.updated.await(5, TimeUnit.SECONDS))
+        assertEquals(
+            Attendees.ATTENDEE_STATUS_ACCEPTED,
+            provider.update?.getAsInteger(Attendees.ATTENDEE_STATUS),
+        )
+        assertEquals(listOf("me@example.com", "7"), provider.updateArgs)
+    }
+
+    @Test
+    fun wildcardsInTheLinkAreEscaped() {
+        grantCalendar()
+        open("% %_%")
+        assertEquals(listOf("%\\%", "\\%\\_\\%"), provider.queries.single().second)
     }
 
     @Test
@@ -95,7 +105,9 @@ class GoogleCalendarUriIntentFilterTest {
 
     class FakeCalendarProvider : ContentProvider() {
         val queries = mutableListOf<Pair<String?, List<String>>>()
-        var updates = 0
+        val updated = CountDownLatch(1)
+        @Volatile var update: ContentValues? = null
+        @Volatile var updateArgs = emptyList<String>()
 
         override fun onCreate() = true
 
@@ -117,7 +129,12 @@ class GoogleCalendarUriIntentFilterTest {
             values: ContentValues?,
             selection: String?,
             selectionArgs: Array<String>?,
-        ): Int = ++updates
+        ): Int {
+            update = values
+            updateArgs = selectionArgs.orEmpty().toList()
+            updated.countDown()
+            return 1
+        }
 
         override fun getType(uri: Uri): String? = null
 

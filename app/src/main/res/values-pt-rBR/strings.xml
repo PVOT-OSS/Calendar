@@ -28,6 +28,9 @@
     <string name="search">Pesquisar</string>
     <string name="hint_where">Localização</string>
     <string name="hint_description">Descrição</string>
+    <string name="rsvp_accepted">Respondeu sim.</string>
+    <string name="rsvp_tentative">Respondeu talvez.</string>
+    <string name="rsvp_declined">Respondeu não.</string>
     <string name="alert_title">Notificações da agenda</string>
     <string name="edit_event_all_day_label">O dia todo</string>
     <string name="calendar_color_picker_dialog_title">Cor da agenda</string>

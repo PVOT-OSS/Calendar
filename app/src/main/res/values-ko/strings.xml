@@ -117,6 +117,9 @@
     <plurals name="N_remaining_events">
         <item quantity="other">남은 일정 <xliff:g id="count">%d</xliff:g>개</item>
     </plurals>
+    <string name="rsvp_accepted">승낙하다.</string>
+    <string name="rsvp_tentative">잘모르겠다고 응답.</string>
+    <string name="rsvp_declined">거절하다.</string>
     <string name="preferences_theme">테마</string>
     <string name="preferences_light_theme">밝게</string>
     <string name="preferences_dark_theme">어둡게</string>

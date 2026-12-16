@@ -142,6 +142,9 @@
         <item quantity="many">+<xliff:g id="count">%d</xliff:g> אירועים</item>
         <item quantity="other">+<xliff:g id="count">%d</xliff:g> אירועים</item>
     </plurals>
+    <string name="rsvp_accepted">התגובה היא כן.</string>
+    <string name="rsvp_tentative">התגובה היא אולי.</string>
+    <string name="rsvp_declined">התגובה היא לא.</string>
     <string name="preferences_theme">ערכת נושא</string>
     <string name="preferences_light_theme">בהירה</string>
     <string name="preferences_dark_theme">כהה</string>

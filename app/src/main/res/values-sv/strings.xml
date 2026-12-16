@@ -132,6 +132,9 @@
     <string name="snooze_delay_dialog_title">Välj snoozelängd</string>
     <string name="preferences_default_snooze_delay_title">Standardfördröjningstid för snooze</string>
     <string name="preferences_default_snooze_delay_dialog">Standard snooze-fördröjning</string>
+    <string name="rsvp_accepted">Svarade ja.</string>
+    <string name="rsvp_tentative">Svarade kanske.</string>
+    <string name="rsvp_declined">Svarade nej.</string>
     <string name="preferences_theme">Tema</string>
     <string name="preferences_light_theme">Ljust</string>
     <string name="preferences_dark_theme">Mörkt</string>

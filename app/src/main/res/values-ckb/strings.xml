@@ -57,6 +57,9 @@
         <item quantity="one">حەفتەک</item>
         <item quantity="other"><xliff:g id="count">%d</xliff:g> حەفتە</item>
     </plurals>
+    <string name="rsvp_accepted">بە بەڵێ وەڵامدرایەوە.</string>
+    <string name="rsvp_tentative">بە لەوانەیە وەڵامدرایەوە.</string>
+    <string name="rsvp_declined">بە نەخێر وەڵامدرایەوە.</string>
     <string name="call_label">پەیوەندی</string>
     <string name="quick_response_custom_msg">وەڵامەکەت بنووسە…</string>
     <string name="agenda_today">ئەمڕۆ، <xliff:g id="date">%1$s</xliff:g></string>

@@ -53,6 +53,9 @@
     <string name="search">தேடல்</string>
     <string name="hint_where">இடம்</string>
     <string name="hint_description">விவரம்</string>
+    <string name="rsvp_accepted">ஆம் என்று பதிலளித்தார்.</string>
+    <string name="rsvp_tentative">பதிலளித்திருக்கலாம்.</string>
+    <string name="rsvp_declined">இல்லை என்று பதிலளித்தார்.</string>
     <string name="alert_title">காலண்டர் அறிவிப்புகள்</string>
     <string name="foreground_notification_title">புதிய நினைவூட்டல்களை திட்டமிடுதல்…</string>
     <string name="foreground_notification_channel_name">பின்னணி பணிகள்</string>

@@ -214,6 +214,9 @@
     <string name="preferences_calendar_delete_message">Ali res želite izbrisati ta koledar\?</string>
     <string name="preferences_list_add_offline_message">Koledarji brez povezave NISO sinhronizirani s storitvijo v oblaku in so na voljo samo v vašem telefonu.</string>
     <string name="preferences_menu_about">O aplikaciji Etar</string>
+    <string name="rsvp_declined">Odgovor je bil ne.</string>
+    <string name="rsvp_tentative">Odgovor je morda.</string>
+    <string name="rsvp_accepted">Odgovor je pritrdilni.</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Vnesite ime države"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Izbris poizvedbe"</string>
     <string name="no_results_found" msgid="5475293015394772651">"Ni rezultatov"</string>

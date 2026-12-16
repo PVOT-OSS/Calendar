@@ -157,6 +157,9 @@
     <string name="cal_import_menu_title">Importer évènement</string>
     <string name="cal_nothing_to_import">Rien à importer</string>
     <string name="cal_import_error_msg">L’importation dans l’agenda a échoué</string>
+    <string name="rsvp_accepted">A accepté.</string>
+    <string name="rsvp_tentative">Répondu peut-être.</string>
+    <string name="rsvp_declined">A refusé.</string>
     <string name="foreground_notification_channel_name">Tâches en arrière-plan</string>
     <string name="foreground_notification_channel_description">La synchronisation interne nécessite les notifications. Vous pouvez masquer ce canal en toute sécurité.</string>
     <string name="preferences_calendar_account">Compte %1$s</string>

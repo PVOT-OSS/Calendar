@@ -163,7 +163,10 @@
     <string name="preferences_list_add_offline_cancel">Zrušit</string>
     <string name="offline_account_name">Offline kalendář</string>
     <string name="preferences_pure_black_night_mode">Čistě černý noční režim</string>
+    <string name="rsvp_accepted">Odpovězeno ano.</string>
     <string name="foreground_notification_title">Plánování nových připomenutí…</string>
+    <string name="rsvp_tentative">Odpovězeno možná.</string>
+    <string name="rsvp_declined">Odpovězeno ne.</string>
     <string name="preferences_default_event_duration_title">Výchozí doba trvání události</string>
     <string name="two_hours">2 hodiny</string>
     <string name="cal_import_menu_title">Importovat událost</string>

@@ -178,6 +178,9 @@
     <string name="preferences_light_theme">Világos</string>
     <string name="preferences_system_theme">Rendszer alapértelmezett</string>
     <string name="preferences_theme">Téma</string>
+    <string name="rsvp_declined">Nemmel válaszolt.</string>
+    <string name="rsvp_tentative">Talánnal válaszolt.</string>
+    <string name="rsvp_accepted">Igennel válaszolt.</string>
     <string name="preferences_list_add_remote_etesync">EteSync naptár hozzáadása</string>
     <string name="preferences_calendar_color_warning_message">A szín módosítása visszavonásra kerülhet, ha újból szinkronizálja a naptárat.
 \n

@@ -25,6 +25,9 @@
     <string name="search">Bilatu</string>
     <string name="hint_where">Kokapena</string>
     <string name="hint_description">Deskribapena</string>
+    <string name="rsvp_accepted">Bai erantzunda.</string>
+    <string name="rsvp_tentative">Agian erantzunda.</string>
+    <string name="rsvp_declined">Ez erantzunda.</string>
     <string name="alert_title">Egutegi jakinarazpenak</string>
     <string name="edit_event_all_day_label">Egun osoa</string>
     <string name="calendar_color_picker_dialog_title">Egutegiaren Kolorea</string>

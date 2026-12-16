@@ -147,6 +147,9 @@
     <string name="snooze_delay_dialog_title">Ustaw długość drzemki</string>
     <string name="preferences_default_snooze_delay_title">Domyślny czas trwania drzemki</string>
     <string name="preferences_default_snooze_delay_dialog">Domyślna długość drzemki</string>
+    <string name="rsvp_accepted">Odpowiedziano \"tak\".</string>
+    <string name="rsvp_tentative">Odpowiedziano \"może\".</string>
+    <string name="rsvp_declined">Odpowiedziano \"nie\".</string>
     <string name="preferences_theme">Motyw</string>
     <string name="preferences_light_theme">Jasny</string>
     <string name="preferences_dark_theme">Ciemny</string>

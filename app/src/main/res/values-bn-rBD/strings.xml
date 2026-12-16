@@ -27,6 +27,9 @@
     <string name="foreground_notification_channel_description">ইন্টারনাল(অভ্যন্তরীণ) সতর্কতা সিঙ্কের জন্য ফরগ্রাওউন্ড(অগ্রভাগের) বিজ্ঞপ্তি প্রয়োজন। মিউট করুন</string>
     <string name="foreground_notification_channel_name">এলার্ট সিঙ্ক</string>
     <string name="alert_title">ক্যালেন্ডার নোটিফিকেশন</string>
+    <string name="rsvp_accepted">ইতিবাচক উত্তর এসেছে।</string>
+    <string name="rsvp_declined">নেতিবাচক উত্তর এসেছে।</string>
+    <string name="rsvp_tentative">হয়তো জবাব দিয়েছেন।</string>
     <string name="hint_description">বর্ণনা</string>
     <string name="hint_where">স্থান</string>
     <string name="search">সার্চ</string>

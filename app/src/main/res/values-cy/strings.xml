@@ -56,6 +56,9 @@
     <string name="search">Chwilio</string>
     <string name="hint_where">Lleoliad</string>
     <string name="hint_description">Disgrifiad</string>
+    <string name="rsvp_accepted">Atebwyd yn gadarnhaol.</string>
+    <string name="rsvp_tentative">Atebwyd gan ddweud efallai.</string>
+    <string name="rsvp_declined">Atebwyd gan ddweud na.</string>
     <string name="alert_title">Hysbysiadau calendr</string>
     <string name="edit_event_all_day_label">Trwy\'r dydd</string>
     <string name="calendar_color_picker_dialog_title">Lliw Calendr</string>

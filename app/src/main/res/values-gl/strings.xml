@@ -153,6 +153,9 @@
     <string name="foreground_notification_channel_description">Requírese notificación en primeiro plano para a alerta de sincronización interna.</string>
     <string name="foreground_notification_channel_name">Alerta de sincronización</string>
     <string name="alert_title">Notificacións do calendario</string>
+    <string name="rsvp_declined">Responder non.</string>
+    <string name="rsvp_tentative">Responder quizais.</string>
+    <string name="rsvp_accepted">Responder si.</string>
     <string name="hint_description">Descrición</string>
     <string name="hint_where">Ubicación</string>
     <string name="menu_preferences">Preferenzas</string>

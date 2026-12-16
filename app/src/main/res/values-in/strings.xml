@@ -117,6 +117,9 @@
     <plurals name="N_remaining_events">
         <item quantity="other">+<xliff:g id="count">%d</xliff:g> acara</item>
     </plurals>
+    <string name="rsvp_accepted">Merespons dengan \"ya\".</string>
+    <string name="rsvp_tentative">Merespons dengan \"mungkin\".</string>
+    <string name="rsvp_declined">Merespons dengan \"tidak\".</string>
     <string name="preferences_theme">Tema</string>
     <string name="preferences_light_theme">Terang</string>
     <string name="preferences_dark_theme">Gelap</string>
