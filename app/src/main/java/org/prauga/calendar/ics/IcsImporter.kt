@@ -33,12 +33,10 @@ class IcsImporter(private val resolver: ContentResolver) {
         return events.map { event ->
             val masterId =
                 event.uid?.let { uid -> masters.getOrPut(uid) { findMaster(calendarId, uid) } }
+            val instance = event.recurrenceId
             val existing =
-                when {
-                    masterId == null -> null
-                    event.isException -> findException(masterId, event.recurrenceId!!.millis)
-                    else -> masterId
-                }
+                if (masterId != null && instance != null) findException(masterId, instance.millis)
+                else masterId
             actionFor(event, method, existing != null)
         }
     }
@@ -53,12 +51,12 @@ class IcsImporter(private val resolver: ContentResolver) {
             try {
                 val uid = event.uid
                 val masterId = uid?.let { masterIds[it] ?: findMaster(target.id, it) }
-                if (event.isException && masterId != null) {
-                    val instance = event.recurrenceId!!
+                val instance = event.recurrenceId
+                if (instance != null && masterId != null) {
                     val existing = findException(masterId, instance.millis)
                     when (actionFor(event, method, existing != null)) {
                         ImportAction.DELETE -> {
-                            delete(existing!!)
+                            delete(checkNotNull(existing) { NOTHING_TO_CHANGE })
                             if (event.cancelled || method == "CANCEL")
                                 SeriesWriter.addExdate(
                                     resolver,
@@ -69,19 +67,23 @@ class IcsImporter(private val resolver: ContentResolver) {
                             deleted++
                         }
                         ImportAction.UPDATE -> {
-                            update(existing!!, event, target)
+                            update(checkNotNull(existing) { NOTHING_TO_CHANGE }, event, target)
                             updated++
                         }
                         ImportAction.ADD -> {
-                            if (event.cancelled)
+                            if (event.cancelled) {
                                 SeriesWriter.addExdate(
                                     resolver,
                                     masterId,
                                     instance.millis,
                                     instance.allDay,
                                 )
-                            else insertException(masterId, event, target)
-                            added++
+                                added++
+                            } else if (insertException(masterId, instance, event, target)) {
+                                added++
+                            } else {
+                                failed++
+                            }
                         }
                         ImportAction.SKIP -> {}
                     }
@@ -90,11 +92,11 @@ class IcsImporter(private val resolver: ContentResolver) {
                 val standalone = if (event.isException) event.copy(recurrenceId = null) else event
                 when (actionFor(standalone, method, masterId != null)) {
                     ImportAction.DELETE -> {
-                        delete(masterId!!)
+                        delete(checkNotNull(masterId) { NOTHING_TO_CHANGE })
                         deleted++
                     }
                     ImportAction.UPDATE -> {
-                        update(masterId!!, standalone, target)
+                        update(checkNotNull(masterId) { NOTHING_TO_CHANGE }, standalone, target)
                         uid?.let { masterIds[it] = masterId }
                         updated++
                     }
@@ -110,7 +112,7 @@ class IcsImporter(private val resolver: ContentResolver) {
                     ImportAction.SKIP -> {}
                 }
             } catch (e: RuntimeException) {
-                Log.w(TAG, "Failed to import ${event.uid}", e)
+                Log.w(TAG, "Failed to import an event", e)
                 failed++
             }
         }
@@ -157,8 +159,12 @@ class IcsImporter(private val resolver: ContentResolver) {
         return id
     }
 
-    private fun insertException(masterId: Long, event: IcsEvent, target: CalendarTarget) {
-        val instance = event.recurrenceId!!
+    private fun insertException(
+        masterId: Long,
+        instance: IcsDateTime,
+        event: IcsEvent,
+        target: CalendarTarget,
+    ): Boolean {
         val syncId =
             SeriesWriter.ensureSyncId(
                 resolver,
@@ -167,11 +173,7 @@ class IcsImporter(private val resolver: ContentResolver) {
                 target.accountType,
                 event.uid,
             )
-        if (syncId == null) {
-            SeriesWriter.addExdate(resolver, masterId, instance.millis, instance.allDay)
-            insert(event.copy(recurrenceId = null, uid = null), target)
-            return
-        }
+        if (syncId == null) return insertDetached(masterId, instance, event, target)
         val values =
             event.toEventValues(target.id).apply {
                 remove(Events.RRULE)
@@ -186,6 +188,18 @@ class IcsImporter(private val resolver: ContentResolver) {
             }
         val uri = resolver.insert(Events.CONTENT_URI, values)
         if (uri != null) writeChildren(ContentUris.parseId(uri), event, target)
+        return uri != null
+    }
+
+    private fun insertDetached(
+        masterId: Long,
+        instance: IcsDateTime,
+        event: IcsEvent,
+        target: CalendarTarget,
+    ): Boolean {
+        val id = insert(event.copy(recurrenceId = null, uid = null), target)
+        if (id != null) SeriesWriter.addExdate(resolver, masterId, instance.millis, instance.allDay)
+        return id != null
     }
 
     private fun update(id: Long, event: IcsEvent, target: CalendarTarget) {
@@ -270,5 +284,6 @@ class IcsImporter(private val resolver: ContentResolver) {
 
     companion object {
         private const val TAG = "IcsImporter"
+        private const val NOTHING_TO_CHANGE = "The event to change is missing"
     }
 }
