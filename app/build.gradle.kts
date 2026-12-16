@@ -12,7 +12,10 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.ec4j.editorconfig)
     alias(libs.plugins.pvot.android.compose)
+    alias(libs.plugins.dependency.guard)
 }
+
+dependencyGuard { configuration("releaseRuntimeClasspath") { tree = true } }
 
 editorconfig { excludes = listOf("metadata/**", "PvotLib/**", "**/*.xml", "**/*.webp") }
 

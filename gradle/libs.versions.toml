@@ -29,6 +29,7 @@ ktfmt = "0.64"
 spotless = "8.11.0"
 detekt = "2.0.0-alpha.6"
 composeRules = "0.6.8"
+dependencyGuard = "0.5.0"
 konsist = "0.18.1"
 
 [libraries]
@@ -70,6 +71,7 @@ kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "ko
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
 detekt = { id = "dev.detekt", version.ref = "detekt" }
+dependency-guard = { id = "com.dropbox.dependency-guard", version.ref = "dependencyGuard" }
 pvot-android-compose = { id = "pvot.android.compose" }
 pvot-jvm-library = { id = "pvot.jvm.library" }
 pvot-quality-spotless = { id = "pvot.quality.spotless" }

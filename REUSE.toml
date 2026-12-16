@@ -130,6 +130,7 @@ SPDX-License-Identifier = "Apache-2.0"
 
 [[annotations]]
 path = [
+    "app/dependencies/*.txt",
     "app/detekt-baseline.xml",
 ]
 precedence = "aggregate"
