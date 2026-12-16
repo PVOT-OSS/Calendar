@@ -29,6 +29,7 @@ ktfmt = "0.64"
 spotless = "8.11.0"
 detekt = "2.0.0-alpha.6"
 composeRules = "0.6.8"
+konsist = "0.18.1"
 
 [libraries]
 androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "compat" }
@@ -52,6 +53,7 @@ androidx-compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling
 androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
 androidx-lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
 pvot-design-system = { module = "com.prauga.pvot:design-system" }
+konsist = { module = "com.lemonappdev:konsist", version.ref = "konsist" }
 android-gradlePlugin = { module = "com.android.tools.build:gradle", version.ref = "agp" }
 compose-gradlePlugin = { module = "org.jetbrains.kotlin:compose-compiler-gradle-plugin", version.ref = "kotlin" }
 kotlin-gradlePlugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
@@ -69,4 +71,5 @@ kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
 detekt = { id = "dev.detekt", version.ref = "detekt" }
 pvot-android-compose = { id = "pvot.android.compose" }
+pvot-jvm-library = { id = "pvot.jvm.library" }
 pvot-quality-spotless = { id = "pvot.quality.spotless" }
