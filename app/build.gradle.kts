@@ -111,8 +111,8 @@ android {
 
     lint {
         lintConfig = file("lint.xml")
-        // TODO: Resolve lint errors due to 363aa9c237a33e9e1a40bdfd9039dcaaa855a5a0
-        abortOnError = false
+        baseline = file("lint-baseline.xml")
+        abortOnError = true
     }
 
     compileOptions {

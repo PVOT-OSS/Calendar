@@ -132,6 +132,7 @@ SPDX-License-Identifier = "Apache-2.0"
 path = [
     "app/dependencies/*.txt",
     "app/detekt-baseline.xml",
+    "app/lint-baseline.xml",
 ]
 precedence = "aggregate"
 SPDX-FileCopyrightText = ["2026 Saalim Quadri <danascape@gmail.com>"]
