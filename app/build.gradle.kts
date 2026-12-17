@@ -31,6 +31,8 @@ val versionPatch = rootProject.extra["versionPatch"] as Int
 val computedVersionCode = rootProject.extra["computedVersionCode"] as Int
 val computedVersionName = rootProject.extra["computedVersionName"] as String
 
+base { archivesName = "PvotCalendar-v$computedVersionName" }
+
 kotlin { jvmToolchain(21) }
 
 android {
