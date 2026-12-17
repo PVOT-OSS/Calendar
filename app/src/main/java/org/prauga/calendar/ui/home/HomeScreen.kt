@@ -59,6 +59,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 import org.prauga.calendar.R
 import org.prauga.calendar.ui.Actions
+import org.prauga.calendar.ui.ExternalApps
 import org.prauga.calendar.ui.Formats
 import org.prauga.calendar.ui.components.Panel
 
@@ -196,7 +197,7 @@ private fun LazyListScope.upcoming(state: HomeState, formats: Formats, context: 
                         {
                             PvotButton(
                                 text = stringResource(R.string.ui_join),
-                                onClick = { Actions.join(context, url) },
+                                onClick = { ExternalApps.join(context, url) },
                                 style = PvotButtonStyle.Tonal,
                                 icon = painterResource(R.drawable.ic_ui_video),
                             )

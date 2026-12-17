@@ -6,12 +6,10 @@
 package org.prauga.calendar.ui
 
 import android.accounts.AccountManager
-import android.content.ActivityNotFoundException
 import android.content.ContentResolver
 import android.content.ContentUris
 import android.content.Context
 import android.content.Intent
-import android.net.Uri
 import android.provider.CalendarContract
 import android.provider.CalendarContract.Calendars
 import android.provider.CalendarContract.Events
@@ -32,7 +30,7 @@ object Actions {
 
     fun open(context: Context, agenda: Agenda) {
         if (agenda.isTask) {
-            TasksRepository.open(context, agenda.eventId)
+            if (!TasksRepository.open(context, agenda.eventId)) ExternalApps.noApp(context)
             return
         }
         val intent =
@@ -67,12 +65,6 @@ object Actions {
                 .putExtra(CalendarContract.EXTRA_EVENT_BEGIN_TIME, begin)
                 .putExtra(CalendarContract.EXTRA_EVENT_END_TIME, begin + 3_600_000L)
         )
-    }
-
-    fun join(context: Context, url: String) {
-        try {
-            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
-        } catch (_: ActivityNotFoundException) {}
     }
 
     fun sync(context: Context) = CalendarController.getInstance(context).refreshCalendars()

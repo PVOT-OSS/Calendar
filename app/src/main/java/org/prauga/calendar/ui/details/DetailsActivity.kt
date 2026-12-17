@@ -5,9 +5,7 @@
 
 package org.prauga.calendar.ui.details
 
-import android.content.ActivityNotFoundException
 import android.content.Intent
-import android.net.Uri
 import android.os.Bundle
 import android.provider.CalendarContract
 import android.provider.CalendarContract.Attendees
@@ -19,7 +17,7 @@ import com.prauga.pvot.designsystem.platform.PvotBaseActivity
 import com.prauga.pvot.designsystem.theme.PvotAppTheme
 import org.prauga.calendar.DeleteEventHelper
 import org.prauga.calendar.R
-import org.prauga.calendar.ui.Actions
+import org.prauga.calendar.ui.ExternalApps
 import org.prauga.calendar.ui.edit.EditorActivity
 
 class DetailsActivity : PvotBaseActivity() {
@@ -68,8 +66,8 @@ class DetailsActivity : PvotBaseActivity() {
                         val s = viewModel.state.value
                         DeleteEventHelper(this, this, true).delete(s.begin, s.end, eventId, -1)
                     },
-                    onJoin = { Actions.join(this, it) },
-                    onMap = ::openMap,
+                    onJoin = { ExternalApps.join(this, it) },
+                    onMap = { ExternalApps.map(this, it) },
                     onRespond = { status, onlyThis -> viewModel.respond(status, onlyThis) },
                 )
             }
@@ -89,13 +87,5 @@ class DetailsActivity : PvotBaseActivity() {
                 .putExtra(CalendarContract.EXTRA_EVENT_BEGIN_TIME, state.begin)
                 .putExtra(CalendarContract.EXTRA_EVENT_END_TIME, state.end)
         )
-    }
-
-    private fun openMap(location: String) {
-        try {
-            startActivity(
-                Intent(Intent.ACTION_VIEW, Uri.parse("geo:0,0?q=" + Uri.encode(location)))
-            )
-        } catch (_: ActivityNotFoundException) {}
     }
 }
