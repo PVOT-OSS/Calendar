@@ -348,7 +348,9 @@ class CalendarPreferences : PreferenceFragmentCompat() {
                 .setMessage(R.string.preferences_calendar_delete_message)
                 .setPositiveButton(R.string.preferences_calendar_delete_delete) { _, _ ->
                     calendarRepository.deleteLocalCalendar(account.name, calendarId)
-                    activity?.supportFragmentManager?.popBackStackImmediate()
+                    activity?.let {
+                        if (!it.supportFragmentManager.popBackStackImmediate()) it.finish()
+                    }
                 }
                 .setNegativeButton(R.string.preferences_calendar_delete_cancel) { dialogInterface, _
                     ->

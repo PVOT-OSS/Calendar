@@ -171,6 +171,7 @@
     <string name="ui_saved">Event saved</string>
     <string name="ui_save_failed">Couldn\'t save the event</string>
     <string name="ui_reply_failed">Couldn\'t save your reply</string>
+    <string name="ui_add_calendar_failed">Couldn\'t add the calendar</string>
     <string name="ui_no_app">No app can open this</string>
     <string name="ui_edit">Edit</string>
     <string name="ui_duplicate">Duplicate</string>

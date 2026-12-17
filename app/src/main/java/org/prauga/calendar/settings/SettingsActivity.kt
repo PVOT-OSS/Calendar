@@ -1,91 +1,68 @@
 /*
- * Copyright (C) 2020 Dominik Schürmann <dominik@schuermann.eu>
+ * SPDX-FileCopyrightText: 2026 Saalim Quadri <danascape@gmail.com>
  * SPDX-License-Identifier: GPL-3.0-or-later
- *
- * This program is free software: you can redistribute it and/or modify
- * it under the terms of the GNU General Public License as published by
- * the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
- *
- * This program is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- * GNU General Public License for more details.
- *
- * You should have received a copy of the GNU General Public License
- * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
 package org.prauga.calendar.settings
 
+import android.content.Intent
 import android.os.Bundle
-import androidx.appcompat.app.AppCompatActivity
-import androidx.preference.Preference
-import androidx.preference.PreferenceFragmentCompat
+import android.widget.Toast
+import androidx.activity.viewModels
+import androidx.compose.runtime.getValue
+import androidx.core.os.bundleOf
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.flowWithLifecycle
+import androidx.lifecycle.lifecycleScope
+import com.prauga.pvot.designsystem.platform.PvotBaseActivity
+import com.prauga.pvot.designsystem.theme.PvotAppTheme
+import kotlinx.coroutines.launch
 import org.prauga.calendar.R
-import org.prauga.calendar.databinding.SimpleFrameLayoutMaterialBinding
-import org.prauga.calendar.theme.applyTheme
+import org.prauga.calendar.ui.ExternalApps
+import org.prauga.calendar.ui.settings.SettingsScreen
+import org.prauga.calendar.ui.settings.SettingsViewModel
 
-const val EXTRA_SHOW_FRAGMENT = "settingsShowFragment"
+class SettingsActivity : PvotBaseActivity() {
 
-/**
- * Based on the official Kotlin example for AndroidX preferences:
- * https://github.com/android/user-interface-samples/blob/master/PreferencesKotlin/app/src/main/java/com/example/androidx/preference/sample/MainActivity.kt
- * - Added EXTRA_SHOW_FRAGMENT
- * - Don't assume title from setting, instead set it in each fragment individually
- */
-class SettingsActivity :
-    AppCompatActivity(), PreferenceFragmentCompat.OnPreferenceStartFragmentCallback {
+    private val viewModel: SettingsViewModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        applyTheme()
-
-        val fragment =
-            if (intent.hasExtra(EXTRA_SHOW_FRAGMENT)) {
-                supportFragmentManager.fragmentFactory.instantiate(
-                    classLoader,
-                    intent.getStringExtra(EXTRA_SHOW_FRAGMENT)!!,
+        lifecycleScope.launch {
+            viewModel.addFailed.flowWithLifecycle(lifecycle).collect {
+                Toast.makeText(
+                        this@SettingsActivity,
+                        R.string.ui_add_calendar_failed,
+                        Toast.LENGTH_SHORT,
+                    )
+                    .show()
+            }
+        }
+        setPvotContent {
+            PvotAppTheme {
+                val state by viewModel.state.collectAsStateWithLifecycle()
+                SettingsScreen(
+                    state = state,
+                    onBack = ::finish,
+                    onGeneral = { open(GeneralPreferences::class.java.name) },
+                    onCalendar = {
+                        open(
+                            CalendarPreferences::class.java.name,
+                            bundleOf(CalendarPreferences.ARG_CALENDAR_ID to it),
+                        )
+                    },
+                    onAddOffline = viewModel::addOfflineCalendar,
+                    onAddCalDav = { ExternalApps.addCalDavAccount(this) },
+                    onAddEteSync = { ExternalApps.openOrInstall(this, ExternalApps.ETESYNC) },
                 )
-            } else {
-                MainListPreferences()
             }
-
-        val binding: SimpleFrameLayoutMaterialBinding =
-            SimpleFrameLayoutMaterialBinding.inflate(layoutInflater)
-        setContentView(binding.root)
-        setSupportActionBar(binding.include.toolbar)
-
-        if (savedInstanceState == null) {
-            supportFragmentManager.beginTransaction().replace(R.id.body_frame, fragment).commit()
         }
-        supportActionBar?.setDisplayHomeAsUpEnabled(true)
     }
 
-    override fun onSupportNavigateUp(): Boolean {
-        if (supportFragmentManager.popBackStackImmediate()) {
-            return true
-        }
-        return super.onSupportNavigateUp()
-    }
-
-    override fun onPreferenceStartFragment(
-        caller: PreferenceFragmentCompat,
-        pref: Preference,
-    ): Boolean {
-        // Instantiate the new Fragment
-        val args = pref.extras
-        val fragment =
-            supportFragmentManager.fragmentFactory.instantiate(classLoader, pref.fragment!!).apply {
-                arguments = args
-                setTargetFragment(caller, 0)
-            }
-        // Replace the existing Fragment with the new Fragment
-        supportFragmentManager
-            .beginTransaction()
-            .replace(R.id.body_frame, fragment)
-            .addToBackStack(null)
-            .commit()
-        return true
-    }
+    private fun open(fragment: String, arguments: Bundle? = null) =
+        startActivity(
+            Intent(this, SettingsFragmentActivity::class.java)
+                .putExtra(EXTRA_SHOW_FRAGMENT, fragment)
+                .putExtra(EXTRA_FRAGMENT_ARGUMENTS, arguments)
+        )
 }

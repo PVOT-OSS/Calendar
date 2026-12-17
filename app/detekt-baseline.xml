@@ -19,7 +19,6 @@
     <ID>CyclomaticComplexMethod:TasksRepository.kt:TasksRepository$@JvmStatic fun mergeIntoAgenda: Cursor</ID>
     <ID>CyclomaticComplexMethod:Timeline.kt:@Composable fun Timeline</ID>
     <ID>DestructuringDeclarationWithTooManyEntries:IcsTime.kt:IcsTime$val (sign, weeks, days, hours, minutes, seconds) = match.destructured</ID>
-    <ID>EmptyFunctionBlock:AddOfflineCalendarDialogFragment.kt:AddOfflineCalendarDialogFragment.&lt;no name provided&gt;${}</ID>
     <ID>EmptyFunctionBlock:ImportActivity.kt:ImportActivity.&lt;no name provided&gt;${}</ID>
     <ID>ForEachOnRange:MonthGrid.kt:a.startDay..a.endDay</ID>
     <ID>ForbiddenComment:AccountDataSource.kt:AccountDataSource$ TODO Document </ID>
@@ -50,7 +49,6 @@
     <ID>LongMethod:IcsEvent.kt:IcsEvent.Companion$fun from: IcsEvent?</ID>
     <ID>LongMethod:IcsEventTest.kt:IcsEventTest$@Test fun mapsAllFieldsOfATimedEvent</ID>
     <ID>LongMethod:IcsImporter.kt:IcsImporter$fun import: ImportResult</ID>
-    <ID>LongMethod:MainListPreferences.kt:MainListPreferences$private fun updateCalendarPreferences</ID>
     <ID>LongMethod:MonthGrid.kt:@Composable fun MonthGrid</ID>
     <ID>LongMethod:SearchActivity.kt:@Composable private fun SearchScreen</ID>
     <ID>LongMethod:TasksRepository.kt:TasksRepository$@JvmStatic fun mergeIntoAgenda: Cursor</ID>
@@ -128,8 +126,6 @@
     <ID>MagicNumber:IcsEvent.kt:IcsEvent.Companion$8</ID>
     <ID>MagicNumber:IcsTime.kt:IcsTime$1000</ID>
     <ID>MagicNumber:ImportActivity.kt:ImportActivity.EventAdapter$0.6f</ID>
-    <ID>MagicNumber:MainListPreferences.kt:MainListPreferences$10</ID>
-    <ID>MagicNumber:MainListPreferences.kt:MainListPreferences$11</ID>
     <ID>MagicNumber:MonthGrid.kt:50</ID>
     <ID>MagicNumber:MonthGrid.kt:6</ID>
     <ID>MagicNumber:MonthGrid.kt:7</ID>
