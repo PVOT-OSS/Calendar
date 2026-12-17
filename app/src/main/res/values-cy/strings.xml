@@ -241,7 +241,5 @@
     <string name="calendars">Calendrau</string>
     <string name="cancel">Na</string>
     <string name="hint_time_zone_search">Teipiwch enw gwlad</string>
-    <string name="searchview_description_clear">Clirio\'r ymholiad</string>
-    <string name="no_results_found">Heb ganfod canlyniad</string>
     <string name="palestine_display_name">Palesteina</string>
 </resources>

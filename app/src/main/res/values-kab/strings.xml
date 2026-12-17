@@ -50,7 +50,6 @@
     <string name="preferences_list_add_offline">Rnu yiwen n uwitay bu war tuqqna</string>
     <string name="preferences_list_add_offline_title">Rnu yiwen n uwitay bu war tuqqna</string>
     <string name="hint_time_zone_search">Aru isem n tmurt</string>
-    <string name="no_results_found">Ulac igmaḍ yettwafen</string>
     <string name="today_at_time_fmt">Ass-a ɣef <xliff:g id="time_interval">%s</xliff:g></string>
     <string name="tomorrow_at_time_fmt">Azekka ɣef <xliff:g id="time_interval">%s</xliff:g></string>
     <string name="date_time_fmt"><xliff:g id="date">%1$s</xliff:g>, <xliff:g id="time_interval">%2$s</xliff:g></string>

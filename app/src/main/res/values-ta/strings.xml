@@ -183,8 +183,6 @@
     <string name="offline_account_name">இணைப்பில்லாத காலண்டர்</string>
     <string name="cancel">ரத்துசெய்</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"நாட்டின் பெயரை உள்ளிடவும்"</string>
-    <string name="searchview_description_clear" msgid="1603860069305867810">"வினவலை அழி"</string>
-    <string name="no_results_found" msgid="5475293015394772651">"முடிவுகள் ஏதுமில்லை"</string>
     <string name="palestine_display_name" msgid="3485026339977302148">"பாலஸ்தீனம்"</string>
     <string name="week_start_locale_default">மொழி இயல்புநிலை</string>
     <string name="cal_export_success">நிகழ்வு வெற்றிகரமாக ஏற்றுமதி செய்யப்பட்டது</string>

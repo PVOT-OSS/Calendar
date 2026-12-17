@@ -205,8 +205,6 @@
     <string name="calendars">Calendários</string>
     <string name="cancel">Cancelar</string>
     <string name="hint_time_zone_search">Insira o nome do país</string>
-    <string name="searchview_description_clear">Limpar a consulta</string>
-    <string name="no_results_found">Nenhum resultado encontrado</string>
     <string name="palestine_display_name">Palestina</string>
     <string name="cal_export_success">Evento exportado com êxito</string>
     <string name="cal_export_error">Falha ao exportar o evento</string>

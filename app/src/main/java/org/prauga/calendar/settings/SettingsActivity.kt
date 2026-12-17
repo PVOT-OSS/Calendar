@@ -44,7 +44,9 @@ class SettingsActivity : PvotBaseActivity() {
                 SettingsScreen(
                     state = state,
                     onBack = ::finish,
-                    onGeneral = { open(GeneralPreferences::class.java.name) },
+                    onGeneral = {
+                        startActivity(Intent(this, GeneralSettingsActivity::class.java))
+                    },
                     onCalendar = {
                         startActivity(
                             Intent(this, CalendarSettingsActivity::class.java)

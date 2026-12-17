@@ -99,14 +99,6 @@ SPDX-License-Identifier = "GPL-3.0-or-later"
 
 [[annotations]]
 path = [
-    "app/src/main/res/drawable-xhdpi/ic_clear_search_holo_light.png",
-]
-precedence = "aggregate"
-SPDX-FileCopyrightText = ["2025 Jochen Sprickerhof"]
-SPDX-License-Identifier = "GPL-3.0-or-later"
-
-[[annotations]]
-path = [
     "app/src/main/res/drawable-hdpi/widget_chip_not_responded_bg.9.png",
     "app/src/main/res/drawable-hdpi/widget_chip_responded_bg.9.png",
     "app/src/main/res/drawable-mdpi/widget_chip_not_responded_bg.9.png",

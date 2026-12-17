@@ -47,7 +47,7 @@ class SettingsFragmentActivity :
                 .instantiate(
                     classLoader,
                     intent.getStringExtra(EXTRA_SHOW_FRAGMENT)
-                        ?: GeneralPreferences::class.java.name,
+                        ?: WorkingHoursPreferences::class.java.name,
                 )
                 .apply { arguments = intent.getBundleExtra(EXTRA_FRAGMENT_ARGUMENTS) }
 
