@@ -43,8 +43,8 @@ class GeneralSettingsActivity : PvotBaseActivity() {
                 onHomeTimeZone = viewModel::setHomeTimeZone,
                 onLoadTimeZones = viewModel::loadTimeZones,
                 onAskSnoozeDelay = viewModel::setAskSnoozeDelay,
-                onWorkingHours = { open(WorkingHoursPreferences::class.java.name) },
-                onExtraCalendars = { open(ExtraCalendarsPreferences::class.java.name) },
+                onWorkingHours = { open(SettingsPageActivity.Page.WorkingHours) },
+                onExtraCalendars = { open(SettingsPageActivity.Page.ExtraCalendars) },
                 onClearSearchHistory = ::clearSearchHistory,
                 onNotifications = {
                     startActivity(
@@ -52,7 +52,7 @@ class GeneralSettingsActivity : PvotBaseActivity() {
                             .putExtra(Settings.EXTRA_APP_PACKAGE, packageName)
                     )
                 },
-                onQuickResponses = { open(QuickResponsePreferences::class.java.name) },
+                onQuickResponses = { open(SettingsPageActivity.Page.QuickResponses) },
             )
         setPvotContent {
             PvotAppTheme {
@@ -67,10 +67,10 @@ class GeneralSettingsActivity : PvotBaseActivity() {
         viewModel.reload()
     }
 
-    private fun open(fragment: String) =
+    private fun open(page: SettingsPageActivity.Page) =
         startActivity(
-            Intent(this, SettingsFragmentActivity::class.java)
-                .putExtra(EXTRA_SHOW_FRAGMENT, fragment)
+            Intent(this, SettingsPageActivity::class.java)
+                .putExtra(SettingsPageActivity.EXTRA_PAGE, page.ordinal)
         )
 
     private fun clearSearchHistory() {

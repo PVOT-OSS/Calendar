@@ -196,10 +196,9 @@
             android:parentActivityName="org.prauga.calendar.settings.SettingsActivity" />
 
         <activity
-            android:name="org.prauga.calendar.settings.SettingsFragmentActivity"
+            android:name="org.prauga.calendar.settings.SettingsPageActivity"
             android:exported="false"
-            android:label="@string/preferences_title"
-            android:parentActivityName="org.prauga.calendar.settings.SettingsActivity" />
+            android:parentActivityName="org.prauga.calendar.settings.GeneralSettingsActivity" />
 
         <!-- Declarations for search -->
         <!-- Make all activities a searchable context -->

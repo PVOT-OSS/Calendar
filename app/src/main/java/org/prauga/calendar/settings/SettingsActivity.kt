@@ -60,11 +60,4 @@ class SettingsActivity : PvotBaseActivity() {
             }
         }
     }
-
-    private fun open(fragment: String, arguments: Bundle? = null) =
-        startActivity(
-            Intent(this, SettingsFragmentActivity::class.java)
-                .putExtra(EXTRA_SHOW_FRAGMENT, fragment)
-                .putExtra(EXTRA_FRAGMENT_ARGUMENTS, arguments)
-        )
 }
