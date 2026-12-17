@@ -1,0 +1,7 @@
+# What's changed
+- New look for settings, with a time zone search and per-calendar pages
+- Answer invitations from Google Calendar links again
+- Say so when a reply is not saved or no app can open a place, meeting or task
+- Find installed sync apps from settings
+- Fix texts that showed markup instead of dates and counts
+- Back up only the settings, and keep event details out of the log
