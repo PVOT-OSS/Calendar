@@ -13,8 +13,11 @@ import android.widget.Toast
 import androidx.activity.viewModels
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.flowWithLifecycle
+import androidx.lifecycle.lifecycleScope
 import com.prauga.pvot.designsystem.platform.PvotBaseActivity
 import com.prauga.pvot.designsystem.theme.PvotAppTheme
+import kotlinx.coroutines.launch
 import org.prauga.calendar.DeleteEventHelper
 import org.prauga.calendar.R
 import org.prauga.calendar.ui.ExternalApps
@@ -45,6 +48,16 @@ class DetailsActivity : PvotBaseActivity() {
             return
         }
         viewModel.start(eventId, begin, end)
+        lifecycleScope.launch {
+            viewModel.replyFailed.flowWithLifecycle(lifecycle).collect {
+                Toast.makeText(
+                        this@DetailsActivity,
+                        R.string.ui_reply_failed,
+                        Toast.LENGTH_SHORT,
+                    )
+                    .show()
+            }
+        }
         setPvotContent {
             PvotAppTheme {
                 val state by viewModel.state.collectAsStateWithLifecycle()

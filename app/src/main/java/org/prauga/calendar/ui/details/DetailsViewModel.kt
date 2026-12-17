@@ -10,9 +10,12 @@ import android.provider.CalendarContract.Attendees
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.prauga.calendar.common.tryOrLog
@@ -32,6 +35,8 @@ class DetailsViewModel(application: Application) : AndroidViewModel(application)
     private val resolver = application.contentResolver
     private val _state = MutableStateFlow(DetailsState())
     val state: StateFlow<DetailsState> = _state.asStateFlow()
+    private val _replyFailed = Channel<Unit>(Channel.BUFFERED)
+    val replyFailed: Flow<Unit> = _replyFailed.receiveAsFlow()
     private var eventId = -1L
 
     fun start(eventId: Long, begin: Long, end: Long) {
@@ -74,15 +79,23 @@ class DetailsViewModel(application: Application) : AndroidViewModel(application)
         val s = _state.value
         val details = s.details ?: return
         viewModelScope.launch {
-            withContext(Dispatchers.IO) {
-                tryOrLog(TAG, "answer the invitation", false) {
-                    if (onlyThis && details.rrule != null) {
-                        EventDetailsLoader.respondOnce(resolver, details, s.begin, s.end, status)
-                    } else {
-                        EventDetailsLoader.respond(resolver, details, status)
+            val saved =
+                withContext(Dispatchers.IO) {
+                    tryOrLog(TAG, "answer the invitation", false) {
+                        if (onlyThis && details.rrule != null) {
+                            EventDetailsLoader.respondOnce(
+                                resolver,
+                                details,
+                                s.begin,
+                                s.end,
+                                status,
+                            )
+                        } else {
+                            EventDetailsLoader.respond(resolver, details, status)
+                        }
                     }
                 }
-            }
+            if (!saved) _replyFailed.send(Unit)
             load()
         }
     }
