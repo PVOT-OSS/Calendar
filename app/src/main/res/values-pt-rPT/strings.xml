@@ -47,7 +47,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Descrição"</string>
     <string name="alert_title" msgid="7869592820853066853">"Notificações do calendário"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">Todo o dia</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">Cor do calendário</string>
     <string name="view_event_response_label" msgid="8382281658458798329">Vai estar presente\?</string>
     <string name="response_yes" msgid="2027484304899988350">"Sim"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Talvez"</string>
@@ -180,11 +179,9 @@
     <string name="preferences_list_add_offline_name">Nome</string>
     <string name="preferences_list_add_offline_message">Os calendários locais não são sincronizados e apenas estão disponíveis no seu dispositivo.</string>
     <string name="source_code">Código-fonte</string>
-    <string name="preferences_calendar_color_warning_button">Percebi</string>
     <string name="preferences_list_add_offline_button">Adicionar calendário</string>
     <string name="preferences_list_calendar_summary_sync_off">Não sincronizado</string>
     <string name="authors">Autores</string>
-    <string name="preferences_calendar_color_warning_title">Aviso</string>
     <string name="preferences_calendar_no_display_name">Calendário sem nome</string>
     <string name="preferences_calendar_color_warning_message">A alteração da cor poderá ser revertida durante as sincronizações.
 \n
@@ -211,9 +208,6 @@
     <string name="no_snooze_label">Nenhum</string>
     <string name="preferences_manage_notifications">Gerir notificações</string>
     <string name="calendars">Calendários</string>
-    <string name="color_picker_default_title" msgid="1248663997452044787">"Selecionar uma Cor"</string>
-    <string name="color_swatch_description" msgid="2883438431173736180">"Cor <xliff:g id="COLOR_INDEX">%1$d</xliff:g>"</string>
-    <string name="color_swatch_description_selected" msgid="5020921249944943124">"Cor <xliff:g id="COLOR_INDEX">%1$d</xliff:g> selecionada"</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"Introduza o nome do país"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"Limpar consulta"</string>
     <string name="no_results_found" msgid="5475293015394772651">"Não foram encontrados resultados"</string>

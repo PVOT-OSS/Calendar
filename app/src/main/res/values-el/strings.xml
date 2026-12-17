@@ -43,7 +43,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Περιγραφή"</string>
     <string name="alert_title" msgid="7869592820853066853">"Ειδοποιήσεις ημερολογίου"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Ολοήμερο"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"Χρώμα ημερολογίου"</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"Θα παραβρεθείτε;"</string>
     <string name="response_yes" msgid="2027484304899988350">"Ναι"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Ίσως"</string>
@@ -154,11 +153,9 @@
     <string name="preferences_calendar_delete_cancel">Ακύρωση</string>
     <string name="preferences_calendar_delete_delete">Διαγραφή ημερολογίου</string>
     <string name="preferences_calendar_delete_message">Θέλετε σίγουρα να διαγράψετε αυτό το ημερολόγιο;</string>
-    <string name="preferences_calendar_color_warning_button">Κατάλαβα</string>
     <string name="preferences_calendar_color_warning_message">Η αλλαγή του χρώματος μπορεί να ακυρωθεί όταν το ημερολόγιο συγχρονιστεί ξανά.
 \n
 \nΓια να μη συμβεί αυτό, απενεργοποιήστε την επιλογή \'Manage calendar colors\' του DAVx⁵.</string>
-    <string name="preferences_calendar_color_warning_title">Προειδοποίηση</string>
     <string name="preferences_calendar_visible">Προβολή συμβάντων</string>
     <string name="preferences_calendar_color">Χρώμα</string>
     <string name="preferences_calendar_info_category">Πληροφορίες ημερολογίου</string>

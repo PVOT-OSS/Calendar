@@ -43,7 +43,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Description"</string>
     <string name="alert_title" msgid="7869592820853066853">"Calendar notifications"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"All day"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">Calendar colour</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"Attending?"</string>
     <string name="response_yes" msgid="2027484304899988350">"Yes"</string>
     <string name="response_maybe" msgid="7791500973627841695">Maybe</string>
@@ -143,11 +142,9 @@
     <string name="preferences_calendar_delete_cancel">Cancel</string>
     <string name="preferences_calendar_delete_delete">Delete calendar</string>
     <string name="preferences_calendar_delete_message">Do you really want to delete this calendar\?</string>
-    <string name="preferences_calendar_color_warning_button">I understand</string>
     <string name="preferences_calendar_color_warning_message">Changing the colour may be reverted when the calendar is synchronized again.
 \n
 \nIn DAVx⁵ \'Manage calendar colours\' can be disabled to prevent this.</string>
-    <string name="preferences_calendar_color_warning_title">Warning</string>
     <string name="preferences_calendar_visible">Display events</string>
     <string name="preferences_calendar_color">Colour</string>
     <string name="preferences_calendar_info_category">Calendar information</string>

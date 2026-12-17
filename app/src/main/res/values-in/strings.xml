@@ -39,7 +39,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Deskripsi"</string>
     <string name="alert_title" msgid="7869592820853066853">Notifikasi kalender</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Seharian"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"Warna Kalender"</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"Datang?"</string>
     <string name="response_yes" msgid="2027484304899988350">"Ya"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Mungkin"</string>
@@ -158,11 +157,9 @@
     <string name="preferences_list_add_offline_button">Tambah kalender</string>
     <string name="preferences_list_add_offline_name">Nama</string>
     <string name="preferences_list_add_offline_cancel">Batal</string>
-    <string name="preferences_calendar_color_warning_title">Peringatan</string>
     <string name="preferences_calendar_color_warning_message">Perubahan warna mungkin akan disetel ulang saat kalender disinkronkan lagi.
 \n
 \nDi DAVx⁵ \'Kelola warna kalender\' bisa dinonaktifkan untuk mencegah hal ini.</string>
-    <string name="preferences_calendar_color_warning_button">Saya mengerti</string>
     <string name="preferences_calendar_delete_message">Apakah Anda benar-benar ingin menghapus kalender ini\?</string>
     <string name="preferences_calendar_delete_delete">Hapus kalender</string>
     <string name="preferences_calendar_delete_cancel">Batal</string>

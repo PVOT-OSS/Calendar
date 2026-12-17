@@ -39,9 +39,7 @@
     <string name="palestine_display_name">Falasṭin</string>
     <string name="no_title_label">(war azwel)</string>
     <string name="edit_event_all_day_label">Ass kamel</string>
-    <string name="calendar_color_picker_dialog_title">Ini n uwitay</string>
     <string name="preferences_calendar_account">Amiḍan %1$s</string>
-    <string name="preferences_calendar_color_warning_button">Gziɣ</string>
     <string name="preferences_calendar_delete_delete">Kkes awitay</string>
     <string name="preferences_list_general">Iɣewwaren imuta</string>
     <string name="preferences_list_add_offline_button">Rnu awitay</string>

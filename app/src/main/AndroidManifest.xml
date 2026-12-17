@@ -186,6 +186,11 @@
             android:parentActivityName="org.prauga.calendar.ui.MainActivity" />
 
         <activity
+            android:name="org.prauga.calendar.settings.CalendarSettingsActivity"
+            android:exported="false"
+            android:parentActivityName="org.prauga.calendar.settings.SettingsActivity" />
+
+        <activity
             android:name="org.prauga.calendar.settings.SettingsFragmentActivity"
             android:exported="false"
             android:label="@string/preferences_title"

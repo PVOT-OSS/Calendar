@@ -30,7 +30,6 @@
     <string name="rsvp_declined">Ez erantzunda.</string>
     <string name="alert_title">Egutegi jakinarazpenak</string>
     <string name="edit_event_all_day_label">Egun osoa</string>
-    <string name="calendar_color_picker_dialog_title">Egutegiaren Kolorea</string>
     <string name="view_event_response_label">Joango zara\?</string>
     <string name="response_yes">Bai</string>
     <string name="response_maybe">Agian</string>
@@ -164,11 +163,9 @@
     <string name="preferences_list_add_offline_button">Gehitu egutegia</string>
     <string name="preferences_list_add_offline_name">Izena</string>
     <string name="preferences_list_add_offline_cancel">Utzi</string>
-    <string name="preferences_calendar_color_warning_title">Abisua</string>
     <string name="preferences_calendar_color_warning_message">Kolorea aldaketa egutegia berriro sinkronizatzean desegin daiteke.
 \n
 \nDAVx⁵-en \'Kudeatu egutegiaren koloreak\' desgaitu daiteke hau ekiditeko.</string>
-    <string name="preferences_calendar_color_warning_button">Ulertzen dut</string>
     <string name="preferences_calendar_delete_message">Ziur egutegi hau ezabatu nahi duzula\?</string>
     <string name="preferences_calendar_delete_delete">Ezabatu egutegia</string>
     <string name="preferences_calendar_delete_cancel">Utzi</string>

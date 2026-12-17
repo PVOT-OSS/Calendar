@@ -17,7 +17,6 @@
     <string name="hint_description">پێناسە</string>
     <string name="alert_title">ئاگانامەکانی ساڵنامە</string>
     <string name="edit_event_all_day_label">هەموو ڕۆژێک</string>
-    <string name="calendar_color_picker_dialog_title">ڕەنگی ساڵنامە</string>
     <string name="response_yes">بەڵێ</string>
     <string name="response_maybe">لەوانەیە</string>
     <string name="response_no">نەخێر</string>
@@ -98,8 +97,6 @@
     <string name="preferences_calendar_info_category">زانیارییەکانی ساڵنامە</string>
     <string name="preferences_calendar_visible">پیشاندانی بۆنەکان</string>
     <string name="preferences_manage_notifications">بەڕێوەبردنی ئاگانامەکان</string>
-    <string name="preferences_calendar_color_warning_title">ئاگاداری</string>
-    <string name="preferences_calendar_color_warning_button">دەزانم</string>
     <string name="preferences_calendar_delete_message">دڵنیای دەتەوێت ئەم ساڵنامەیە بسڕیتەوە؟</string>
     <string name="preferences_calendar_delete_delete">سڕینەوەی ساڵنامە</string>
     <string name="preferences_calendar_delete_cancel">پاشگەزبوونەوە</string>

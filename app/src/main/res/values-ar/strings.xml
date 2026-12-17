@@ -59,7 +59,6 @@
     <string name="hint_description" msgid="1910143586169033232">"الوصف"</string>
     <string name="alert_title" msgid="7869592820853066853">"إعلامات التقاويم"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">اليوم بأكمله</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"لون التقويم"</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"هل ستحضر؟"</string>
     <string name="response_yes" msgid="2027484304899988350">"نعم"</string>
     <string name="response_maybe" msgid="7791500973627841695">"ربما"</string>
@@ -203,8 +202,6 @@
     <string name="preferences_calendar_delete_cancel">إلغاء</string>
     <string name="preferences_calendar_delete_delete">حذف التقويم</string>
     <string name="preferences_calendar_delete_message">هل تريد حقًا حذف هذا التقويم؟</string>
-    <string name="preferences_calendar_color_warning_button">عُلِم</string>
-    <string name="preferences_calendar_color_warning_title">تحذير</string>
     <string name="preferences_calendar_visible">عرض الأحداث</string>
     <string name="preferences_calendar_color">اللون</string>
     <string name="preferences_calendar_info_category">معلومات التقويم</string>

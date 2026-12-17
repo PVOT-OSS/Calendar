@@ -51,7 +51,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Opis"</string>
     <string name="alert_title" msgid="7869592820853066853">"Obvestila koledarja"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Ves dan"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"Barva koledarja"</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"Prisoten?"</string>
     <string name="response_yes" msgid="2027484304899988350">"Da"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Morda"</string>
@@ -190,8 +189,6 @@
     <string name="preferences_calendar_display_name">Spremeni ime</string>
     <string name="preferences_calendar_info_category">Informacije o koledarju</string>
     <string name="preferences_calendar_color">Barva</string>
-    <string name="preferences_calendar_color_warning_title">Opozorilo</string>
-    <string name="preferences_calendar_color_warning_button">Razumem</string>
     <string name="preferences_calendar_delete_delete">Izbriši koledar</string>
     <string name="preferences_calendar_delete_cancel">Prekliči</string>
     <string name="preferences_list_calendar_summary_sync_off">Ni sinhronizirano</string>

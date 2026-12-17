@@ -39,7 +39,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Mô tả"</string>
     <string name="alert_title" msgid="7869592820853066853">"Thông báo lịch"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Cả ngày"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"Màu lịch"</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"Tham dự?"</string>
     <string name="response_yes" msgid="2027484304899988350">"Có"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Có thể"</string>
@@ -134,11 +133,9 @@
     <string name="preferences_calendar_delete_cancel">Huỷ</string>
     <string name="preferences_calendar_delete_delete">Xoá lịch</string>
     <string name="preferences_calendar_delete_message">Bạn có thực sự muốn xoá lịch này không\?</string>
-    <string name="preferences_calendar_color_warning_button">Tôi hiểu</string>
     <string name="preferences_calendar_color_warning_message">Việc đổi màu có thể sẽ bị hoàn tác khi lịch được đồng bộ hoá lại.
 \n
 \nTrong DAVx⁵ \'Quản lý màu lịch\' có thể được tắt để ngăn chặn điều này.</string>
-    <string name="preferences_calendar_color_warning_title">Cảnh báo</string>
     <string name="preferences_calendar_visible">Hiển thị sự kiện</string>
     <string name="preferences_calendar_color">Màu</string>
     <string name="preferences_calendar_info_category">Thông tin lịch</string>

@@ -47,7 +47,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Popis"</string>
     <string name="alert_title" msgid="7869592820853066853">"Upozornenia v kalendári"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Celý deň"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"Farba kalendára"</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"Zúčastníte sa?"</string>
     <string name="response_yes" msgid="2027484304899988350">"Áno"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Možno"</string>
@@ -183,11 +182,9 @@
     <string name="preferences_calendar_display_name">Zmeniť názov</string>
     <string name="preferences_calendar_info_category">Informácie o kalendári</string>
     <string name="preferences_calendar_color">Farba</string>
-    <string name="preferences_calendar_color_warning_title">Výstraha</string>
     <string name="preferences_calendar_color_warning_message">Zmena farby sa môže vrátiť pri opätovnej synchronizácii kalendára.
 \n
 \nV DAVx⁵ „Správa farby kalendárov“ možno toto správanie zakázať.</string>
-    <string name="preferences_calendar_color_warning_button">Rozumiem</string>
     <string name="preferences_list_add_offline_message">Offline kalendáre NIE SÚ synchronizované a sú dostupné len vo vašom telefóne.</string>
     <string name="preferences_list_add_offline_cancel">Zrušiť</string>
     <string name="preferences_menu_about">O Etare</string>

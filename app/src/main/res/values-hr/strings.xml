@@ -47,7 +47,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Opis"</string>
     <string name="alert_title" msgid="7869592820853066853">"Obavijesti kalendara"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Cijeli dan"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"Boja kalendara"</string>
     <string name="view_event_response_label" msgid="8382281658458798329">Sudjelovati\?</string>
     <string name="response_yes" msgid="2027484304899988350">"Da"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Možda"</string>
@@ -177,11 +176,9 @@
     <string name="preferences_list_add_offline_button">Dodaj kalendar</string>
     <string name="preferences_list_add_offline_name">Ime</string>
     <string name="preferences_list_add_offline_cancel">Odustani</string>
-    <string name="preferences_calendar_color_warning_title">Upozorenje</string>
     <string name="preferences_calendar_color_warning_message">Promjena boje se može poništiti kad se kalendar ponovo sinkronizira.
 \n
 \nU DAVx⁵ je moguće deaktivirati „Upravljanje bojama kalendara”, kako bi se to spriječilo.</string>
-    <string name="preferences_calendar_color_warning_button">Razumijem</string>
     <string name="preferences_calendar_delete_message">Zaista želiš izbrisati ovaj kalendar\?</string>
     <string name="preferences_calendar_delete_delete">Izbriši kalendar</string>
     <string name="preferences_calendar_delete_cancel">Odustani</string>

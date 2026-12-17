@@ -27,11 +27,9 @@
     <string name="preferences_calendar_delete_cancel">Cancelar</string>
     <string name="preferences_calendar_delete_delete">Eliminar calendario</string>
     <string name="preferences_calendar_delete_message">Estas seguro de querer eliminar este calendario\?</string>
-    <string name="preferences_calendar_color_warning_button">Enténdoo</string>
     <string name="preferences_calendar_color_warning_message">O cambio de cor pode ser revertido cando o calendario se sincronice de novo.
 \n
 \nPódese desactivar a opción \'Xestionar cores do calendario\' en DAVx⁵ para prever isto.</string>
-    <string name="preferences_calendar_color_warning_title">Aviso</string>
     <string name="preferences_calendar_visible">Amosar eventos</string>
     <string name="preferences_calendar_color">Cor</string>
     <string name="preferences_calendar_info_category">Información de calendario</string>
@@ -148,7 +146,6 @@
     <string name="response_maybe">Quizais</string>
     <string name="response_yes">Si</string>
     <string name="view_event_response_label">Vai estar presente\?</string>
-    <string name="calendar_color_picker_dialog_title">Cor do Calendario</string>
     <string name="edit_event_all_day_label">Todo o día</string>
     <string name="foreground_notification_channel_description">Requírese notificación en primeiro plano para a alerta de sincronización interna.</string>
     <string name="foreground_notification_channel_name">Alerta de sincronización</string>

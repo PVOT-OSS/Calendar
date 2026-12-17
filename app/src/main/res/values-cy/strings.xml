@@ -61,7 +61,6 @@
     <string name="rsvp_declined">Atebwyd gan ddweud na.</string>
     <string name="alert_title">Hysbysiadau calendr</string>
     <string name="edit_event_all_day_label">Trwy\'r dydd</string>
-    <string name="calendar_color_picker_dialog_title">Lliw Calendr</string>
     <string name="view_event_response_label">Am fynychu\?</string>
     <string name="response_yes">Ie</string>
     <string name="response_maybe">Efallai</string>
@@ -221,9 +220,7 @@
     <string name="preferences_calendar_color">Lliw</string>
     <string name="preferences_calendar_visible">Dangos digwyddiadau</string>
     <string name="preferences_manage_notifications">Rheoli hysbysiadau</string>
-    <string name="preferences_calendar_color_warning_title">Rhybudd</string>
     <string name="preferences_calendar_color_warning_message">Mae modd dadwneud newid y lliw pan fydd y calendr wedi\'i gydweddu eto.\n\nYn DAVx⁵ mae modd analluogi \'Rheoli lliwiau calendr\' i atal hyn.</string>
-    <string name="preferences_calendar_color_warning_button">Rwy\'n deall</string>
     <string name="preferences_calendar_delete_message">Ydych chi wir eisiau dileu\'r calendr hwn?</string>
     <string name="preferences_calendar_delete_delete">Dileu calendr</string>
     <string name="preferences_calendar_delete_cancel">Na</string>

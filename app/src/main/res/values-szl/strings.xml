@@ -153,6 +153,5 @@
     <string name="today">Dzisiej</string>
     <string name="every_weekday">Beztydziyń (pn-pt)</string>
     <string name="preferences_week_start_day_dialog">Piyrszy dziyń tydnia</string>
-    <string name="calendar_color_picker_dialog_title">Farba kalyndorza</string>
     <string name="email_guests_label">Napisz do gości</string>
 </resources>

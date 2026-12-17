@@ -21,7 +21,6 @@
     <string name="map_label">Карта</string>
     <string name="response_no">Жоқ</string>
     <string name="response_yes">Иә</string>
-    <string name="calendar_color_picker_dialog_title">Күнтізбенің түсі</string>
     <string name="edit_event_all_day_label">Күні бойы</string>
     <string name="hint_description">Сипаттама</string>
     <string name="search">Іздеу</string>

@@ -12,7 +12,6 @@
     </plurals>
     <string name="tomorrow">I morgon</string>
     <string name="menu_preferences">Innstillingar</string>
-    <string name="calendar_color_picker_dialog_title">Kalenderlet</string>
     <string name="response_maybe">Kan henda</string>
     <string name="email_guests_label">Send e-brev til gjestar</string>
     <string name="email_picker_label">Send e-brev til</string>
@@ -72,11 +71,9 @@
     <string name="preferences_calendar_display_name">Byt namn</string>
     <string name="preferences_calendar_info_category">Kalenderopplysingar</string>
     <string name="preferences_calendar_color">Let</string>
-    <string name="preferences_calendar_color_warning_title">Åtvaring</string>
     <string name="preferences_calendar_color_warning_message">Brigde av let kan verta gløymt når kalenderen vert synkronisert att.
 \n
 \nDu kan slå av «Handsam kalenderletar» i DAVx⁵ for å hindre dette ifrå å henda.</string>
-    <string name="preferences_calendar_color_warning_button">Eg skjønar</string>
     <string name="preferences_calendar_delete_message">Vil du sanneleg slette denne kalenderen\?</string>
     <string name="preferences_calendar_delete_delete">Slett kalender</string>
     <string name="preferences_calendar_delete_cancel">Avbryt</string>

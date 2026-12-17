@@ -38,7 +38,6 @@
     <string name="map_label">Doko</string>
     <string name="call_label">Ring</string>
     <string name="alert_title">Dagtumam vitkiposta</string>
-    <string name="calendar_color_picker_dialog_title">Dagtumam varge</string>
     <string name="agenda_today">Imadag, <xliff:g id="date">%1$s</xliff:g></string>
     <string name="agenda_yesterday">Dandag, <xliff:g id="date">%1$s</xliff:g></string>
     <string name="agenda_tomorrow">Mirajdag, <xliff:g id="date">%1$s</xliff:g></string>

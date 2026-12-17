@@ -44,7 +44,6 @@
     <string name="hint_description" msgid="1910143586169033232">"چۈشەندۈرۈش"</string>
     <string name="alert_title" msgid="7869592820853066853">"يىلنامە ئۇقتۇرۇشى"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"پۈتۈن كۈن"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"يىلنامە رەڭگى"</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"قاتنىشامسىز؟"</string>
     <string name="response_yes" msgid="2027484304899988350">"ھەئە"</string>
     <string name="response_maybe" msgid="7791500973627841695">«بەلكىم»</string>

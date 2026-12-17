@@ -43,7 +43,6 @@
     <string name="hint_description" msgid="1910143586169033232">Beschrijving</string>
     <string name="alert_title" msgid="7869592820853066853">Agendameldingen</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">Hele dag</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">Agendakleur</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"Aanwezig?"</string>
     <string name="response_yes" msgid="2027484304899988350">"Ja"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Misschien"</string>
@@ -164,11 +163,9 @@
     <string name="preferences_calendar_delete_cancel">Annuleren</string>
     <string name="preferences_calendar_delete_delete">Agenda verwijderen</string>
     <string name="preferences_calendar_delete_message">Agenda inderdaad verwijderen\?</string>
-    <string name="preferences_calendar_color_warning_button">Ik begrijp het</string>
     <string name="preferences_calendar_color_warning_message">Aanpassing van de agendakleur kan ongedaan gemaakt worden door synchroniseren.
 \n
 \nOm dit te voorkomen kan in DAVx⁵ ‘Agendakleuren beheren’ uitgezet worden.</string>
-    <string name="preferences_calendar_color_warning_title">Waarschuwing</string>
     <string name="preferences_calendar_visible">Gebeurtenissen tonen</string>
     <string name="preferences_calendar_color">Kleur</string>
     <string name="preferences_calendar_info_category">Agenda-informatie</string>

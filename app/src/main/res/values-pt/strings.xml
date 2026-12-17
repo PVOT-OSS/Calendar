@@ -47,7 +47,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Descrição"</string>
     <string name="alert_title" msgid="7869592820853066853">Notificações do calendário</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">Todo o dia</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">Cor do calendário</string>
     <string name="view_event_response_label" msgid="8382281658458798329">Vai estar presente\?</string>
     <string name="response_yes" msgid="2027484304899988350">"Sim"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Talvez"</string>
@@ -172,8 +171,6 @@
     <string name="preferences_list_add_offline_button">Adicionar calendário</string>
     <string name="preferences_list_add_offline_name">Nome</string>
     <string name="preferences_list_add_offline_cancel">Cancelar</string>
-    <string name="preferences_calendar_color_warning_title">Aviso</string>
-    <string name="preferences_calendar_color_warning_button">Percebi</string>
     <string name="preferences_calendar_delete_delete">Eliminar calendário</string>
     <string name="preferences_calendar_delete_cancel">Cancelar</string>
     <string name="preferences_menu_about">Acerca</string>

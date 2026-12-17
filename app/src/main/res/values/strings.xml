@@ -215,7 +215,6 @@
     <!-- Label for button which sets event color to default calendar color -->
 
     <!-- Title for calendar color picker dialog -->
-    <string name="calendar_color_picker_dialog_title">Calendar Color</string>
     <!-- Description for calendar color squares, which bring up the color picker. -->
 
     <!-- Label for whether the user is attending this event. This is shown when
@@ -617,9 +616,7 @@
     <string name="preferences_calendar_visible">Display events</string>
     <!-- Button to access system notification preference for a given calendar -->
     <string name="preferences_manage_notifications">Manage notifications</string>
-    <string name="preferences_calendar_color_warning_title">Warning</string>
     <string name="preferences_calendar_color_warning_message">Changing the color may be reverted when the calendar is synchronized again.\n\nIn DAVx⁵ \'Manage calendar colors\' can be disabled to prevent this.</string>
-    <string name="preferences_calendar_color_warning_button">I understand</string>
     <string name="preferences_calendar_delete_message">Do you really want to delete this calendar?</string>
     <string name="preferences_calendar_delete_delete">Delete calendar</string>
     <string name="preferences_calendar_delete_cancel">Cancel</string>
@@ -647,11 +644,8 @@
     <string name="cancel">Cancel</string>
 
     <!-- Default title for color picker dialog [CHAR LIMIT=30] -->
-    <string name="color_picker_default_title" translatable="false">Select a Color</string>
     <!-- Content description for a color square. -->
-    <string name="color_swatch_description" translatable="false">Color <xliff:g id="color_index" example="14">%1$d</xliff:g></string>
     <!-- Content description for a selected color square. -->
-    <string name="color_swatch_description_selected" translatable="false">Color <xliff:g id="color_index" example="14">%1$d</xliff:g> selected</string>
 
     <!-- Hint text to encourage the user to enter a country name to find a time zone [CHAR LIMIT=25] -->
     <string name="hint_time_zone_search">Type country name</string>

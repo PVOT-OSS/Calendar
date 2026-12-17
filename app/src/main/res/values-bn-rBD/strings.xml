@@ -64,7 +64,6 @@
     <string name="response_maybe">হয়তো</string>
     <string name="response_yes">হ্যাঁ</string>
     <string name="view_event_response_label">অংশগ্রহণ করছেন\?</string>
-    <string name="calendar_color_picker_dialog_title">বর্ষপঞ্জিকার রঙ</string>
     <string name="every_weekday">প্রতি সাপ্তাহিক দিনে (সোম-শুক্র)</string>
     <plurals name="daily">
         <item quantity="one">দৈনিক</item>

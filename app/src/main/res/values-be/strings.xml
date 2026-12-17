@@ -57,7 +57,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Апісанне"</string>
     <string name="alert_title" msgid="7869592820853066853">"Паведамленні календара"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Увесь дзень"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"Колер календара"</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"Удзел?"</string>
     <string name="response_yes" msgid="2027484304899988350">"Так"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Магчыма"</string>

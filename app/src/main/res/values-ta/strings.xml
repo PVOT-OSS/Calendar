@@ -60,7 +60,6 @@
     <string name="foreground_notification_channel_name">பின்னணி பணிகள்</string>
     <string name="foreground_notification_channel_description">உள் ஒத்திசைவுக்கு அறிவிப்புகள் தேவை. இந்த சேனலை நீங்கள் பாதுகாப்பாக மறைக்க முடியும்.</string>
     <string name="edit_event_all_day_label">நாள் முழுவதும்</string>
-    <string name="calendar_color_picker_dialog_title">காலண்டர் நிறம்</string>
     <string name="view_event_response_label">கலந்துகொள்கிறீர்களா?</string>
     <string name="response_yes">ஆம்</string>
     <string name="quick_response_settings_edit_title">விரைவான பதில்</string>
@@ -165,10 +164,8 @@
     <string name="preferences_calendar_color">நிறம்</string>
     <string name="preferences_calendar_visible">நிகழ்வுகளைக் காண்பி</string>
     <string name="preferences_manage_notifications">அறிவிப்புகளை நிர்வகிக்கவும்</string>
-    <string name="preferences_calendar_color_warning_title">எச்சரிக்கை</string>
     <string name="preferences_calendar_configure_account">காலெண்டரை %1$s இல் உள்ளமைக்கவும்</string>
     <string name="preferences_calendar_color_warning_message">காலெண்டர் மீண்டும் ஒத்திசைக்கப்படும்போது நிறத்தை மாற்றலாம்.\n\n இதைத் தடுக்க DAVX⁵ \'காலெண்டர் வண்ணங்களை நிர்வகிக்கவும்\' முடக்கப்படலாம்.</string>
-    <string name="preferences_calendar_color_warning_button">எனக்கு புரிகிறது</string>
     <string name="preferences_calendar_delete_message">இந்த காலெண்டரை நீக்க விரும்புகிறீர்களா?</string>
     <string name="preferences_list_calendar_summary_sync_off">ஒத்திசைக்கப்படவில்லை</string>
     <string name="preferences_list_calendar_summary_invisible">நிகழ்வுகள் காட்டப்படவில்லை</string>
@@ -185,9 +182,6 @@
     <string name="preferences_menu_about">அதைப் பற்றி</string>
     <string name="offline_account_name">இணைப்பில்லாத காலண்டர்</string>
     <string name="cancel">ரத்துசெய்</string>
-    <string name="color_picker_default_title" msgid="1248663997452044787">"வண்ணத்தைத் தேர்ந்தெடுக்கவும்"</string>
-    <string name="color_swatch_description" msgid="2883438431173736180">"வண்ணம் <xliff:g id="COLOR_INDEX">%1$d</xliff:g>"</string>
-    <string name="color_swatch_description_selected" msgid="5020921249944943124">"வண்ணம் <xliff:g id="COLOR_INDEX">%1$d</xliff:g> தேர்ந்தெடுக்கப்பட்டது"</string>
     <string name="hint_time_zone_search" msgid="804776560897143016">"நாட்டின் பெயரை உள்ளிடவும்"</string>
     <string name="searchview_description_clear" msgid="1603860069305867810">"வினவலை அழி"</string>
     <string name="no_results_found" msgid="5475293015394772651">"முடிவுகள் ஏதுமில்லை"</string>

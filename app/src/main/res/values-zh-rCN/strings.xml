@@ -39,7 +39,6 @@
     <string name="hint_description" msgid="1910143586169033232">"说明"</string>
     <string name="alert_title" msgid="7869592820853066853">"日历通知"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"全天"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"日历颜色"</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"参加吗？"</string>
     <string name="response_yes" msgid="2027484304899988350">"参加"</string>
     <string name="response_maybe" msgid="7791500973627841695">"待定"</string>
@@ -159,11 +158,9 @@
     <string name="preferences_list_add_offline_button">添加日历</string>
     <string name="preferences_list_add_offline_name">名称</string>
     <string name="preferences_list_add_offline_cancel">取消</string>
-    <string name="preferences_calendar_color_warning_title">警告</string>
     <string name="preferences_calendar_color_warning_message">再次同步日历时，可能会还原更改颜色。
 \n
 \n可以在 DAVx⁵ 中禁用\"管理日历颜色\"以防止这种情况。</string>
-    <string name="preferences_calendar_color_warning_button">我理解</string>
     <string name="preferences_calendar_delete_message">您确实要删除此日历吗？</string>
     <string name="preferences_calendar_delete_delete">删除日历</string>
     <string name="preferences_calendar_delete_cancel">取消</string>

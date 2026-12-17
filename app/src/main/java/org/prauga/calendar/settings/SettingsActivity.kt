@@ -10,7 +10,6 @@ import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.viewModels
 import androidx.compose.runtime.getValue
-import androidx.core.os.bundleOf
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.flowWithLifecycle
 import androidx.lifecycle.lifecycleScope
@@ -19,6 +18,7 @@ import com.prauga.pvot.designsystem.theme.PvotAppTheme
 import kotlinx.coroutines.launch
 import org.prauga.calendar.R
 import org.prauga.calendar.ui.ExternalApps
+import org.prauga.calendar.ui.settings.CalendarSettingsViewModel
 import org.prauga.calendar.ui.settings.SettingsScreen
 import org.prauga.calendar.ui.settings.SettingsViewModel
 
@@ -46,9 +46,9 @@ class SettingsActivity : PvotBaseActivity() {
                     onBack = ::finish,
                     onGeneral = { open(GeneralPreferences::class.java.name) },
                     onCalendar = {
-                        open(
-                            CalendarPreferences::class.java.name,
-                            bundleOf(CalendarPreferences.ARG_CALENDAR_ID to it),
+                        startActivity(
+                            Intent(this, CalendarSettingsActivity::class.java)
+                                .putExtra(CalendarSettingsViewModel.EXTRA_CALENDAR_ID, it)
                         )
                     },
                     onAddOffline = viewModel::addOfflineCalendar,

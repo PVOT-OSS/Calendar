@@ -47,7 +47,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Description"</string>
     <string name="alert_title" msgid="7869592820853066853">Notifications de l’agenda</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Journée entière"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">Couleur de l’agenda</string>
     <string name="view_event_response_label" msgid="8382281658458798329">Participer \?</string>
     <string name="response_yes" msgid="2027484304899988350">"Oui"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Peut-être"</string>
@@ -177,11 +176,9 @@
     <string name="preferences_list_add_offline_button">Ajouter un calendrier</string>
     <string name="preferences_list_add_offline_name">Nom</string>
     <string name="preferences_list_add_offline_cancel">Annuler</string>
-    <string name="preferences_calendar_color_warning_title">Avertissement</string>
     <string name="preferences_calendar_color_warning_message">La modification de la couleur peut être annulée lorsque le calendrier est synchronisé à nouveau.
 \n
 \nDans DAVx⁵, l’option « Gérer la couleur des calendriers » peut être désactivée pour empêcher cela.</string>
-    <string name="preferences_calendar_color_warning_button">Je comprends</string>
     <string name="preferences_calendar_delete_message">Voulez-vous vraiment supprimer ce calendrier \?</string>
     <string name="preferences_calendar_delete_delete">Supprimer le calendrier</string>
     <string name="preferences_calendar_delete_cancel">Annuler</string>

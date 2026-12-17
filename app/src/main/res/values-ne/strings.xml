@@ -31,13 +31,11 @@
     <string name="preferences_list_add_offline_error_empty">पात्रोको नाम हाल्नुहोस् !</string>
     <string name="preferences_list_general">सामान्य सेटिङस्</string>
     <string name="preferences_calendar_delete_cancel">रद्द गर्नुहोस्</string>
-    <string name="preferences_calendar_color_warning_title">चेतावनी</string>
     <string name="preferences_calendar_color">रङ्ग</string>
     <string name="preferences_calendar_display_name">नाम बदल्नुहोस्</string>
     <string name="today">आज</string>
     <string name="app_label">पात्रो</string>
     <string name="tomorrow">भोलि</string>
-    <string name="calendar_color_picker_dialog_title">पात्रोको रङ्ग</string>
     <string name="hint_description">विवरण</string>
     <string name="tomorrow_at_time_fmt">भोलि <xliff:g id="time_interval">%s</xliff:g></string>
     <plurals name="Ndays">

@@ -110,7 +110,6 @@
     <string name="response_maybe">Gun chinnt</string>
     <string name="response_yes">Bidh</string>
     <string name="view_event_response_label">Am bi thu an làthair\?</string>
-    <string name="calendar_color_picker_dialog_title">Dath a’ mhìosachain</string>
     <string name="edit_event_all_day_label">Fad an latha</string>
     <string name="alert_title">Brathan a’ mhìosachain</string>
     <string name="rsvp_declined">Chaidh a dhiùltadh.</string>
@@ -155,11 +154,9 @@
     <string name="preferences_calendar_delete_cancel">Sguir dheth</string>
     <string name="preferences_calendar_delete_delete">Sguab às am mìosachan</string>
     <string name="preferences_calendar_delete_message">An sguab thu às am mìosachan seo\?</string>
-    <string name="preferences_calendar_color_warning_button">Tha mi agaibh</string>
     <string name="preferences_calendar_color_warning_message">Dh’fhaoidte gun dèid atharrachadh an datha a thilleadh nuair a thèid am mìosachan a shioncronachadh a-rithist.
 \n
 \nGabhaidh “Stiùirich dathan a’ mhìosachian” DAVx⁵ a chur à comas airson seo a sheachnadh.</string>
-    <string name="preferences_calendar_color_warning_title">Rabhadh</string>
     <string name="preferences_calendar_visible">Seall na tachartasan</string>
     <string name="preferences_calendar_color">Dath</string>
     <string name="preferences_calendar_display_name">Atharraich an t-ainm</string>

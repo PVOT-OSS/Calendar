@@ -25,7 +25,6 @@
     <string name="response_no">Ne</string>
     <string name="response_maybe">Eble</string>
     <string name="response_yes">Jes</string>
-    <string name="calendar_color_picker_dialog_title">Kalendara koloro</string>
     <string name="alert_title">Kalendaraj sciigoj</string>
     <string name="rsvp_declined">Respondis: ne.</string>
     <string name="rsvp_tentative">Respondis: eble.</string>
@@ -64,8 +63,6 @@
     <string name="preferences_list_general">Ĝeneralaj agordoj</string>
     <string name="preferences_calendar_delete_cancel">Rezigni</string>
     <string name="preferences_calendar_delete_delete">Forigi kalendaron</string>
-    <string name="preferences_calendar_color_warning_button">Mi komprenas</string>
-    <string name="preferences_calendar_color_warning_title">Averto</string>
     <string name="preferences_calendar_color">Koloro</string>
     <string name="preferences_calendar_info_category">Kalendara informo</string>
     <string name="preferences_calendar_display_name">Ŝanĝi nomon</string>

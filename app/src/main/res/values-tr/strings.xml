@@ -43,7 +43,6 @@
     <string name="hint_description" msgid="1910143586169033232">"Açıklama"</string>
     <string name="alert_title" msgid="7869592820853066853">"Takvim bildirimleri"</string>
     <string name="edit_event_all_day_label" msgid="6200181113992136073">"Tüm gün"</string>
-    <string name="calendar_color_picker_dialog_title" msgid="3595509200561433667">"Takvim Rengi"</string>
     <string name="view_event_response_label" msgid="8382281658458798329">"Katılıyor musunuz?"</string>
     <string name="response_yes" msgid="2027484304899988350">"Evet"</string>
     <string name="response_maybe" msgid="7791500973627841695">"Belki"</string>
@@ -167,11 +166,9 @@
     <string name="preferences_list_add_offline_button">Takvim ekle</string>
     <string name="preferences_list_add_offline_name">Ad</string>
     <string name="preferences_list_add_offline_cancel">İptal</string>
-    <string name="preferences_calendar_color_warning_title">Uyarı</string>
     <string name="preferences_calendar_color_warning_message">Takvim tekrar eşzamanlandığında renk değişikliği sıfırlanabilir.
 \n
 \nBunu önlemek için DAVx⁵\'de \'Takvim renklerini yönet\' devre dışı bırakılabilir.</string>
-    <string name="preferences_calendar_color_warning_button">Anlaşıldı</string>
     <string name="preferences_calendar_delete_message">Bu takvimi gerçekten silmek istiyor musunuz\?</string>
     <string name="preferences_calendar_delete_delete">Takvimi sil</string>
     <string name="preferences_calendar_delete_cancel">İptal</string>

@@ -33,7 +33,6 @@
     <string name="rsvp_declined">Respondeu não.</string>
     <string name="alert_title">Notificações da agenda</string>
     <string name="edit_event_all_day_label">O dia todo</string>
-    <string name="calendar_color_picker_dialog_title">Cor da agenda</string>
     <string name="view_event_response_label">Você vai\?</string>
     <string name="response_yes">Sim</string>
     <string name="response_maybe">Talvez</string>
@@ -181,9 +180,7 @@
     <string name="preferences_calendar_delete_cancel">Cancelar</string>
     <string name="preferences_calendar_delete_delete">Excluir calendário</string>
     <string name="preferences_calendar_delete_message">Tem certeza de que deseja excluir este calendário\?</string>
-    <string name="preferences_calendar_color_warning_button">Eu entendo</string>
     <string name="preferences_calendar_color_warning_message">A alteração da cor pode ser revertida quando o calendário for sincronizado novamente.\n\nNo DAVx⁵, \'Gerenciar cores do calendário\' pode ser desativado para evitar isso.</string>
-    <string name="preferences_calendar_color_warning_title">Aviso</string>
     <string name="preferences_calendar_visible">Exibir eventos</string>
     <string name="preferences_calendar_color">Cor</string>
     <string name="preferences_calendar_info_category">Informação do calendário</string>
