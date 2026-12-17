@@ -43,6 +43,8 @@
         <provider android:authorities="org.dmfs.tasks" />
         <provider android:authorities="org.tasks.opentasks" />
         <package android:name="at.bitfire.icsdroid" />
+        <package android:name="at.bitfire.davdroid" />
+        <package android:name="com.etesync.syncadapter" />
 
         <intent>
             <action android:name="android.content.SyncAdapter" />

@@ -7,7 +7,6 @@ package org.prauga.calendar
 
 import android.Manifest
 import android.app.AlarmManager
-import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -24,6 +23,7 @@ import androidx.core.content.ContextCompat
 import org.prauga.calendar.settings.GeneralPreferences
 import org.prauga.calendar.settings.SettingsActivity
 import org.prauga.calendar.theme.applyTheme
+import org.prauga.calendar.ui.ExternalApps
 import org.prauga.calendar.ui.MainActivity
 
 class OnboardingActivity : AppCompatActivity() {
@@ -61,7 +61,9 @@ class OnboardingActivity : AppCompatActivity() {
         findViewById<Button>(R.id.onboarding_offline).setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
         }
-        findViewById<Button>(R.id.onboarding_davx5).setOnClickListener { openDavx5() }
+        findViewById<Button>(R.id.onboarding_davx5).setOnClickListener {
+            ExternalApps.openOrInstall(this, ExternalApps.DAVX5)
+        }
         findViewById<Button>(R.id.onboarding_done).setOnClickListener { finishOnboarding() }
         onBackPressedDispatcher.addCallback(
             this,
@@ -109,21 +111,6 @@ class OnboardingActivity : AppCompatActivity() {
     private fun granted(permission: String) =
         ContextCompat.checkSelfPermission(this, permission) == PackageManager.PERMISSION_GRANTED
 
-    private fun openDavx5() {
-        val launch = packageManager.getLaunchIntentForPackage(DAVX5)
-        if (launch != null) {
-            startActivity(launch)
-            return
-        }
-        try {
-            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("market://details?id=$DAVX5")))
-        } catch (_: ActivityNotFoundException) {
-            startActivity(
-                Intent(Intent.ACTION_VIEW, Uri.parse("https://f-droid.org/packages/$DAVX5/"))
-            )
-        }
-    }
-
     private fun finishOnboarding() {
         GeneralPreferences.getSharedPreferences(this)
             .edit()
@@ -139,7 +126,6 @@ class OnboardingActivity : AppCompatActivity() {
     companion object {
         private const val PREF_DONE = "onboarding_done"
         private const val PREF_EXACT_ALARM_ASKED = "exact_alarm_asked"
-        private const val DAVX5 = "at.bitfire.davdroid"
 
         private fun hasCalendar(context: Context) =
             ContextCompat.checkSelfPermission(context, Manifest.permission.READ_CALENDAR) ==

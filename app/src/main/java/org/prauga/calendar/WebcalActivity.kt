@@ -5,12 +5,11 @@
 
 package org.prauga.calendar
 
-import android.content.ActivityNotFoundException
 import android.content.Intent
-import android.net.Uri
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import org.prauga.calendar.ui.ExternalApps
 
 class WebcalActivity : AppCompatActivity() {
 
@@ -21,7 +20,7 @@ class WebcalActivity : AppCompatActivity() {
             finish()
             return
         }
-        val forward = Intent(Intent.ACTION_VIEW, uri).setPackage(ICSX5)
+        val forward = Intent(Intent.ACTION_VIEW, uri).setPackage(ExternalApps.ICSX5)
         if (forward.resolveActivity(packageManager) != null) {
             startActivity(forward)
             finish()
@@ -31,24 +30,10 @@ class WebcalActivity : AppCompatActivity() {
             .setTitle(R.string.webcal_title)
             .setMessage(getString(R.string.webcal_message, uri.toString()))
             .setPositiveButton(R.string.webcal_get_icsx5) { _, _ ->
-                val market = Intent(Intent.ACTION_VIEW, Uri.parse("market://details?id=$ICSX5"))
-                try {
-                    startActivity(market)
-                } catch (_: ActivityNotFoundException) {
-                    startActivity(
-                        Intent(
-                            Intent.ACTION_VIEW,
-                            Uri.parse("https://f-droid.org/packages/$ICSX5/"),
-                        )
-                    )
-                }
+                ExternalApps.install(this, ExternalApps.ICSX5)
             }
             .setNegativeButton(android.R.string.cancel, null)
             .setOnDismissListener { finish() }
             .show()
-    }
-
-    companion object {
-        private const val ICSX5 = "at.bitfire.icsdroid"
     }
 }

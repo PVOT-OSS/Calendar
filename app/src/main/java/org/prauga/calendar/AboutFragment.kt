@@ -18,8 +18,6 @@
 
 package org.prauga.calendar
 
-import android.content.Intent
-import android.net.Uri
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -29,6 +27,7 @@ import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.fragment.app.Fragment
 import java.util.Calendar
+import org.prauga.calendar.ui.ExternalApps
 
 class AboutFragment : Fragment() {
     override fun onCreateView(
@@ -48,27 +47,23 @@ class AboutFragment : Fragment() {
         view.findViewById<TextView>(R.id.copyright).text = getString(R.string.app_copyright, year)
 
         view.findViewById<LinearLayout>(R.id.authorsLayout).setOnClickListener {
-            startActivity(
-                Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.app_authors_url)))
-            )
+            ExternalApps.link(requireContext(), getString(R.string.app_authors_url))
         }
 
         view.findViewById<Button>(R.id.changelog).setOnClickListener {
-            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.app_changelog))))
+            ExternalApps.link(requireContext(), getString(R.string.app_changelog))
         }
 
         view.findViewById<Button>(R.id.issues).setOnClickListener {
-            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.app_issues_url))))
+            ExternalApps.link(requireContext(), getString(R.string.app_issues_url))
         }
 
         view.findViewById<LinearLayout>(R.id.licenseLayout).setOnClickListener {
-            startActivity(
-                Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.app_license_url)))
-            )
+            ExternalApps.link(requireContext(), getString(R.string.app_license_url))
         }
 
         view.findViewById<Button>(R.id.source).setOnClickListener {
-            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.app_source_url))))
+            ExternalApps.link(requireContext(), getString(R.string.app_source_url))
         }
     }
 }
